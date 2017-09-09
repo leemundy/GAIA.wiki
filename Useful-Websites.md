@@ -1,0 +1,1 @@
+SIMBAD Astronomical Database http://simbad.u-strasbg.fr/simbad/   
