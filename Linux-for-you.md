@@ -36,3 +36,5 @@ rm "file-name" ---   deletes "file-name" from the system. It is gone, dead, not 
 grep "expression" "file-name"  ---   grep allows you to search for every occurence of "expression" in the file "file-name"
                                  There are some special characters that need to surrounded by " ", but standard
                                  alphnumeric characters are find.
+
+## Examples of useful scripts
