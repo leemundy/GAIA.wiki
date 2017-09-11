@@ -29,9 +29,10 @@ rm "file-name" ---   deletes "file-name" from the system. It is gone, dead, not 
 
 ## Useful linux tools:
 ">"    ---            This is the "redirect" symbol in the c-shell. It allows you to direct an output to
-                   a location other than the screen. For example
+                   a location other than the screen. For example,
                  ls > <file-name>    sends a listing of the files in the current directory to the file named
                                       <file-name>
+
 grep "expression" "file-name"  ---   grep allows you to search for every occurence of "expression" in the file "file-name"
                                  There are some special characters that need to surrounded by " ", but standard
                                  alphnumeric characters are find.
