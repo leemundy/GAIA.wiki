@@ -1,4 +1,4 @@
-# Linux Commands, tools, and examples of scripts
+# Linux Commands, tools, and scripts
 
 When you are in linux, you are in the c-shell (or Bourne shell or whether name-shell -- don't worry about the difference for now. The c-shell is a powerful tool for many tasks; it is a lousy tool for other tasks. It essential that you master the basics. For the commands and tools that follow, if a word appears in " " with a generic sounding name, for example "file-name", then you are meant to just type in that location the name of your target file.
 
