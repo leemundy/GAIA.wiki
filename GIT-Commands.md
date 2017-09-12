@@ -25,3 +25,13 @@ If you have a number of files to add, you need to do the "git add" above for eac
 **git ci**
 
 **git push**
+
+### Moving a file from one directory to another in a git tree
+
+Say you want to move "file-name" to a sub-directory in your current directory. Then
+
+**git mv** "file-name" "target-directory-name"
+
+**git ci**
+
+**git push**
