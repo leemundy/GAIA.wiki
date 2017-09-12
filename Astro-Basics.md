@@ -12,10 +12,12 @@
 ## Parallax and distance
 
 **Parallax**: 
-the apparent change of the location of an object as seen by an observer from different perspectives. Stellar parallaxes
-are be used to measure the distances to "nearby" stars. As the Earth orbits the sun, a  star will appear to move against the more distant background stars. Astronomers measure a star's position once, and then again 6 months later when the Earth is at half-way distance from its original start and calculate the apparent change in position. The star's apparent motion is called stellar parallax.
+the apparent change of the location of an object as seen by an observer from different perspectives. Nearby stars appear to move with respect to more distant background stars due to the motion of the Earth around the Sun. These apparent motions (it is not "true" motion) are called Stellar Parallax. They
+are be used to measure the distances to "nearby" stars. As the Earth orbits the sun, a  star will appear to move against the more distant background stars. Astronomers measure a star's position once, and then again 6 months later when the Earth is at half-way distance from its original start and calculate the apparent change in position. The star's apparent motion is called stellar parallax. An object located at one parsec from the Earth, has a parallax of one arcsec. In other words, 
 
+ AU (Earth-Sun distance) seen at a distance of 1 parsec 
 
+## Other subjects
 
 * Proper motion and radial velocity
 * Magnitude scale: Apparent and Absolute magnitude, colors
