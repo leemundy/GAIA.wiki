@@ -1,6 +1,7 @@
 ## Luminosity (Power,Intensity) and Apparent brightness 
 
 ###Luminosity (Power)
+
  measurement of the rate at which energy is released from the stars (energy per unit time). 
 
 Apparent brightness: measurement of the energy flux (energy per unit area per unit time) produced by the stars as seen from Earth. 
