@@ -1,4 +1,4 @@
-## Luminosity (Power,Intensity) and Apparent brightness 
+### Luminosity (Power,Intensity) and Apparent brightness 
 
 Luminosity (Power): measurement of the rate at which energy is released from the stars (energy per unit time). 
 
