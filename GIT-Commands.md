@@ -15,3 +15,11 @@ git add "your-file-name"
 git ci "your-file-name"
 
 git push
+
+### Adding a number of new files to the git master
+
+If you have a number of files to add, you need to do the "git add" above for each file individually. Fortunately, you can do the commit and push globally.... but be careful all files that have been "add"ed anywhere in your git tree will be pushed up to the master. The commands are:
+
+git ci
+
+git push
