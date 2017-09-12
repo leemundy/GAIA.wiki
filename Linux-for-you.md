@@ -4,7 +4,7 @@ When you are in linux, you are in the c-shell (or Bourne shell or whether name-s
 
 ## Standard commands:
 
-ls  ---             lists files in current directory
+**ls**  ---             lists files in current directory
 
 cd "dir-name" ---   moves you into the dir-name directory if it is below the current directory
 
