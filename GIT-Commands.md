@@ -1,4 +1,4 @@
-### Updating your local version of GAIA. 
+### Updating your local version of the GAIA Git repository. 
 
 Your local version of all files is NOT automatically updated. You need to "pull" down the latest version to remain in sync with the git archive. Generally, you should do this every time you start to work. The process is painless.
 
