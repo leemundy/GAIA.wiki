@@ -1,25 +1,27 @@
 ### Updating your local version of GAIA. 
+
 Your local version of all files is NOT automatically updated. You need to "pull" down the latest version to remain in sync with the git archive. Generally, you should do this every time you start to work. The process is painless.
 
-cd "your-GAIA-base-directory"
+**cd** "your-GAIA-base-directory"
 
-git pull
-
+**git pull** 
 
 ### Making new files
 
 To make a new file, you should create it normally, by whatever procedure, on the linux system. You can play with the file. It is your private file. When you want the file added to the git archive you need to (no quotes in your actual command):
 
-git add "your-file-name"
+**git add** "your-file-name"
 
-git ci "your-file-name"
+**git ci** "your-file-name"
 
-git push
+**git push**
+
+Note that you cannot successfully complete a "push" if you local git version is not up to date with the current master archive. You will get an error message when you try the "push". The solution is to do a "git pull" and then to try the "push" again.
 
 ### Adding a number of new files to the git master
 
 If you have a number of files to add, you need to do the "git add" above for each file individually. Fortunately, you can do the commit and push globally.... but be careful all files that have been "add"ed anywhere in your git tree will be pushed up to the master. The commands are:
 
-git ci
+**git ci**
 
-git push
+**git push**
