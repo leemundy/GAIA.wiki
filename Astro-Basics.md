@@ -15,17 +15,17 @@
 the apparent change of the location of an object as seen by an observer from different perspectives. Stellar parallaxes
 are be used to measure the distances to "nearby" stars. As the Earth orbits the sun, a  star will appear to move against the more distant background stars. Astronomers measure a star's position once, and then again 6 months later when the Earth is at half-way distance from its original start and calculate the apparent change in position. The star's apparent motion is called stellar parallax.
 
-![TEST](file:///Users/joncouri/Desktop/Screen%20Shot%202017-09-12%20at%202.59.54%20PM.png)
-![Parallax](https://en.wikipedia.org/wiki/Parallax#/media/File:Stellarparallax2.svg)
-Proper motion and radial velocity
-Magnitude scale: Apparent and Absolute magnitude, colors
-Spectrum of a star  and absorption lines
-spectral type O-M 0-9 (line identities) 
-Luminosity class : Supergiants to white dwarves (line widths and shapes)
-Hertzsprung-Russell diagram – color-magnitude diagram
-Evolution of stars
-Formation of stars
-Star clusters (age)
-Photometric system –(filter) passband
-Spectral Energy Distribution (SED) 
-Measurement errors and upper limits
+
+
+* Proper motion and radial velocity
+* Magnitude scale: Apparent and Absolute magnitude, colors
+* Spectrum of a star  and absorption lines
+* spectral type O-M 0-9 (line identities) 
+* Luminosity class : Supergiants to white dwarves (line widths and shapes)
+* Hertzsprung-Russell diagram – color-magnitude diagram
+* Evolution of stars
+* Formation of stars
+* Star clusters (age)
+* Photometric system –(filter) passband
+* Spectral Energy Distribution (SED) 
+* Measurement errors and upper limits
