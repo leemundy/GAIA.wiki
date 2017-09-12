@@ -6,6 +6,8 @@ Your local version of all files is NOT automatically updated. You need to "pull"
 
 **git pull** 
 
+You can actually do a git pull from anywhere in the your local git tree. But you must be in the tree.
+
 ### Making new files
 
 To make a new file, you should create it normally, by whatever procedure, on the linux system. You can play with the file. It is your private file. When you want the file added to the git archive you need to (no quotes in your actual command):
@@ -31,6 +33,16 @@ If you have a number of files to add, you need to do the "git add" above for eac
 Say you want to move "file-name" to a sub-directory in your current directory. Then
 
 **git mv** "file-name" "target-directory-name"
+
+**git ci**
+
+**git push**
+
+### Removing a file from a git tree
+
+No No No. Do NOT use the linux rm command. That will only remove it from your person git tree but it is still on the secret git listing of tree contents and will be re-loaded whenever you do a "git pull". You need...
+
+**git rm** "file-name"
 
 **git ci**
 
