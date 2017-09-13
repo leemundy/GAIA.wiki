@@ -10,9 +10,8 @@ which will create a new directory, **GAIA**, in the directory from where you iss
 
 Your local version of all files is NOT automatically updated. You need to "pull" down the latest version to remain in sync with the git archive. Generally, you should do this every time you start to work. The process is painless.
 
-      **cd** "your-GAIA-base-directory"
-
-      **git pull** 
+      cd GAIA
+      git pull 
 
 You can actually do a git pull from anywhere in the your local git tree. But you must be in the tree.
 
@@ -20,11 +19,9 @@ You can actually do a git pull from anywhere in the your local git tree. But you
 
 To make a new file, you should create it normally, by whatever procedure, on the linux system. You can play with the file. It is your private file. When you want the file added to the git archive you need to (no quotes in your actual command):
 
-**git add** "your-file-name"
-
-**git ci** "your-file-name"
-
-**git push**
+      git add    "your-new-file-name"
+      git commit "your-new-file-name"
+      git push
 
 Note that you cannot successfully complete a "push" if you local git version is not up to date with the current master archive. You will get an error message when you try the "push". The solution is to do a "git pull" and then to try the "push" again.
 
