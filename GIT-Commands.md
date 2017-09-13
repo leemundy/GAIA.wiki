@@ -1,3 +1,12 @@
+### How to get your first GAIA git repository
+
+In a fresh user account, there will of course be no GAIA repository. So the very first time you will need to create one. Typically
+
+      git clone https://github.com/leemundy/GAIA
+
+which will create a new directory, **GAIA**, in the directory from where you issued this command.
+
+
 ### Updating your local version of the GAIA Git repository. 
 
 Your local version of all files is NOT automatically updated. You need to "pull" down the latest version to remain in sync with the git archive. Generally, you should do this every time you start to work. The process is painless.
