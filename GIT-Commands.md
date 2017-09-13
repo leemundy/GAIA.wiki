@@ -50,7 +50,7 @@ No No No. Do NOT use the linux rm command. That will only remove it from your pe
 
 ### Help on git
 
-Other than via google, and looking on [github][https://github.com], there are some quick ways on the unix command line to get help. Here are some examples:
+Other than via google, and looking on [github](https://github.com), there are some quick ways on the unix command line to get help. Here are some examples:
 
       git --help
       man git
