@@ -69,3 +69,10 @@ If you want to be more gentle first, you can use git status to see what git thin
        git status
 
 The most likely situation is that you have made local changes but (1) not committed them, (2) not added them, or (3) done a unix level "rm" or "mv"... which is bad. If you have manipulated (rm, mv) files that are registered in the git repository (add and commit), you easiest fix is to "undo" what you did and re-do the same action with the appropriate git command ("git rm" or "git mv").
+
+Is your problem that you deleted a file locally but you want it back... it is there in the web-page but you cannot seem to get it to download... The likely problem is that you removed it locally so the repository now thinks
+that you don't want it. Use
+
+     git checkout "file name"
+
+Again "git status" is useful for looking for the source of your troubles.
