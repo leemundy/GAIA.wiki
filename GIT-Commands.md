@@ -29,7 +29,7 @@ Note that you cannot successfully complete a "push" if you local git version is 
 
 If you have a number of files to add, you need to do the "git add" above for each file individually. Fortunately, you can do the commit and push globally.... but be careful all files that have been "add"ed anywhere in your git tree will be pushed up to the master. The commands are:
 
-      git ci
+      git commit
       git push
 
 ### Moving a file from one directory to another in a git tree
@@ -37,7 +37,7 @@ If you have a number of files to add, you need to do the "git add" above for eac
 Say you want to move "file-name" to an existing sub-directory in your current directory. Then
 
       git mv "file-name" "target-directory-name"
-      git ci
+      git commit
       git push
 
 ### Removing a file from a git tree
@@ -45,7 +45,7 @@ Say you want to move "file-name" to an existing sub-directory in your current di
 No No No. Do NOT use the linux rm command. That will only remove it from your person git tree but it is still on the secret git listing of tree contents and will be re-loaded whenever you do a "git pull". You need...
 
       git rm "file-name"
-      git ci
+      git commit
       git push
 
 ### Help on git
