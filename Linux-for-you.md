@@ -37,6 +37,8 @@ mkdir "directory-name" -- makes a new directory in your current directory locati
                  ls > <file-name>    sends a listing of the files in the current directory to the file named
                                       <file-name>
 
+"<"   ---     This symbol makes a program get its input from a file rather than the command line. The use would be:  my-program-executible < my-input-file
+
 "|"   ---   This is the "pipe" symbol. It tells the linux operating system to send the output from one command
                                   to the next command as its input. For example:
                                   "ls | grep fred" causes the output from "ls" which is a list of file names to 
