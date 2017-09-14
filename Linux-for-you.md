@@ -49,4 +49,6 @@ grep "expression" "file-name"  ---   grep allows you to search for every occuren
                                  There are some special characters that need to surrounded by " ", but standard
                                  alphnumeric characters are find.
 
+awk '{command-string}' "file-name"  --- awk is an amazing program that can do lots of things with an ascii table file. Fundamentally, it reads the file line-by-line and parses each line into "words" separated by spaces. "Words" can contain numbers or letters or both. If a set of one or more "words" contains pure numbers, awk can perform simple numerical operations on the numbers in one or more "words" to produce an output number. Its flexibility is best illustrated in some of the scripts which are in the next section.
+
 ## Examples of useful scripts
