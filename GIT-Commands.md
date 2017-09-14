@@ -57,3 +57,15 @@ Other than via [google](https://www.google.com/), and looking on [github](https:
       git add --help
 
 The last example shows that on each "git verb" (**add** in this case) you can get more detailed help.
+
+### Is your git repository not properly uploading or downloading files?
+
+Most likely you are not properly synced with the parent repository. First thing to try is to pull down the latest version. Don't worry, this will not remove any new files that you have created; do worry that it will try to merge any files existing in the repository that you have modified but not committed and pushed. It should warn you about this and give you options... so...
+
+       git pull
+
+If you want to be more gentle first, you can use git status to see what git thinks has changed on your local repository and the status of those changes.
+
+       git status
+
+The most likely situation is that you have made local changes but (1) not committed them, (2) not added them, or (3) done a unix level "rm" or "mv"... which is bad. If you have manipulated (rm, mv) files that are registered in the git repository (add and commit), you easiest fix is to "undo" what you did and re-do the same action with the appropriate git command ("git rm" or "git mv").
