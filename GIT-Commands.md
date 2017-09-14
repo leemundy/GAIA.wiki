@@ -4,7 +4,7 @@ In a fresh user account, there will of course be no GAIA repository. So the very
 
       git clone https://github.com/leemundy/GAIA
 
-which will create a new directory, **GAIA**, in the directory from where you issued this command.
+which will create a new directory, **GAIA**, in the directory from where you issued this command. You will get an error of there is an pre-existing directory with that name.
 
 ### Updating your local version of the GAIA Git repository. 
 
