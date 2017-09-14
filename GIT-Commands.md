@@ -76,3 +76,7 @@ that you don't want it. Use
      git checkout "file name"
 
 Again "git status" is useful for looking for the source of your troubles.
+
+### Personal Working files in your local repository are allowed!
+
+You can work in your local git repository. Recreate files. Edit files. Delete files. For example, if you are downloading from an archive and are not sure of the result; doing it many times trying to get the right output. Just DO NOT "git add" the files until you feel that you are ready for the team to know about your new file. Once you do a "git add" then a "git commit" from anywhere in the tree will commit all files that have been added locally -- and everyone will have the files added to their repository when they do a "git pull". Again, "git status" will tell you about files that you have created in your git tree but not added or committed. Don't panic... it is fine... if these are working files and you don't need/want the team to see them. 
