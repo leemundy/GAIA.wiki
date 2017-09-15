@@ -3,7 +3,9 @@
 Enter the rough hours on each week that you worked. You can record them each time that you work in a week and do the sum at the end of the week or first of the next week.
 
 Sept 11 - 15
-Friday, Sept 15: 1:30 pm- 3:30 pm
+Wednesday, Sept 13 1:00 pm - 2;00 pm (1 hr)
+Friday, Sept 15: 1:30 pm- 3:30 pm  (2 hr)
+Total: 3 hr
 
 Sept 18 - 22
 
