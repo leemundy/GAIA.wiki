@@ -2,7 +2,7 @@
 Enter the rough hours on each week that you worked. You can record them each time that you work in a week and do the sum at the end of the week or first of the next week.
 
 Sept 11 - 15
-
+3
 Sept 18 - 22 
 
 Sept 25 - 29
