@@ -25,4 +25,5 @@ Sept 25 - 29
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
 Friday, Sept 15: Set up github on computer, learned how to download data from vizier database and how to cross match with vizier
+
 Monday, Sept 18: Downloaded tgas and wright data from vizier, cross matched the two data sets with each other, and cross matched the resulting data set with 2mass, created a jupyter notebook and started plotting the data
