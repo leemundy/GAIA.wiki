@@ -28,4 +28,4 @@ Friday, Sept 15: Set up github on computer, learned how to download data from vi
 
 Monday, Sept 18: Downloaded tgas and wright data from vizier, cross matched the two data sets with each other, and cross matched the resulting data set with 2mass, created a jupyter notebook and started plotting the data. 
 
-Thursday, Sept 21: In jupyter notebook, calculated distances of the stars and absolute magnitude. Plotted histograms and plots of temperature vs. magnitude. 
+Thursday, Sept 21: In jupyter notebook, calculated distances of the stars, Plotted histograms and plots of temperature vs. magnitude. Still need to work on determining absolute magnitude of stars. 
