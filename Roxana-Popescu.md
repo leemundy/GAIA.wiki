@@ -12,6 +12,8 @@ Sept 18 - 22
 
 Monday, Sept 18: 3:00 pm - 5:00 pm (2 hr)
 
+Thursday, Sept 21: 1:00 pm - 3:00 pm (2hr)
+
 Sept 25 - 29
 
 ........
@@ -24,4 +26,6 @@ Enter information about what you are working on and what you have completed. Thi
 
 Friday, Sept 15: Set up github on computer, learned how to download data from vizier database and how to cross match with vizier
 
-Monday, Sept 18: Downloaded tgas and wright data from vizier, cross matched the two data sets with each other, and cross matched the resulting data set with 2mass, created a jupyter notebook and started plotting the data
+Monday, Sept 18: Downloaded tgas and wright data from vizier, cross matched the two data sets with each other, and cross matched the resulting data set with 2mass, created a jupyter notebook and started plotting the data. 
+
+Thursday, Sept 21: In jupyter notebook, calculated distances of the stars and absolute magnitude. Plotted histograms and plots of temperature vs. magnitude. 
