@@ -12,7 +12,7 @@ Sept 18 - 22
 
 Monday, Sept 18: 3:00 pm - 5:00 pm (2 hr)
 
-Thursday, Sept 21: 1:00 pm - 3:00 pm (2hr)
+Thursday, Sept 21: 1:00 pm - 3:00 pm (2 hr)
 
 Sept 25 - 29
 
