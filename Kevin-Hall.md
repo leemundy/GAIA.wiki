@@ -14,3 +14,9 @@ Sept 25 - 29
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+September 20th 2017
+I had trouble downloading the correct file types from Vizier. I thought I downloaded .vot files, but they were actaully .html files. I was unable to read the files into jupyter notebook due to the error in downloading. 
+
+September 22nd 2017
+I received help and was able to resolve the issue with the .vot files. This allowed me to progress through the lab work. I made several plots and histograms, and answered the questions brought up in the packet. 
