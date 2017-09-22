@@ -32,4 +32,4 @@ Monday, Sept 18: Downloaded tgas and wright data from vizier, cross matched the 
 
 Thursday, Sept 21: In jupyter notebook, calculated distances of the stars, Plotted histograms and plots of temperature vs. magnitude. Still need to work on determining absolute magnitude of stars. 
 
-Friday, Sept 22: Determined absolute magnitudes of stars. Plotted H-R diagram. For data cross matched with 2Mass, I plotted histograms of G and J magnitude bands. Histogram of K magnitude band is not working. Redid H-R diagram for 2Mass data. 
+Friday, Sept 22: Determined absolute magnitudes of stars. Plotted H-R diagram. For data cross matched with 2Mass, I plotted histograms of G and J magnitude bands. Histogram of K magnitude band is not working. Redid H-R diagram for 2Mass data. Need to plot color-color diagrams. 
