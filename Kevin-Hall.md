@@ -6,6 +6,8 @@ Sept 11 - 15
 
 Sept 18 - 22 
 
+5 hours
+
 Sept 25 - 29
 
 ........
