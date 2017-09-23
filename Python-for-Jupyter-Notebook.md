@@ -7,6 +7,11 @@ In order to have access to special functions and capabilities you need to import
      import numpy.ma as ma
      from astropy.table import Table
 
+### Dealing with Arrays
+     X = []            makes an array with no member values (length 0)
+     X = [1.0,4.0,5.0] makes a 3-member array with these values
+     X.append(value)   append value to array X making one longer
+
 ### Plotting 
 
      plt.xlabel('X-axis Label')
@@ -30,6 +35,10 @@ Arrays can have masks associated with them which are parallel True/False Boolean
      xMasked = ma.masked_outside(x,l1,l2)   Marks invalid values of x outside of the interval l1,l2
      yMasked = ma.array(y,mask=XMasked.mask) copies the mask from XMasked to create the mask for the y array.
 
+Again, a masked array has an array of values and a companion mask array. You access the mask with ".mask" appended to the name of the array. You can find out the number of unmasked values in an array with:
+
+     xMasked.count()    so for example  print("number of unmasked values: ",xMasked.count())
+
 #### Handling astropy tables
 
      t = Table.read('table.vot',format='votable')   read a votable format external file in the "t" structure
@@ -37,4 +46,4 @@ Arrays can have masks associated with them which are parallel True/False Boolean
      t[n1:n2]                                       prints rows n1 to n2 from "t"
      print(t)                                       prints out a subset of values from "t"
      t.show_to_browser                              prints all table values in "t" to a new browser page
-     print(t)                                           prints some values from "t"
+     array = t["colname"]                           puts the values in the named column into the array
