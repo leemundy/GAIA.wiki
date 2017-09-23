@@ -5,6 +5,7 @@ In order to have access to special functions and capabilities you need to import
      import numpy as np
      import mathplotlib.pyplot as plt
      import numpy.ma as ma
+     from astropy.table import Table
 
 ### Plotting 
 
@@ -29,4 +30,11 @@ Arrays can have masks associated with them which are parallel True/False Boolean
      xMasked = ma.masked_outside(x,l1,l2)   Marks invalid values of x outside of the interval l1,l2
      yMasked = ma.array(y,mask=XMasked.mask) copies the mask from XMasked to create the mask for the y array.
 
-#### Handling 
+#### Handling astropy tables
+
+     t = Table.read('table.vot',format='votable')   read a votable format external file in the "t" structure
+     print(t.colnames)                              prints out the column name for "t"
+     t[n1:n2]                                       prints rows n1 to n2 from "t"
+     print(t)                                       prints out a subset of values from "t"
+     t.show_to_browser                              prints all table values in "t" to a new browser page
+     print(t)                                           prints some values from "t"
