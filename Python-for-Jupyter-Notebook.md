@@ -7,10 +7,14 @@ In order to have access to special functions and capabilities you need to import
      import numpy.ma as ma
      from astropy.table import Table
 
-### Dealing with Arrays
+### Dealing with Arrays and sets
      X = []            makes an array with no member values (length 0)
      X = [1.0,4.0,5.0] makes a 3-member array with these values
-     X.append(value)   append value to array X making one longer
+     X.append(value)   append value to array X making X-array one longer
+     Z = set()         a set is a non-ordered collection of unique entries; no duplicates allowed
+     Z = set(X)        where X is an array; then Z will only contain the unique entries in X
+     Z = set('abavabaf') Z will only contain "a", "b", "v", "f"
+     "a" in z          tests whether "a" is in z and returns True if it is, else it returns False
 
 ### Plotting 
 
@@ -39,11 +43,18 @@ Again, a masked array has an array of values and a companion mask array. You acc
 
      xMasked.count()    so for example  print("number of unmasked values: ",xMasked.count())
 
+Masks are cumulative so if you have multiple mask conditions, failure on any one results in the value being masked.
+
 #### Handling astropy tables
+
+There are astropy webpages about the table format and table manipulation. I have summarized some of the ways to manipulate tables below.
 
      t = Table.read('table.vot',format='votable')   read a votable format external file in the "t" structure
      print(t.colnames)                              prints out the column name for "t"
      t[n1:n2]                                       prints rows n1 to n2 from "t"
+     t[1]["colname"]                                returns the value in line 1 of "colname"
+     t.columns[1]                                   returns column 1 values
+     t.columns[0:2]                                 returns a new table with columns 0,1,2
      print(t)                                       prints out a subset of values from "t"
      t.show_to_browser                              prints all table values in "t" to a new browser page
      array = t["colname"]                           puts the values in the named column into the array
