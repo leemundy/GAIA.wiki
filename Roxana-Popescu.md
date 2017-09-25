@@ -8,7 +8,7 @@ Wednesday, Sept 13: 1:00 pm - 2:00 pm (1 hr)
 
 Friday, Sept 15: 1:30 pm- 3:30 pm  (2 hr)
 
-Sept 18 - 22 (Total = 7 hr)
+Sept 18 - 22 (Total: 7 hr)
 
 Monday, Sept 18: 3:00 pm - 5:00 pm (2 hr)
 
