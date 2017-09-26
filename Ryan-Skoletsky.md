@@ -1,13 +1,15 @@
 ### Work Time Record
 
-     Enter the rough hours each week that you worked. You can record them each time that you work in a week and do the sum at the end of the week or first of the next week.
+Enter the rough hours each week that you worked. You can record them each time that you work in a week and do the sum at the end of the week or first of the next week.
 
 **Week of September 11-15:**
+
 Wednesday, September 13: 1:00-1:50 pm (1 hour)
 Friday, September 15: 1:30-3:30 pm (2 hours)
 _Total Hours of Work this Week: 3 hours_
 
 **Week of September 18-22:**
+
 Monday, September 18: 3:00-5:00 pm (2 hours)
 Tuesday, September 19: 8:00-9:00 am (1 hour)
 Wednesday, September 20: 9:45-11:45 am (2 hours)
