@@ -1,4 +1,4 @@
-     ### Work Time Record
+### Work Time Record
 
      Enter the rough hours each week that you worked. You can record them each time that you work in a week and do the sum at the end of the week or first of the next week.
 
@@ -20,7 +20,7 @@ Tuesday, September 26: 8:00-9:00 am (1 hour)
 Wednesday, September 27: 9:45-11:45 am (2 hours)
 _Total Hours of Work this Week: 5 hours_
 
-     ### Work Log
+### Work Log
 
      Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
