@@ -42,6 +42,7 @@ Arrays can have masks associated with them which are parallel True/False Boolean
 Again, a masked array has an array of values and a companion mask array. You access the mask with ".mask" appended to the name of the array. You can find out the number of unmasked values in an array with:
 
      xMasked.count()    so for example  print("number of unmasked values: ",xMasked.count())
+     XX = xMasked.compress()    creates array XX which only contains the unmasked values and has no mask itself
 
 Masks are cumulative so if you have multiple mask conditions, failure on any one results in the value being masked.
 
