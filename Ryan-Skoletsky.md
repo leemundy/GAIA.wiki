@@ -26,7 +26,9 @@ _Total Hours of Work this Week: 5 hours_
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
-**Wednesday, September 27:** Should plot the parallax error versus parallax (scatter plot), plot the distance error versus distance (scatter plot), histogram of parallax error, histogram of distance error; look at TGAS vs. Wright temperatures/colors/spectral types to see why there are unusually few cooler (small, colder) stars in Teff distribution; work on Spectral Energy Distribution (SED), look at limitations of catalogs, consequences of selection effects
+**Wednesday, September 27:** For the beginning portion of my time working on the computer, I was having a lot of problem with git pull, git add, and git commit. The terminal was giving me error messages saying that the master branch had diverged from my branch and that the merge was not completed. I spent a long time trying to figure out the error messages and resolve the conflicts and finally was able to fit my git, merge with the master, and do a pull and commit of my notebook.
+
+Should plot the parallax error versus parallax (scatter plot), plot the distance error versus distance (scatter plot), histogram of parallax error, histogram of distance error; look at TGAS vs. Wright temperatures/colors/spectral types to see why there are unusually few cooler (small, colder) stars in Teff distribution; work on Spectral Energy Distribution (SED), look at limitations of catalogs, consequences of selection effects
 
 **Tuesday, September 26:** 
 
