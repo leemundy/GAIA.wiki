@@ -22,3 +22,6 @@ I had trouble downloading the correct file types from Vizier. I thought I downlo
 
 September 22nd 2017
 I received help and was able to resolve the issue with the .vot files. This allowed me to progress through the lab work. I made several plots and histograms, and answered the questions brought up in the packet. 
+
+September 27th 2017
+I had issues with my Git tree. I had files that were not up to date with the Git repository, so I was unable to execute "git pull". I was able to resolve the issue by using "git commit -a", and following up with a git push to update my local repository. 
