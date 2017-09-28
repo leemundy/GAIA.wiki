@@ -18,6 +18,8 @@ Sept 25 - 29
 
 Monday, Sept 25: 3:00 pm - 5:00 pm (2 hr)
 
+Thursday, Sept 28 1:00 pm - 3:20 pm (2 hr 20 min)
+
 ........
 
 ........
@@ -35,3 +37,5 @@ Thursday, Sept 21: In jupyter notebook, calculated distances of the stars, Plott
 Friday, Sept 22: Determined absolute magnitudes of stars. Plotted H-R diagram. For data cross matched with 2Mass, I plotted histograms of G and J magnitude bands. Histogram of K magnitude band is not working. Redid H-R diagram for 2Mass data. Need to plot color-color diagrams. 
 
 Monday, Sept 25: Was able to plot histogram of K magnitude band by putting in a range of values into the histogram. Plotted a color-color diagram of G-K vs. G-J. Need to plot more color-color diagrams. 
+
+Thursday, Sept 28: Had problems viewing jupyter notebooks because of merge in github. Reverted to previous version of notebooks. Plotted color-color diagram of J-K vs G-J, and H-K vs. J-H.  Values of J-K and G-J of 4 indicated a problem in data. Magnitudes greater than 10 for G,J, K, and H were removed to remove values of 4 from diagrams. 
