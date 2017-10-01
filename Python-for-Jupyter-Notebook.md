@@ -60,7 +60,14 @@ There are astropy webpages about the table format and table manipulation. I have
      t.show_to_browser                              prints all table values in "t" to a new browser page
      array = t["colname"]                           puts the values in the named column into the array
 
-
+In some cases, such as flags in the 2MASS catalog (Qfl), votable represents ascii characters as byte-ascii. You see see if this is true by doing type(array[0]) -- that is type on one element of the array. If you print one element of the array with a standard print statement, the output will be "b.AAA" instead of "AAA". With such variable types, you cannot do a "normal" comparison (assuming A = "A", if(A == "A") will yield a false. The way to test the votable 2MASS flags Qfl is
+     Jmags = t1("Jmag")
+     Qflags = t1("Qfl")
+     for i in range(0,len(QFlags):
+         if(QFlags[I][0] == ord("U")):
+             Jmags.mask[I] = True
+This sequence will mask any Jmags element which has a "U" quality of detection flag; "U" means undetected.
+            
 #### Handling pandas dataframe (From reference https://gist.github.com/bsweger/e5817488d161f37dcbd2)
  
      List unique values in a DataFrame column                     df['Column Name'].unique()
