@@ -65,10 +65,10 @@ In some cases, such as flags in the 2MASS catalog (Qfl), votable represents asci
      Jmags = t1("Jmag")
      Qflags = t1("Qfl")
      for i in range(0,len(QFlags):
-         if(QFlags[I][0] == ord("U")):
-             Jmags.mask[I] = True
+         if(QFlags[i][0] == ord("U")):
+             Jmags.mask[i] = True
 
-This sequence will mask any Jmags element which has a "U" quality of detection flag; "U" means undetected.
+This sequence will mask any Jmags members which have a "U" quality of detection flag for J-band; "U" means undetected.
             
 #### Handling pandas dataframe (From reference https://gist.github.com/bsweger/e5817488d161f37dcbd2)
  
