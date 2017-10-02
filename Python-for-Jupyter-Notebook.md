@@ -60,12 +60,14 @@ There are astropy webpages about the table format and table manipulation. I have
      t.show_to_browser                              prints all table values in "t" to a new browser page
      array = t["colname"]                           puts the values in the named column into the array
 
-In some cases, such as flags in the 2MASS catalog (Qfl), votable represents ascii characters as byte-ascii. You see see if this is true by doing type(array[0]) -- that is type on one element of the array. If you print one element of the array with a standard print statement, the output will be "b.AAA" instead of "AAA". With such variable types, you cannot do a "normal" comparison (assuming A = "A", if(A == "A") will yield a false. The way to test the votable 2MASS flags Qfl is
+In some cases, such as flags in the 2MASS catalog (Qfl), votable represents ascii characters as byte-ascii. You see see if this is true by doing type(array[0]) -- that is type on one element of the array. If you print one element of the array with a standard print statement, the output will be "b.AAA" instead of "AAA". With such variable types, you cannot do a "normal" comparison (assuming A = "A", if(A == "A") will yield a false. The way to test the votable 2MASS flags Qfl is to use the "ord" function. Below is the code for masking all J-band data that do not have a Qfl value of "A". You can do the same for H and K.
 
      Jmags = t1("Jmag")
      Qflags = t1("Qfl")
-     for i in range(0,len(QFlags):
-         if(QFlags[i][0] == ord("U")):
+     for i in range(0,len(QFlags)):
+         if(QFlags[i][0] == ord("A")):
+             Jmags.mask[i] = False
+         else:
              Jmags.mask[i] = True
 
 This sequence will mask any Jmags members which have a "U" quality of detection flag for J-band; "U" means undetected.
