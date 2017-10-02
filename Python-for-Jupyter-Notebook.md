@@ -16,11 +16,6 @@ In order to have access to special functions and capabilities you need to import
      Z = set('abavabaf') Z will only contain "a", "b", "v", "f"
      "a" in z          tests whether "a" is in z and returns True if it is, else it returns False
 
-### Simple Statistics on 1-D arrays
-
-     Avg = np.mean(Array)   Avg is the mean or average of the non-masked values in "Array"
-     Std = np.std(Array)    Std is the standard deviation of the non-masked values in "Array"
-
 ### Plotting 
 
      plt.xlabel('X-axis Label')
@@ -65,96 +60,84 @@ There are astropy webpages about the table format and table manipulation. I have
      t.show_to_browser                              prints all table values in "t" to a new browser page
      array = t["colname"]                           puts the values in the named column into the array
 
-In some cases, such as flags in the 2MASS catalog (Qfl), votable represents ascii characters as byte-ascii. You see see if this is true by doing type(array[0]) -- that is type on one element of the array. If you print one element of the array with a standard print statement, the output will be "b.AAA" instead of "AAA". With such variable types, you cannot do a "normal" comparison (assuming A = "A", if(A == "A") will yield a false. The way to test the votable 2MASS flags Qfl is to use the "ord" function. Below is the code for masking all J-band data that do not have a Qfl value of "A". You can do the same for H and K.
 
-     Jmags = t1("Jmag")
-     QFlags = t1("Qfl")
-     for i in range(0,len(QFlags)):
-         if(QFlags[i][0] == ord("A")):
-             Jmags.mask[i] = False
-         else:
-             Jmags.mask[i] = True
-
-This sequence will mask any Jmags members which have a "U" quality of detection flag for J-band; "U" means undetected.
-            
-#### Handling pandas dataframe (From reference https://gist.github.com/bsweger/e5817488d161f37dcbd2)
- 
+#### Handling pandas dataframe (also From reference https://gist.github.com/bsweger/e5817488d161f37dcbd2)
+     Get list from pandas DataFrame column headers                list(my_dataframe) OR list(my_dataframe.columns.values)
      List unique values in a DataFrame column                     df['Column Name'].unique()
      Convert Series datatype to numeric                           pd.to_numeric(df['Column Name'])
           (will error if column has non-numeric values)
      Convert Series datatype to numeric                           pd.to_numeric(df['Column Name'], errors='coerce')
           (changing non-numeric values to NaN)
 
+     Grab DataFrame rows where column has certain values          df = df[df.column.isin(valuelist)]
+          valuelist = ['value1', 'value2', 'value3']
 
-##### Grab DataFrame rows where column has certain values
-valuelist = ['value1', 'value2', 'value3']
-df = df[df.column.isin(valuelist)]
 
-##### Grab DataFrame rows where column doesn't have certain values
+     Grab DataFrame rows where column doesn't have certain values
 valuelist = ['value1', 'value2', 'value3']
 df = df[~df.column.isin(value_list)]
 
-##### Delete column from DataFrame
+     Delete column from DataFrame
 del df['column']
 
-##### Select from DataFrame using criteria from multiple columns
+     Select from DataFrame using criteria from multiple columns
 ##### (use `|` instead of `&` to do an OR)
 newdf = df[(df['column_one']>2004) & (df['column_two']==9)]
 
-##### Rename several DataFrame columns
+     Rename several DataFrame columns
 df = df.rename(columns = {
     'col1 old name':'col1 new name',
     'col2 old name':'col2 new name',
     'col3 old name':'col3 new name',
 })
 
-##### Lower-case all DataFrame column names
+     Lower-case all DataFrame column names
 df.columns = map(str.lower, df.columns)
 
-##### Even more fancy DataFrame column re-naming
+     Even more fancy DataFrame column re-naming
 ###### lower-case all DataFrame column names (for example)
 df.rename(columns=lambda x: x.split('.')[-1], inplace=True)
 
-##### Loop through rows in a DataFrame
+     Loop through rows in a DataFrame
 ##### (if you must)
 for index, row in df.iterrows():
     print index, row['some column']
 
-##### Much faster way to loop through DataFrame rows
+     Much faster way to loop through DataFrame rows
 ##### if you can work with tuples
 for row in df.itertuples():
     print(row)
 
 
 ### Next few examples show how to work with text data in Pandas.
-##### Full list of .str functions: http://pandas.pydata.org/pandas-docs/stable/text.html
+     Full list of .str functions: http://pandas.pydata.org/pandas-docs/stable/text.html
 
-##### Slice values in a DataFrame column (aka Series)
+     Slice values in a DataFrame column (aka Series)
 df.column.str[0:2]
 
-##### Lower-case everything in a DataFrame column
+     Lower-case everything in a DataFrame column
 df.column_name = df.column_name.str.lower()
 
-##### Get length of data in a DataFrame column
+     Get length of data in a DataFrame column
 df.column_name.str.len()
 
-##### Sort dataframe by multiple columns
+     Sort dataframe by multiple columns
 df = df.sort(['col1','col2','col3'],ascending=[1,1,0])
 
-##### Get top n for each group of columns in a sorted dataframe
+     Get top n for each group of columns in a sorted dataframe
 ##### (make sure dataframe is sorted first)
 top5 = df.groupby(['groupingcol1', 'groupingcol2']).head(5)
 
-##### Grab DataFrame rows where specific column is null/notnull
+     Grab DataFrame rows where specific column is null/notnull
 newdf = df[df['column'].isnull()]
 
-##### Select from DataFrame using multiple keys of a hierarchical index
+     Select from DataFrame using multiple keys of a hierarchical index
 df.xs(('index level 1 value','index level 2 value'), level=('level 1','level 2'))
 
 
 
 
-#### Change all NaNs to None (useful before loading to a db)
+     Change all NaNs to None (useful before loading to a db)
 df = df.where((pd.notnull(df)), None)
 
 #### More pre-db insert cleanup...make a pass through the dataframe, stripping whitespace
