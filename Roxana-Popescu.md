@@ -4,23 +4,28 @@ Enter the rough hours on each week that you worked. You can record them each tim
 
 Sept 11 - 15 (Total: 2 hr)
 
-Friday, Sept 15: 1:30 pm- 3:30 pm  (2 hr)
+   Friday, Sept 15: 1:30 pm- 3:30 pm  (2 hr)
 
 Sept 18 - 22 (Total: 7 hr)
 
-Monday, Sept 18: 3:00 pm - 5:00 pm (2 hr)
+   Monday, Sept 18: 3:00 pm - 5:00 pm (2 hr)
 
-Thursday, Sept 21: 1:00 pm - 3:00 pm (2 hr)
+   Thursday, Sept 21: 1:00 pm - 3:00 pm (2 hr)
 
-Friday, Sept 22: 1:00 pm - 4:00 pm (3 hr)
+   Friday, Sept 22: 1:00 pm - 4:00 pm (3 hr)
 
 Sept 25 - 29 (Total: 7 hr 20 min)
 
-Monday, Sept 25: 3:00 pm - 5:00 pm (2 hr)
+   Monday, Sept 25: 3:00 pm - 5:00 pm (2 hr)
 
-Thursday, Sept 28: 1:00 pm - 3:20 pm (2 hr 20 min)
+   Thursday, Sept 28: 1:00 pm - 3:20 pm (2 hr 20 min)
 
-Friday, Sept 29: 1:00 pm - 4:00 pm (3 hr)
+   Friday, Sept 29: 1:00 pm - 4:00 pm (3 hr)
+
+Oct 2 - 6 (Total:)
+
+   Monday, Oct 2: 3:00 pm - 5:00 pm (2 hr)
+ 
 ........
 
 ........
@@ -42,4 +47,6 @@ Monday, Sept 25: Was able to plot histogram of K magnitude band by putting in a 
 Thursday, Sept 28: Had problems viewing jupyter notebooks because of merge in github. Reverted to previous version of notebooks. Plotted color-color diagram of J-K vs G-J, and H-K vs. J-H.  Values of J-K and G-J of 4 indicated a problem in data. Magnitudes greater than 10 for G,J, K, and H were removed to remove values of 4 from diagrams. 
 
 Friday, Sept 29: Plotted histograms or errors in distance and in parallax, plotted error vs. distance and error vs. parallax for TGAS-Wright data. For the data that was cross matched with 2mass, I tried to find values of the Qfl that are not 'AAA' in order to not use those data points when determining color index. I was able to convert Qfl values from bytes to strings. I need to store the values in a list or array and then find the indices where the value of Qfa is not 'AAA'. I will not use those indices when calculating color index. 
+
+Monday, Oct 2: Masked values of J,H and K magnitudes for which Qfl value was not A. Plotted color-color diagrams for G vs. G-J, G-K vs. G-J, and J-H vs. H-K. For the G vs. G-K, there appeared another blob of points around values of G-K that were around -4. For values of G-J that are less than -2, most of the distances between matched stars are greater than 3 arcseconds. This may indicate that there are duplicate matches within the data between TGAS stars and 2Mass stars. I also looked at the distances between matched stars for G-H, and G-K values less than -2, and noticed that there were fewer values than for G-J and that those matches also had distances of greater than 3 arcseconds. I plotted errors in magnitude vs magnitude for J,H and K and noticed little correlation between magnitude and error in magnitude. However, every plot has a gap between magnitudes that go up to 10 and magnitudes that are around 14. 
 
