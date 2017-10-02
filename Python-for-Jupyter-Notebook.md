@@ -16,6 +16,11 @@ In order to have access to special functions and capabilities you need to import
      Z = set('abavabaf') Z will only contain "a", "b", "v", "f"
      "a" in z          tests whether "a" is in z and returns True if it is, else it returns False
 
+### Simple Statistics on 1-D arrays
+
+     Avg = np.mean(Array)   Avg is the mean or average of the non-masked values in "Array"
+     Std = np.std(Array)    Std is the standard deviation of the non-masked values in "Array"
+
 ### Plotting 
 
      plt.xlabel('X-axis Label')
