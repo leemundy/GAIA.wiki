@@ -24,7 +24,7 @@ _Total Hours of Work this Week: 5 hours_
 
 **Week of October 2-6:**
 
-Monday, October 2: 3:00-5:00 pm (2 hours)
+Monday, October 2: 3:00-5:00 pm (2 hours)  
 _Total Hours of Work this Week: 2 hours_
 
 ### Work Log
