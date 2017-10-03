@@ -9,7 +9,10 @@ Sept 18 - 22
 5 hours
 
 Sept 25 - 29
+Total Week hours: 6
 
+October 2 - 6
+_Monday (10/2):_ 1.5 hours
 ........
 
 ........
@@ -17,11 +20,20 @@ Sept 25 - 29
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
-September 20th 2017
-I had trouble downloading the correct file types from Vizier. I thought I downloaded .vot files, but they were actaully .html files. I was unable to read the files into jupyter notebook due to the error in downloading. 
+October 2nd 2017
+I worked remotely from my personal computer. I continued my effort to figure out how to mask the magnitude(J/G/K) array values with the Flag(AAA) values. I was unable to accomplish this goal, I plan to discuss this for Tuesday's (10/3) meeting. I also noticed that I must not have saved my edit to this wiki page last Friday (10/29) because I did not update my work log. I corrected this issue. 
 
-September 22nd 2017
-I received help and was able to resolve the issue with the .vot files. This allowed me to progress through the lab work. I made several plots and histograms, and answered the questions brought up in the packet. 
+September 29th 2017
+I corrected the issue with the copied arrays to ensure my code works the same each time. I also investigated how to mask an array to account for the Flag values(AAA). I attempted multiple strategies, I was unable to get them to work. 
 
 September 27th 2017
-I had issues with my Git tree. I had files that were not up to date with the Git repository, so I was unable to execute "git pull". I was able to resolve the issue by using "git commit -a", and following up with a git push to update my local repository. I cross matched with 2Mass and created some histograms for the apparent/absolute magnitude in G/K/J band. I also created a distance vs error in the distance plot. I need to give that plot another look because I do not believe I found the error in distance correctly. I also need to create color-color plots.  
+I had issues with my Git tree. I had files that were not up to date with the Git repository, so I was unable to execute "git pull". I was able to resolve the issue by using "git commit -a", and following up with a git push to update my local repository. I cross matched with 2Mass and created some histograms for the apparent/absolute magnitude in G/K/J band. I also created a distance vs error in the distance plot. I need to give that plot another look because I do not believe I found the error in distance correctly. I also need to create color-color plots.
+
+September 22nd 2017
+I received help and was able to resolve the issue with the .vot files. This allowed me to progress through the lab work. I made several plots and histograms, and answered the questions brought up in the packet.
+
+September 20th 2017
+I had trouble downloading the correct file types from Vizier. I thought I downloaded .vot files, but they were actually .html files. I was unable to read the files into jupyter notebook due to the error in downloading. 
+
+
+
