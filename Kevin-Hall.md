@@ -11,14 +11,20 @@ Sept 18 - 22
 Sept 25 - 29
 Total Week hours: 6
 
-October 2 - 6
-_Monday (10/2):_ 1.5 hours
+October 2 - 6  
+_Monday (10/2):_ 1.5 hours  
+_Wednesday (10/4)_: 2 hours
+  
+
 ........
 
 ........
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+  
+October 4th 2017
+I had trouble figuring out how to mask each magnitude value against the Qfl array (AAA). I discovered that I had a syntax error when assigning boolean values to the masked array. Once I was able to finish the masking, I created several color-magnitude diagrams and the error in magnitude vs the magnitude.   
 
 October 2nd 2017
 I worked remotely from my personal computer. I continued my effort to figure out how to mask the magnitude(J/G/K) array values with the Flag(AAA) values. I was unable to accomplish this goal, I plan to discuss this for Tuesday's (10/3) meeting. I also noticed that I must not have saved my edit to this wiki page last Friday (10/29) because I did not update my work log. I corrected this issue. 
