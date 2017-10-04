@@ -25,13 +25,19 @@ _Total Hours of Work this Week: 5 hours_
 **Week of October 2-6:**
 
 Monday, October 2: 3:00-5:00 pm (2 hours)  
-_Total Hours of Work this Week: 2 hours_
+Tuesday, October 3: 8:00-9:00 am (1 hour)  
+Wednesday, October 4: 9:45-11:45 am (2 hours)  
+_Total Hours of Work this Week: 5 hours_
 
 ### Work Log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
 **Future:** Look at TGAS vs. Wright temperatures/colors/spectral types to see why there are unusually few cooler (small, colder) stars in Teff distribution; work on Spectral Energy Distribution (SED); look at limitations of catalogs, consequences of selection effects; pick up on work from last time (fixing color-magnitude diagrams, looking at spectral type, doing luminosity class distinctions)
+
+**Wednesday, October 4:** f
+
+**Tuesday, October 3:** f
 
 **Monday, October 2:** Starting up in Linux, I downloaded the new file with the work for the computer lab and made sure my git was up to date and synced with the master git. With this done, I got to working on the tasks given in the new computer lab work. Using the helpful script on the wiki, I got rid of the "bad" flags for the data. Next, I found the averages of the errors in magnitude and magnitudes for each different band and calculated the ratio of error to magnitude. Based on this, I answered the question of how these quantities compare in my text file under my work area. Next, I worked on plotting the color-magnitude diagrams for all of the listed color indices, using VT to represent G. Noticing that each plot had regions of unusual outliers (strange values of the color indices), I wrote an if/else statement that would display the angular distance for any star whose color index was what I found "strange." This showed me that these outlier stars always have angular distances (d_arcsec) that are either very close to 5 or very close to 0 for all of the color indices. This is something that I must look into further. Moving on, I looked at all of the spectral types of the catalog stars and began thinking about what they mean and luminosity classes. I will pick up on this work next time.
 
