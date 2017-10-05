@@ -34,19 +34,24 @@ Oct 2 - 6 (Total:)
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
-Friday, Sept 15: Set up github on computer, learned how to download data from vizier database and how to cross match with vizier
-
-Monday, Sept 18: Downloaded tgas and wright data from vizier, cross matched the two data sets with each other, and cross matched the resulting data set with 2mass, created a jupyter notebook and started plotting the data. 
-
-Thursday, Sept 21: In jupyter notebook, calculated distances of the stars, Plotted histograms and plots of temperature vs. magnitude. Still need to work on determining absolute magnitude of stars. 
-
-Friday, Sept 22: Determined absolute magnitudes of stars. Plotted H-R diagram. For data cross matched with 2Mass, I plotted histograms of G and J magnitude bands. Histogram of K magnitude band is not working. Redid H-R diagram for 2Mass data. Need to plot color-color diagrams. 
-
-Monday, Sept 25: Was able to plot histogram of K magnitude band by putting in a range of values into the histogram. Plotted a color-color diagram of G-K vs. G-J. Need to plot more color-color diagrams. 
-
-Thursday, Sept 28: Had problems viewing jupyter notebooks because of merge in github. Reverted to previous version of notebooks. Plotted color-color diagram of J-K vs G-J, and H-K vs. J-H.  Values of J-K and G-J of 4 indicated a problem in data. Magnitudes greater than 10 for G,J, K, and H were removed to remove values of 4 from diagrams. 
+Monday, Oct 2: Masked values of J,H and K magnitudes for which Qfl value was not A. Plotted color-color diagrams for G vs. G-J, G-K vs. G-J, and J-H vs. H-K. For the G vs. G-K, there appeared another blob of points around values of G-K that were around -4. For values of G-J that are less than -2, most of the distances between matched stars are greater than 3 arcseconds. This may indicate that there are duplicate matches within the data between TGAS stars and 2Mass stars. I also looked at the distances between matched stars for G-H, and G-K values less than -2, and noticed that there were fewer values than for G-J and that those matches also had distances of greater than 3 arcseconds. I plotted errors in magnitude vs magnitude for J,H and K and noticed little correlation between magnitude and error in magnitude. However, every plot has a gap between magnitudes that go up to 10 and magnitudes that are around 14. 
 
 Friday, Sept 29: Plotted histograms or errors in distance and in parallax, plotted error vs. distance and error vs. parallax for TGAS-Wright data. For the data that was cross matched with 2mass, I tried to find values of the Qfl that are not 'AAA' in order to not use those data points when determining color index. I was able to convert Qfl values from bytes to strings. I need to store the values in a list or array and then find the indices where the value of Qfa is not 'AAA'. I will not use those indices when calculating color index. 
 
-Monday, Oct 2: Masked values of J,H and K magnitudes for which Qfl value was not A. Plotted color-color diagrams for G vs. G-J, G-K vs. G-J, and J-H vs. H-K. For the G vs. G-K, there appeared another blob of points around values of G-K that were around -4. For values of G-J that are less than -2, most of the distances between matched stars are greater than 3 arcseconds. This may indicate that there are duplicate matches within the data between TGAS stars and 2Mass stars. I also looked at the distances between matched stars for G-H, and G-K values less than -2, and noticed that there were fewer values than for G-J and that those matches also had distances of greater than 3 arcseconds. I plotted errors in magnitude vs magnitude for J,H and K and noticed little correlation between magnitude and error in magnitude. However, every plot has a gap between magnitudes that go up to 10 and magnitudes that are around 14. 
+Thursday, Sept 28: Had problems viewing jupyter notebooks because of merge in github. Reverted to previous version of notebooks. Plotted color-color diagram of J-K vs G-J, and H-K vs. J-H.  Values of J-K and G-J of 4 indicated a problem in data. Magnitudes greater than 10 for G,J, K, and H were removed to remove values of 4 from diagrams. 
+
+Monday, Sept 25: Was able to plot histogram of K magnitude band by putting in a range of values into the histogram. Plotted a color-color diagram of G-K vs. G-J. Need to plot more color-color diagrams. 
+
+Friday, Sept 22: Determined absolute magnitudes of stars. Plotted H-R diagram. For data cross matched with 2Mass, I plotted histograms of G and J magnitude bands. Histogram of K magnitude band is not working. Redid H-R diagram for 2Mass data. Need to plot color-color diagrams. 
+
+Thursday, Sept 21: In jupyter notebook, calculated distances of the stars, Plotted histograms and plots of temperature vs. magnitude. Still need to work on determining absolute magnitude of stars. 
+
+Monday, Sept 18: Downloaded tgas and wright data from vizier, cross matched the two data sets with each other, and cross matched the resulting data set with 2mass, created a jupyter notebook and started plotting the data. 
+
+Friday, Sept 15: Set up github on computer, learned how to download data from vizier database and how to cross match with vizier
+
+
+
+
+
 
