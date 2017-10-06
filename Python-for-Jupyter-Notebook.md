@@ -68,6 +68,14 @@ BE WARNED: a = b  where a and b are numpi arrays is NOT the same as a = 1 * b. I
 If you later do: a = 2.0 * a, then "a" becomes a separate array and the values in "b" are not changed. If however, you
 to a[i] = 2 * a[i]  then "a" remains pointing to "b" and the values of "b" are altered.
 
+MASKING A ROW IN AN ASTROPY TABLE:
+
+        row = t1[i]        # where "i" is the index number of the line to be masked
+        idx = row._index
+        cols = row._table.columns.values()   # this gets the names of all columns and put them into a list
+        for col in cols:                     # this looks over the list of column names
+            col.mask[i] = True               # this sets the mask to True (hidden) for the data in each column
+
 #### Handling pandas dataframe (also From reference https://gist.github.com/bsweger/e5817488d161f37dcbd2)
      Get list from pandas DataFrame column headers                list(my_dataframe) OR list(my_dataframe.columns.values)
      List unique values in a DataFrame column                     df['Column Name'].unique()
