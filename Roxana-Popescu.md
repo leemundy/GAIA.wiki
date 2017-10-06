@@ -28,7 +28,7 @@ Oct 2 - 6 (Total: 6 hr 45 min)
 
    Thursday, Oct 5: 1:00 pm - 2:25 pm (1 hr 25 min) 
 
-   Friday, Oct 6: 12:40 - 4:00 (3 hr 20 min)
+   Friday, Oct 6: 12:40 pm - 4:00 pm (3 hr 20 min)
  
 ........
 
