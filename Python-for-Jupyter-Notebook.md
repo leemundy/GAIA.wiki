@@ -42,7 +42,7 @@ Arrays can have masks associated with them which are parallel True/False Boolean
 Again, a masked array has an array of values and a companion mask array. You access the mask with ".mask" appended to the name of the array. You can find out the number of unmasked values in an array with:
 
      xMasked.count()    so for example  print("number of unmasked values: ",xMasked.count())
-     XX = xMasked.compress()    creates array XX which only contains the unmasked values and has no mask itself
+     XX = xMasked.compressed()    creates array XX which only contains the unmasked values and has no mask itself
 
 Masks are cumulative so if you have multiple mask conditions, failure on any one results in the value being masked.
 
@@ -50,7 +50,7 @@ Masks are cumulative so if you have multiple mask conditions, failure on any one
 
 There are astropy webpages about the table format and table manipulation. I have summarized some of the ways to manipulate tables below.
 
-     t = Table.read('table.vot',format='votable')   read a votable format external file in the "t" structure
+     t = Table.read('table.vot',format='votable')   read a vo table format external file in the "t" structure
      print(t.colnames)                              prints out the column name for "t"
      t[n1:n2]                                       prints rows n1 to n2 from "t"
      t[1]["colname"]                                returns the value in line 1 of "colname"
@@ -60,6 +60,13 @@ There are astropy webpages about the table format and table manipulation. I have
      t.show_to_browser                              prints all table values in "t" to a new browser page
      array = t["colname"]                           puts the values in the named column into the array
 
+An astropy table includes a shadow mask array: each column in the table is astropy masked array. When you
+do the command "array = t["colname"]", "array" is an array of the values and the mask. In fact, if you just execute this one command, there is not a new object created; "array" is a pointer to the array in the table structure. Thus
+simple operations on "array" affect the values in the table.
+
+BE WARNED: a = b  where a and b are numpi arrays is NOT the same as a = 1 * b. In the first case "a" is a pointer to the "b" array. In the second case, "a" and "b" start at different memory locations and hence are independent arrays.
+If you later do: a = 2.0 * a, then "a" becomes a separate array and the values in "b" are not changed. If however, you
+to a[i] = 2 * a[i]  then "a" remains pointing to "b" and the values of "b" are altered.
 
 #### Handling pandas dataframe (also From reference https://gist.github.com/bsweger/e5817488d161f37dcbd2)
      Get list from pandas DataFrame column headers                list(my_dataframe) OR list(my_dataframe.columns.values)
