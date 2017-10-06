@@ -12,8 +12,10 @@ Sept 25 - 29
 Total Week hours: 6
 
 October 2 - 6  
-_Monday (10/2):_ 1.5 hours  
+_Monday (10/2):_ 1.5 hours 
+_Tuesday (10/3):_ 1 hour 
 _Wednesday (10/4)_: 2 hours
+_Friday (10/6)_: 3 hours 
   
 
 ........
@@ -22,6 +24,9 @@ _Wednesday (10/4)_: 2 hours
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+October 6th 2017  
+I began creating plots such as Gmag vs Jmag, Gmag vs J-G, etc and noticed I still had several outliers/duplicates in my plots. I initially masked the x and y arrays in the plots to manually remove the duplicates, but that did not fully solve the problem. I read through the code about how to remove duplicates by masking entire rows in a table. After removing these duplicate sources, I created a few plots and noticed a great improvement without the need for any further masking.  
   
 October 4th 2017
 I had trouble figuring out how to mask each magnitude value against the Qfl array (AAA). I discovered that I had a syntax error when assigning boolean values to the masked array. Once I was able to finish the masking, I created several color-magnitude diagrams and the error in magnitude vs the magnitude.   
