@@ -22,11 +22,13 @@ Sept 25 - 29 (Total: 7 hr 20 min)
 
    Friday, Sept 29: 1:00 pm - 4:00 pm (3 hr)
 
-Oct 2 - 6 (Total:)
+Oct 2 - 6 (Total: 6 hr 45 min)
 
    Monday, Oct 2: 3:00 pm - 5:00 pm (2 hr)
 
    Thursday, Oct 5: 1:00 pm - 2:25 pm (1 hr 25 min) 
+
+   Friday, Oct 6: 12:40 - 4:00 (3 hr 20 min)
  
 ........
 
@@ -36,7 +38,9 @@ Oct 2 - 6 (Total:)
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
-Thursday, Oct 4: Read through Making_SEDs python notebook and copied some of the code in my notebook to get rid of duplicate matches. Need to verify that it worked correctly. 
+Friday October 6: Masked rows of stars that do not have a QFL value of A, stars from wright that are more than 4'' away from TGAS positions, stars that are duplicates, stars with Dup = 1, and stars that have J-G greater than 5 sigma from mean. Converted luminosity classes to numbers and plotted color indices against absolute magnitude. Downloaded the final catalog data from vizier and Xmatch. 
+
+Thursday, Oct 5: Read through Making_SEDs python notebook and copied some of the code in my notebook to get rid of duplicate matches. Need to verify that it worked correctly. 
 
 Monday, Oct 2: Masked values of J,H and K magnitudes for which Qfl value was not A. Plotted color-color diagrams for G vs. G-J, G-K vs. G-J, and J-H vs. H-K. For the G vs. G-K, there appeared another blob of points around values of G-K that were around -4. For values of G-J that are less than -2, most of the distances between matched stars are greater than 3 arcseconds. This may indicate that there are duplicate matches within the data between TGAS stars and 2Mass stars. I also looked at the distances between matched stars for G-H, and G-K values less than -2, and noticed that there were fewer values than for G-J and that those matches also had distances of greater than 3 arcseconds. I plotted errors in magnitude vs magnitude for J,H and K and noticed little correlation between magnitude and error in magnitude. However, every plot has a gap between magnitudes that go up to 10 and magnitudes that are around 14. 
 
