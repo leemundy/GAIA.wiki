@@ -42,7 +42,9 @@ Monday, Oct 9: 3:00 om  - 5:00 pm (2 hr)
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
-**Friday October 6: **Masked rows of stars that do not have a QFL value of A, stars from wright that are more than 4'' away from TGAS positions, stars that are duplicates, stars with Dup = 1, and stars that have J-G greater than 5 sigma from mean. Converted luminosity classes to numbers and plotted color indices against absolute magnitude. Downloaded the final catalog data from vizier and Xmatch. 
+Monday, October 9: Read in final catalog data into the two notebooks and ran notebooks to check to see that the new data resulted in plots similar to the first data. Used code from making_SEDs python notebook to create histograms, mean and standard deviation for absolute magnitudes in temperature ranges of 500K. 
+
+Friday October 6: Masked rows of stars that do not have a QFL value of A, stars from wright that are more than 4'' away from TGAS positions, stars that are duplicates, stars with Dup = 1, and stars that have J-G greater than 5 sigma from mean. Converted luminosity classes to numbers and plotted color indices against absolute magnitude. Downloaded the final catalog data from vizier and Xmatch. 
 
 Thursday, Oct 5: Read through Making_SEDs python notebook and copied some of the code in my notebook to get rid of duplicate matches. Need to verify that it worked correctly. 
 
