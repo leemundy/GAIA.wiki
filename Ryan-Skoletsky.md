@@ -29,11 +29,20 @@ Tuesday, October 3: 8:00-9:00 am (1 hour)
 Wednesday, October 4: 9:45-11:45 am (2 hours)  
 _Total Hours of Work this Week: 5 hours_
 
+**Week of October 9-13:**
+
+Monday, October 9: 3:00-5:00 pm (2 hours)  
+Tuesday, October 10: 8:00-9:00 am (1 hour)  
+Wednesday, October 11: 9:45-11:45 am (2 hours)  
+_Total Hours of Work this Week: 5 hours_
+
 ### Work Log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
 **Future:** Look at TGAS vs. Wright temperatures/colors/spectral types to see why there are unusually few cooler (small, colder) stars in Teff distribution; work on Spectral Energy Distribution (SED); look at limitations of catalogs, consequences of selection effects; pick up on work from last time (fixing color-magnitude diagrams, looking at spectral type, doing luminosity class distinctions); discriminating luminosity class for color-magnitude diagrams; answer questions you haven't done; rest of paper
+
+**Monday, October 9:** 
 
 **Wednesday, October 4:** Today, I worked on fixing my masking of the unwanted (undetected or poor quality detection) stars in the catalog. I figured out how the system of the letters (i.e. AAA) corresponds to the quality for the J, H, and K bands, respectively, and was able to correctly mask all of the bad detections. This made my new table purified. I then went back to my color-magnitude plots of the various colors and found that some of the outliers whose d_arcsec values were close to 0 were removed. However, there is still one star that repeatedly comes up as an outlier in the color-magnitude plots and whose d_arcsec is about 0.05 (close to 0). Yet, its detection quality was AAA, so I am leaving it in the data for now and will try to see if it is a duplicate, resulting from proper motion, a weird star, etc. Next, I looked at the spectral types in the catalog and thought about how they convey information. With help from Lee Mundy's code online, I set up the code to "translate" luminosity classes into more workable numbers. This will allow for discrimination based on luminosity class. One thing I have to do next time is go back and comment on my code for the luminosity class translation so I remember how it works/what it did. Also, I need to answer the thought questions about the color-magnitude diagrams and spectral types and finish the work from October 2nd.
 
