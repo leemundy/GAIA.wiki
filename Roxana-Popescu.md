@@ -2,33 +2,37 @@
 
 Enter the rough hours on each week that you worked. You can record them each time that you work in a week and do the sum at the end of the week or first of the next week.
 
-Sept 11 - 15 (Total: 2 hr)
+**Sept 11 - 15 (Total: 2 hr)**
 
-   Friday, Sept 15: 1:30 pm- 3:30 pm  (2 hr)
+Friday, Sept 15: 1:30 pm- 3:30 pm  (2 hr)
 
-Sept 18 - 22 (Total: 7 hr)
+**Sept 18 - 22 (Total: 7 hr)**
 
-   Monday, Sept 18: 3:00 pm - 5:00 pm (2 hr)
+Monday, Sept 18: 3:00 pm - 5:00 pm (2 hr)
 
-   Thursday, Sept 21: 1:00 pm - 3:00 pm (2 hr)
+Thursday, Sept 21: 1:00 pm - 3:00 pm (2 hr)
 
-   Friday, Sept 22: 1:00 pm - 4:00 pm (3 hr)
+Friday, Sept 22: 1:00 pm - 4:00 pm (3 hr)
 
-Sept 25 - 29 (Total: 7 hr 20 min)
+**Sept 25 - 29 (Total: 7 hr 20 min)**
 
-   Monday, Sept 25: 3:00 pm - 5:00 pm (2 hr)
+Monday, Sept 25: 3:00 pm - 5:00 pm (2 hr)
 
-   Thursday, Sept 28: 1:00 pm - 3:20 pm (2 hr 20 min)
+Thursday, Sept 28: 1:00 pm - 3:20 pm (2 hr 20 min)
 
-   Friday, Sept 29: 1:00 pm - 4:00 pm (3 hr)
+Friday, Sept 29: 1:00 pm - 4:00 pm (3 hr)
 
-Oct 2 - 6 (Total: 6 hr 45 min)
+**Oct 2 - 6 (Total: 6 hr 45 min)**
 
-   Monday, Oct 2: 3:00 pm - 5:00 pm (2 hr)
+Monday, Oct 2: 3:00 pm - 5:00 pm (2 hr)
 
-   Thursday, Oct 5: 1:00 pm - 2:25 pm (1 hr 25 min) 
+Thursday, Oct 5: 1:00 pm - 2:25 pm (1 hr 25 min) 
 
-   Friday, Oct 6: 12:40 pm - 4:00 pm (3 hr 20 min)
+Friday, Oct 6: 12:40 pm - 4:00 pm (3 hr 20 min)
+
+**Oct 9 - 13 (Total: )**
+
+Monday, Oct 9: 3:00 om  - 5:00 pm (2 hr)
  
 ........
 
@@ -38,7 +42,7 @@ Oct 2 - 6 (Total: 6 hr 45 min)
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
-Friday October 6: Masked rows of stars that do not have a QFL value of A, stars from wright that are more than 4'' away from TGAS positions, stars that are duplicates, stars with Dup = 1, and stars that have J-G greater than 5 sigma from mean. Converted luminosity classes to numbers and plotted color indices against absolute magnitude. Downloaded the final catalog data from vizier and Xmatch. 
+**Friday October 6: **Masked rows of stars that do not have a QFL value of A, stars from wright that are more than 4'' away from TGAS positions, stars that are duplicates, stars with Dup = 1, and stars that have J-G greater than 5 sigma from mean. Converted luminosity classes to numbers and plotted color indices against absolute magnitude. Downloaded the final catalog data from vizier and Xmatch. 
 
 Thursday, Oct 5: Read through Making_SEDs python notebook and copied some of the code in my notebook to get rid of duplicate matches. Need to verify that it worked correctly. 
 
