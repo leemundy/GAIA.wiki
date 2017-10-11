@@ -26,10 +26,10 @@ To make a new file, you should create it normally, by whatever procedure, on the
 Note that you cannot successfully complete a "push" if you local git version is not up to date with the current master archive. You will get an error message when you try the "push". The solution is to do a "git pull" and then to try the "push" again.
 
 ### Adding only modified files
-git status
-git add -u
-git commit
-git push 
+      git status
+      git add -u
+      git commit
+      git push 
 
 ### Adding a number of new files to the git master
 
