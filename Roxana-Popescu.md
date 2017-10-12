@@ -32,7 +32,9 @@ Friday, Oct 6: 12:40 pm - 4:00 pm (3 hr 20 min)
 
 **Oct 9 - 13 (Total: )**
 
-Monday, Oct 9: 3:00 om  - 5:00 pm (2 hr)
+Monday, Oct 9: 3:00 pm  - 5:00 pm (2 hr)
+
+Thursday, Oct 12 1:00 pm - 3:00 pm (2 hr)
  
 ........
 
@@ -41,6 +43,8 @@ Monday, Oct 9: 3:00 om  - 5:00 pm (2 hr)
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Thursday, October 12: I created a new notebook, Making_SEDs, that reads in the final catalog. I then copied the code from the other notebook to mask the rows of data that are not good. I created a list of temperatures that are separated by 500 K. I assign each of the main sequence stars a temperature category based on whether or not it's temperature value is within 250 K of the temperature of the category. I then calculate the average of the temperature, the minimum temperature and the maximum temperature of each temperature category. I need to calculate the standard deviation of each temperature category. 
 
 Monday, October 9: Read in final catalog data into the two notebooks and ran notebooks to check to see that the new data resulted in plots similar to the first data. Used code from making_SEDs python notebook to create histograms, mean and standard deviation for absolute magnitudes in temperature ranges of 500K. 
 
