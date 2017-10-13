@@ -17,13 +17,19 @@ _Tuesday (10/3):_ 1 hour
 _Wednesday (10/4)_: 2 hours
 _Friday (10/6)_: 3 hours 
   
-
+October 9 - 13
+_Tuesday (10/10):_ 1 hour
+_Wednesday (10/04):_ 2 hours
+_Friday (10/13):_ 3 hours
 ........
 
 ........
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+October 13th 2017  
+I began by finalizing the script that placed each star into a separate temperature range (+-500). I was also able to filter out all stars that were not luminosity class V. With these two components done, I worked on creating the Absolute magnitude SED. I attempted to create one long cell that performed the two previous steps (Temp ranges, and class V stars), but I ran into bugs and the code took a long time to run. I plan to separate these cells to alleviate the run time and possibly remove any unexpected bugs. Once that is complete, the SED can be created. 
 
 October 6th 2017  
 I began creating plots such as Gmag vs Jmag, Gmag vs J-G, etc and noticed I still had several outliers/duplicates in my plots. I initially masked the x and y arrays in the plots to manually remove the duplicates, but that did not fully solve the problem. I read through the code about how to remove duplicates by masking entire rows in a table. After removing these duplicate sources, I created a few plots and noticed a great improvement without the need for any further masking.  
