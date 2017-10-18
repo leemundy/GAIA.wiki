@@ -36,11 +36,24 @@ Tuesday, October 10: 8:00-9:00 am (1 hour)
 Wednesday, October 11: 9:45-11:45 am (2 hours)  
 _Total Hours of Work this Week: 5 hours_
 
+**Week of October 16-20:**
+
+Monday, October 16: 3:00-5:00 pm (2 hours)  
+Tuesday, October 17: 8:00-9:00 am (1 hour)  
+Wednesday, October 18: 9:45-11:45 am (2 hours)  
+_Total Hours of Work this Week: 5 hours_
+
 ### Work Log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
 **Future:** Work on Spectral Energy Distribution (SED); look at limitations of catalogs, consequences of selection effects; pick up on work from last time (examining dispersion, histograms of absolute magnitudes in narrow temperature ranges, histograms for temperature ranges in luminosity class); blackbody radiation functionl; fix magnitudes and make SED correct (brighter for shorter wavelengths, proper spectrum shape)
+
+**Wednesday, October 18:** f
+
+**Tuesday, October 17:** f
+
+**Monday, October 16:** f
 
 **Wednesday, October 11:** Today, I read through the new files about the final standard catalog and what needs to be done for the next step working on the SEDs in temperature ranges. I worked for a bit updating my code and cleaning up my formatting so that it will be easy to work with for the SED portion. I looked up literature on the different photometric filter passbands to figure out temporary, rough estimates of the effective wavelength for each band. Using a series of loops, the distance modulus formula, and these effective wavelengths, I was able to make SEDs (absolute magnitude versus wavelength) for each 500 K temperature range. The plots had the correct points, with average absolute magnitudes in each band in each temperature range corresponding to the effective wavelength of that band. However, I ran into a weird problem where the graph looks like the exact opposite of how a spectrum should be, especially for hot stars: the absolute magnitude gets higher (dimmer) for shorter wavelengths instead of the other way around. I spent a while looking through my code for errors and inspecting the arrays for magnitudes from the catalog. As of now, I still don't know what is causing this, so I have to figure this out next time and make a correct SED for each temperature range.
 
