@@ -28,6 +28,9 @@ _Friday (10/13):_ 3 hours
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
+October 18th 2017  
+I had to alter my filter for the class V stars. I had too many stars fitting into the category of class V (~45000 sources). I altered the filter and trimmed the number down to ~22000. After I made this correction, the script that seperates each star into a specific temperature could not find any stars between 5000-5500K. I knew this could not be correct. I was able to adjust my code to be able to find the stars between 5000-5500K, but something unusual happened to my SED plots. It would only plot two data points, the average Bmag and average Vmag. For other plots, it only would plot one Absolute Magnitude value at 0.0 Effective Wavelength. There must be an obvious bug in my script, once I find it, The SED plots should be done, and I can begin the Chi squared analysis.
+
 October 13th 2017  
 I began by finalizing the script that placed each star into a separate temperature range (+-500). I was also able to filter out all stars that were not luminosity class V. With these two components done, I worked on creating the Absolute magnitude SED. I attempted to create one long cell that performed the two previous steps (Temp ranges, and class V stars), but I ran into bugs and the code took a long time to run. I plan to separate these cells to alleviate the run time and possibly remove any unexpected bugs. Once that is complete, the SED can be created. 
 
