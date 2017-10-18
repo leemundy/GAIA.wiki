@@ -16,6 +16,11 @@ In order to have access to special functions and capabilities you need to import
      Z = set('abavabaf') Z will only contain "a", "b", "v", "f"
      "a" in z          tests whether "a" is in z and returns True if it is, else it returns False
 
+### Two-Dimensional Arrays
+     X2D = np.zeros((3,5))   creates a 3 x 5 element 2-dimensional numpy array filled with zeros.
+                                  You can also use len(array) to specify the length: np.zeros((len(array),5))
+     X2D[i,j] = 2            assigns the value 2 to the i,j element of the array
+     X1D = X2D[i, : ]        copies all members of the 2-dimension into a 1-d array
 ### Plotting 
 
      plt.xlabel('X-axis Label')
