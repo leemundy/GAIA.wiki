@@ -41,6 +41,8 @@ Friday, Oct 13 1:00 pm - 4:00 pm (3 hr)
 **Oct 16 - 20 (Total:)**
 
 Monday, Oct 16: 3:00 pm - 5:00 pm (2 hr)
+
+Thursday, Oct 19: 1:00 pm - 3:20 pm (2 hr 20 min)
  
 ........
 
@@ -50,15 +52,17 @@ Monday, Oct 16: 3:00 pm - 5:00 pm (2 hr)
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
+Thursday, October 19: I determined the error in the mean magnitudes for each template by taking the standard deviation of the magnitudes for each template. I plotted the SEDs with the error bars. I found the template that best fits each star by calculating the chi^2 value for each color index of each template. As the error, I used the standard deviation of the color index of the template. The template with the smallest value of chi^2 was determined to be the best fitting template. Out of 19714 stars, only 346 have temperatures that match the best fit template. I calculated the differences between the effective temperature of each star and the best fit template temperature and plotted the differences in a histogram. The mean of the temperature differences is -3003 K and the standard deviation is 892 K. 
+
 Monday, October 15: I plotted the relative SEDs by subtracting the magnitude bands from G. I plotted the log of absolute magnitude for the absolute magnitude SED in order to get it to match the predicted plot.  
 
-Friday, October 13: I created temperature ranges and calculated the mean, standard deviation, minimum and maximum for each temperature. I then found the effective wavlengths for each filter and for each temperature range created a plot of the average absolute magnitude against effective wavelength of each filter.  
+Friday, October 13: I created temperature ranges and calculated the mean, standard deviation, minimum and maximum for each temperature. I then found the effective wavelengths for each filter and for each temperature range created a plot of the average absolute magnitude against effective wavelength of each filter.  
 
 Thursday, October 12: I created a new notebook, Making_SEDs, that reads in the final catalog. I then copied the code from the other notebook to mask the rows of data that are not good. I created a list of temperatures that are separated by 500 K. I assign each of the main sequence stars a temperature category based on whether or not it's temperature value is within 250 K of the temperature of the category. I then calculate the average of the temperature, the minimum temperature and the maximum temperature of each temperature category. I need to calculate the standard deviation of each temperature category. 
 
 Monday, October 9: Read in final catalog data into the two notebooks and ran notebooks to check to see that the new data resulted in plots similar to the first data. Used code from making_SEDs python notebook to create histograms, mean and standard deviation for absolute magnitudes in temperature ranges of 500K. 
 
-Friday October 6: Masked rows of stars that do not have a QFL value of A, stars from wright that are more than 4'' away from TGAS positions, stars that are duplicates, stars with Dup = 1, and stars that have J-G greater than 5 sigma from mean. Converted luminosity classes to numbers and plotted color indices against absolute magnitude. Downloaded the final catalog data from vizier and Xmatch. 
+Friday October 6: Masked rows of stars that do not have a QFL value of A, stars from Wright that are more than 4'' away from TGAS positions, stars that are duplicates, stars with Dup = 1, and stars that have J-G greater than 5 sigma from mean. Converted luminosity classes to numbers and plotted color indices against absolute magnitude. Downloaded the final catalog data from vizier and Xmatch. 
 
 Thursday, Oct 5: Read through Making_SEDs python notebook and copied some of the code in my notebook to get rid of duplicate matches. Need to verify that it worked correctly. 
 
