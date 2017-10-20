@@ -28,6 +28,9 @@ _Friday (10/13):_ 3 hours
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
+October 20th 2017  
+I was able to find the bug in my script that caused my plots to look very strange. I was not taking into account the mask values in the arrays. When I would go to take an average, it would yield 'nan'. I was able to correct this issue by writing if statements that filter for only non masked values. Once my plots were fixed, I worked on placing all of these Magnitude values into 2d arrays. I was able to store both the absolute and relative mag values into their own separate 2d arrays. It took a little trial and error to fully understand how to use the arrays. Now, I can plot the SED models much quicker and easier. Next, I will begin the X^2 analysis.
+
 October 18th 2017  
 I had to alter my filter for the class V stars. I had too many stars fitting into the category of class V (~45000 sources). I altered the filter and trimmed the number down to ~22000. After I made this correction, the script that seperates each star into a specific temperature could not find any stars between 5000-5500K. I knew this could not be correct. I was able to adjust my code to be able to find the stars between 5000-5500K, but something unusual happened to my SED plots. It would only plot two data points, the average Bmag and average Vmag. For other plots, it only would plot one Absolute Magnitude value at 0.0 Effective Wavelength. There must be an obvious bug in my script, once I find it, The SED plots should be done, and I can begin the Chi squared analysis.
 
