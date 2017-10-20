@@ -38,11 +38,13 @@ Thursday, Oct 12 1:00 pm - 3:00 pm (2 hr)
 
 Friday, Oct 13 1:00 pm - 4:00 pm (3 hr)
 
-**Oct 16 - 20 (Total:)**
+**Oct 16 - 20 (Total: 7 hr 20 min)**
 
 Monday, Oct 16: 3:00 pm - 5:00 pm (2 hr)
 
 Thursday, Oct 19: 1:00 pm - 3:20 pm (2 hr 20 min)
+
+Friday, Oct 20: 1:00 pm - 4:00 pm (3 hr)
  
 ........
 
@@ -51,6 +53,8 @@ Thursday, Oct 19: 1:00 pm - 3:20 pm (2 hr 20 min)
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Friday, October 20: On Thursday, I obtained a best fit template that was off by a lot from the actual value. I fixed an error in the loop that found the minimum value of chi^2 and I made the color index arrays masked. For some temperatures, the color indices, G-B and G-K showed up as NaN values. This was fixed by making the arrays masked. When testing the templates, I made sure to test stars that did not have any magnitudes masked. I also added another temperature template of 10500. The mean of the difference between the effective temperature of each star and the best fit template was calculated to be 253 K and the standard deviation was 452. I need to check the chi^2 analysis to see if there are any other errors that make the mean and standard deviation large. 
 
 Thursday, October 19: I determined the error in the mean magnitudes for each template by taking the standard deviation of the magnitudes for each template. I plotted the SEDs with the error bars. I found the template that best fits each star by calculating the chi^2 value for each color index of each template. As the error, I used the standard deviation of the color index of the template. The template with the smallest value of chi^2 was determined to be the best fitting template. Out of 19714 stars, only 346 have temperatures that match the best fit template. I calculated the differences between the effective temperature of each star and the best fit template temperature and plotted the differences in a histogram. The mean of the temperature differences is -3003 K and the standard deviation is 892 K. 
 
