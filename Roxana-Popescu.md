@@ -49,6 +49,7 @@ Friday, Oct 20: 1:00 pm - 4:00 pm (3 hr)
 **Oct 23 - 27 (Total:)**
 
 Monday, Oct 23: 3:30 pm - 5:00 pm (1 hr 30 min)
+
 ........
 
 ........
