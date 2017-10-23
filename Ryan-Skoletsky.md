@@ -43,27 +43,30 @@ Tuesday, October 17: 8:00-9:00 am (1 hour)
 Wednesday, October 18: 9:45-11:45 am (2 hours)  
 _Total Hours of Work this Week: 5 hours_
 
+**Week of October 23-27:**
+
+Monday, October 23: 3:00-5:00 pm (2 hours)  
+Tuesday, October 24: 8:00-9:00 am (1 hour)  
+Wednesday, October 25: 9:45-11:45 am (2 hours)  
+_Total Hours of Work this Week: 5 hours_
+
 ### Work Log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
+        Work logs are for my individual work in the computer lab on Mondays and Wednesdays. Tuesday meetings (as well as other meetings with the whole team) are not logged except for when there is important information which I wish to note for future reference because everyone is already present to discuss what we are doing.
+
 **Future:** Work on Spectral Energy Distribution (SED); look at limitations of catalogs, consequences of selection effects; pick up on work from last time (examining dispersion, histograms of absolute magnitudes in narrow temperature ranges, histograms for temperature ranges in luminosity class); blackbody radiation functionl; fix magnitudes and make SED correct (brighter for shorter wavelengths, proper spectrum shape)
 
-**Wednesday, October 18:** f
+**Wednesday, October 18:** Once I got set up, I first worked on fixing my SED plot. I looked into several Python commands and functions that allowed me to improve my graph, such as making the background black, enlarging the figure, using better colors, and setting appropriate axes. I also changed the y-axis of the graph to be relative to the G band (subtracting G magnitude) in order to help account for the fact that the filters all had different calibration points. The plot turned out like it should and looks quite nice. Next, I made an updated H-R diagram analog, plotting absolute G-J against temperature. The plot looks like a normal H-R diagram, but there are clumps of many stars at the same temperature, showing a bias in the catalogs. The rest of the time was devoted to trying to develop a fit for the templates based on chi-squared fitting in loops. I didn't quite finish this part, but I am making good progress.
 
-**Tuesday, October 17:** f
-
-**Monday, October 16:** f
+**Monday, October 16:** 
 
 **Wednesday, October 11:** Today, I read through the new files about the final standard catalog and what needs to be done for the next step working on the SEDs in temperature ranges. I worked for a bit updating my code and cleaning up my formatting so that it will be easy to work with for the SED portion. I looked up literature on the different photometric filter passbands to figure out temporary, rough estimates of the effective wavelength for each band. Using a series of loops, the distance modulus formula, and these effective wavelengths, I was able to make SEDs (absolute magnitude versus wavelength) for each 500 K temperature range. The plots had the correct points, with average absolute magnitudes in each band in each temperature range corresponding to the effective wavelength of that band. However, I ran into a weird problem where the graph looks like the exact opposite of how a spectrum should be, especially for hot stars: the absolute magnitude gets higher (dimmer) for shorter wavelengths instead of the other way around. I spent a while looking through my code for errors and inspecting the arrays for magnitudes from the catalog. As of now, I still don't know what is causing this, so I have to figure this out next time and make a correct SED for each temperature range.
-
-**Tuesday, October 10:** f
 
 **Monday, October 9:** After checking my work from last time, I answered the questions to think about on my text document on the Github (in the code section). Following this, I returned to finishing the discrimination of luminosity classes. This worked well, and I created arrays of the magnitudes for both luminosity class V (main sequence) and III (giant). Next, I remade my color-magnitude diagrams using only the stars on the main sequence or giant stars, and my results were interesting. I described what I found and what this means on my text file. The next step was to investigate the dispersion of data and make histograms/diagrams for small temperature ranges. As per the directions, the temperature ranges had a width of 500 K, and I looked to the code on the Github to try and make these ranges and mask other elements. After a bunch of errors, it eventually worked correctly, and, for each narrow temperature range, I printed the number of stars  in that range and the average effective temperature of the range. In addition, for each of the J, H, and K absolute magnitudes, I made histograms of these absolute magnitudes within the temperature range. Also, below each plot, I printed the standard deviation of that absolute magnitude in the temperature range to see how much dispersion there was. Typically, these standard deviations ranged from around 0.7 to around 1.3. For the next time, I plan on finishing up this work by also breaking it down into luminosity classes and interpreting the data to understand how our project will move on. 
 
 **Wednesday, October 4:** Today, I worked on fixing my masking of the unwanted (undetected or poor quality detection) stars in the catalog. I figured out how the system of the letters (i.e. AAA) corresponds to the quality for the J, H, and K bands, respectively, and was able to correctly mask all of the bad detections. This made my new table purified. I then went back to my color-magnitude plots of the various colors and found that some of the outliers whose d_arcsec values were close to 0 were removed. However, there is still one star that repeatedly comes up as an outlier in the color-magnitude plots and whose d_arcsec is about 0.05 (close to 0). Yet, its detection quality was AAA, so I am leaving it in the data for now and will try to see if it is a duplicate, resulting from proper motion, a weird star, etc. Next, I looked at the spectral types in the catalog and thought about how they convey information. With help from Lee Mundy's code online, I set up the code to "translate" luminosity classes into more workable numbers. This will allow for discrimination based on luminosity class. One thing I have to do next time is go back and comment on my code for the luminosity class translation so I remember how it works/what it did. Also, I need to answer the thought questions about the color-magnitude diagrams and spectral types and finish the work from October 2nd.
-
-**Tuesday, October 3:** f
 
 **Monday, October 2:** Starting up in Linux, I downloaded the new file with the work for the computer lab and made sure my git was up to date and synced with the master git. With this done, I got to working on the tasks given in the new computer lab work. Using the helpful script on the wiki, I got rid of the "bad" flags for the data. Next, I found the averages of the errors in magnitude and magnitudes for each different band and calculated the ratio of error to magnitude. Based on this, I answered the question of how these quantities compare in my text file under my work area. Next, I worked on plotting the color-magnitude diagrams for all of the listed color indices, using VT to represent G. Noticing that each plot had regions of unusual outliers (strange values of the color indices), I wrote an if/else statement that would display the angular distance for any star whose color index was what I found "strange." This showed me that these outlier stars always have angular distances (d_arcsec) that are either very close to 5 or very close to 0 for all of the color indices. This is something that I must look into further. Moving on, I looked at all of the spectral types of the catalog stars and began thinking about what they mean and luminosity classes. I will pick up on this work next time.
 
@@ -77,10 +80,4 @@ After resolving these problems, I set out to look more into the behavior of the 
 
 **Wednesday, September 20:**
 
-**Tuesday, September 19:**
-
 **Monday, September 18:**
-
-**Friday, September 15:**
-
-**Wednesday, September 13:**
