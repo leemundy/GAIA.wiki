@@ -48,7 +48,9 @@ Friday, Oct 20: 1:00 pm - 4:00 pm (3 hr)
  
 **Oct 23 - 27 (Total:)**
 
-Monday, Oct 23: 3:30 pm - 5:00 pm (1 hr 30 min)
+Monday, Oct 23: 3:00 pm - 5:00 pm (2 hr)
+
+Thursday, Oct 26: 1:00 pm - 3:20 pm (2 hr 20 min)
 
 ........
 
@@ -57,6 +59,8 @@ Monday, Oct 23: 3:30 pm - 5:00 pm (1 hr 30 min)
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Thursday, October 26: I created another vector that contains the category of each stars' distance for easier calculation. There appear to be no stars of around 3500 K temperature further than 100 pc, so for I removed that temperature category from the 150 pc and 200 pc templates. For each temperature category (except 3500 K), I plotted the relative SEDs of each of the different distance templates, with the errorbars representing the standard deviation of each point. 
 
 Monday, October 23: I made another notebook to calculate the templates for the three distance ranges: closer than 100 pc, between 100 and 150 pc, and between 150 and 200 pc. I created the templates, and I got some error messages about the templates for the stars further than 100 pc. I need to find out what is wrong in the calculation of the templates and I need to compare the templates to each other. 
 
