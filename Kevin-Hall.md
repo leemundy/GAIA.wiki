@@ -28,6 +28,9 @@ _Friday (10/13):_ 3 hours
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
+October 26th 2017  
+I made a lot of progress on my individual assignment. I began by investigating the group of stars in the G-J region of 0.0 to 0.5 range. After having python print out their RAs and DECs, I searched each star on the simbad catalog. Early on, I noticed a star that was classified as a IV star. I realized that my script was not properly filtering out non class V completely. The number of sources dropped by around ~1500. Once that issue was fixed, I continued the research in simbad. I noticed that several stars did not have any Radial Velocities recorded. There were also two stars that were inside of the the open star cluster, Cl Melotte 20 and had radial velocities/Proper motion listed. I also noticed that I did not update my hours for last week, I will make sure that I update that tomorrow during the lab session. 
+
 October 20th 2017  
 I was able to find the bug in my script that caused my plots to look very strange. I was not taking into account the mask values in the arrays. When I would go to take an average, it would yield 'nan'. I was able to correct this issue by writing if statements that filter for only non masked values. Once my plots were fixed, I worked on placing all of these Magnitude values into 2d arrays. I was able to store both the absolute and relative mag values into their own separate 2d arrays. It took a little trial and error to fully understand how to use the arrays. Now, I can plot the SED models much quicker and easier. Next, I will begin the X^2 analysis.
 
