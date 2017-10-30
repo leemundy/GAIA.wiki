@@ -54,6 +54,10 @@ Thursday, Oct 26: 1:00 pm - 3:20 pm (2 hr 20 min)
 
 Friday, Oct 27: 1:00 pm - 4:00 pm (3 hr)
 
+**Oct 30 - Nov 3 ()**
+
+Monday, Oct 30: 3:00 pm - 5:10 pm (2 hr)
+
 ........
 
 ........
@@ -61,6 +65,8 @@ Friday, Oct 27: 1:00 pm - 4:00 pm (3 hr)
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Monday, October 30: I modified the plots of difference in color index vs. wavelength for each temperature so that they would be more clear and I printed out the plots to a pdf. I made plots of difference in G-K vs. temperature category and of difference in G-B vs. temperature category and saved those plots to pdf. 
 
 Friday, October 27: I divided the standard deviation of each color index by the number of stars in the temperature category to get the error of the color index for each temperature category. I made an array of differences between the color indices of the 150 pc array compared to the 100 pc array and of the 200 pc array compared to the 100 pc array for each temperature range. If the error was greater than the error in the 100 pc value, it was included in the array. For each temperature range, I plotted the difference in color index between the 150 pc array compared to the 100 pc array and of the 200 pc array compared to the 100 pc array over wavelength, with errorbars. The errorbars are the errors in each of the color indices from both distance templates added in quadrature. From the plot, it looks like there might be some extinction. To check this, I will plot the color indices of 6000 K stars by distance to see if there is a systematic effect. 
 
