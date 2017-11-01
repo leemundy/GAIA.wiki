@@ -20,13 +20,17 @@ _Friday (10/6)_: 3 hours
 October 9 - 13
 _Tuesday (10/10):_ 1 hour
 _Wednesday (10/04):_ 2 hours
-_Friday (10/13):_ 3 hours
+_Friday (10/13):_ 3 hours  
+
 ........
 
 ........
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+November 1st 2017  
+I added the distance in parsecs to all of the stars that fell within the two regions of G-J. I also added the third table of stars that fell below the theoretical line in blue. I noticed that many of the stars were greater than roughly 100-130 parsecs away. I made a second HR-diagram plot that filtered any stars greater than 100 parsecs. The resulting plot appeared to be thinner along the main sequence. 
 
 October 27th 2017  
 I continued my work using the HR-diagram and simbad. I realized that my original filter for G-J values included stars that were right at the bottom line of the main sequence. The goal was to find stars that were well above that line to figure out what is causing the main sequence to be as wide as it is. I corrected this issue by simply decreasing the G and G-J values that stars could be. After I made the change, I finished the list of 20 stars in each zone. I found some interesting stars that I will need to think more about. The last thing I need to do is filter out stars below the main sequence line. I am currently trying to figure out how to find those stars without taking any stars above the line. 
