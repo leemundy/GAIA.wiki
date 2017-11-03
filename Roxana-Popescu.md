@@ -58,6 +58,8 @@ Friday, Oct 27: 1:00 pm - 4:00 pm (3 hr)
 
 Monday, Oct 30: 3:00 pm - 5:10 pm (2 hr)
 
+Thursday, Nov 2: 1:00 pm - 4:00 pm (2 hr 20 min)
+
 ........
 
 ........
@@ -65,6 +67,8 @@ Monday, Oct 30: 3:00 pm - 5:10 pm (2 hr)
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Thursday, November 2: I created distance categories of 20 pc for stars in the 6000 K temperature category and plotted the average color index for each distance category for each distance category. In order to see why the more distant stars that are cooler are bluer in plot of color index vs. temperature, I found the average temperature for each temperature category at each distance. 
 
 Monday, October 30: I modified the plots of difference in color index vs. wavelength for each temperature so that they would be more clear and I printed out the plots to a pdf. I made plots of difference in G-K vs. temperature category and of difference in G-B vs. temperature category and saved those plots to pdf. 
 
