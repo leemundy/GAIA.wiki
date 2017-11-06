@@ -73,7 +73,7 @@ _Work logs are for my individual work in the computer lab on Mondays and Wednesd
 
 **Wednesday, November 8:**
 
-**Monday, November 6:**
+**Monday, November 6:** I am continuing my work on examining the outlier stars whose absolute difference between effective and inferred temperatures is greater than or equal to 3 sigmas (three times the standard deviation of the differences). My Python code now checks all the stars in the catalog, and, if they are of good quality, finds the difference between effective and inferred temperatures. It also computes the absolute value of this array and finds the mean absolute difference and prints it. Now, my code checks if each absolute difference is equal or greater than 3 sigmas, and if it is, and if the Hipparcos identifier is a number (rather than N/A), the Hipparcos identifier is added to an array. Then, I can print this array to get the list of all of the Hipparcos identifiers for stars that are 3 sigma outliers. I am going through Simbad on the CDS portal and looking for strange features of these outlier stars to add to my table. This time, I am getting data on more stars and looking for broader trends to report on.
 
 **Wednesday, November 1:**
 
