@@ -50,6 +50,18 @@ Tuesday, October 24: 8:00-9:00 am (1 hour)
 Wednesday, October 25: 9:45-11:45 am (2 hours)  
 _Total Hours of Work this Week: 5 hours_
 
+**Week of October 30-November 3:**
+
+Monday, October 30: 2:30-5:00 pm (2.5 hours)  
+Wednesday, November 1: 9:45 am-12:15 pm (2.5 hours)  
+_Total Hours of Work this Week: 5 hours_
+
+**Week of November 6-10:**
+Monday, November 6: 3:00-5:00 pm (2 hours)  
+Tuesday, November 7: 8:00-9:00 am (1 hour)  
+Wednesday, November 8: 9:45-11:45 am (2 hours)
+_Total Hours of Work this Week: 5 hours_
+
 ### Work Log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
