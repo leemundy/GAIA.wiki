@@ -51,7 +51,6 @@ Wednesday, October 25: 9:45-11:45 am (2 hours)
 _Total Hours of Work this Week: 5 hours_
 
 **Week of October 30-November 3:**
-
 Monday, October 30: 2:30-5:00 pm (2.5 hours)  
 Wednesday, November 1: 9:45 am-12:15 pm (2.5 hours)  
 _Total Hours of Work this Week: 5 hours_
@@ -59,7 +58,7 @@ _Total Hours of Work this Week: 5 hours_
 **Week of November 6-10:**
 Monday, November 6: 3:00-5:00 pm (2 hours)  
 Tuesday, November 7: 8:00-9:00 am (1 hour)  
-Wednesday, November 8: 9:45-11:45 am (2 hours)
+Wednesday, November 8: 9:45-11:45 am (2 hours)  
 _Total Hours of Work this Week: 5 hours_
 
 ### Work Log
