@@ -71,6 +71,14 @@ _Work logs are for my individual work in the computer lab on Mondays and Wednesd
 
 **Future:** Think about blackbody radiation function for SEDs; make sure all filter band magnitudes are corrected for their different flux calibration points; make templates based on chi-squared fitting for small temperature ranges; write general program that will take as input a random star and figure out its spectrum
 
+**Wednesday, November 8:**
+
+**Monday, November 6:**
+
+**Wednesday, November 1:**
+
+**Monday, October 30:**
+
 **Wednesday, October 25:** 
 
 **Monday, October 23:**
