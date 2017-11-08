@@ -22,12 +22,18 @@ _Tuesday (10/10):_ 1 hour
 _Wednesday (10/04):_ 2 hours
 _Friday (10/13):_ 3 hours  
 
+November 6 - 10  
+_Tuesday_ 1 hour  
+_Wednesday_ 2 hours
 ........
 
 ........
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+November 8th 2017  
+I figured out how to make a normalized histogram in Python. I did not realize that there was a built in parameter for plt.hist. After I fixed that, I continued to look for the systematic problem/error in my X^2 code. I believe I found the issue. The problem was that I was inputting the incorrect theoretical color value for each template. I was inserting the same value, which happened to be B, into the theory. This explains why stars near the bottom right of HR diagram exhibited greater X^2 values than those at the top left. 
 
 November 1st 2017  
 I added the distance in parsecs to all of the stars that fell within the two regions of G-J. I also added the third table of stars that fell below the theoretical line in blue. I noticed that many of the stars were greater than roughly 100-130 parsecs away. I made a second HR-diagram plot that filtered any stars greater than 100 parsecs. The resulting plot appeared to be thinner along the main sequence. 
