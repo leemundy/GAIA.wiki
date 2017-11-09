@@ -54,14 +54,17 @@ Thursday, Oct 26: 1:00 pm - 3:20 pm (2 hr 20 min)
 
 Friday, Oct 27: 1:00 pm - 4:00 pm (3 hr)
 
-**Oct 30 - Nov 3 (Total: 7 hr 20 min)**
+**Oct 30 - Nov 3 (Total: 7 hr 30 min)**
 
-Monday, Oct 30: 3:00 pm - 5:10 pm (2 hr)
+Monday, Oct 30: 3:00 pm - 5:10 pm (2 hr 10 min)
 
 Thursday, Nov 2: 1:00 pm - 3:20 pm (2 hr 20 min)
 
 Friday, Nov 3: 1:00 pm - 4:00 pm (3 hr)
-........
+
+**Nov 6 - Nov 10 (Total:)**
+
+Monday, Nov 6: 3:00 pm - 5:00 pm (2 hr)
 
 ........
 
@@ -69,7 +72,9 @@ Friday, Nov 3: 1:00 pm - 4:00 pm (3 hr)
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
-Friday, November 3: I calculated the average absolute magnitude in each filter for all of the temperature and distance categories and plotted the absolute SED for each temperature range, with distance indicated on the plot. I also plotted the absolute SED by distance with temperature indicated on the plot. I need to find the absolute and relative SEDs for the stars not separated by distance and for each distance to plot the difference between the distributions for each temperature. 
+Monday, November 6: I created a template for all of the stars (not separated by distance). I plotted the difference in G-Mag between all stars and stars of each distance category. I plotted the difference by temperature and by distance. I also plotted the standard deviation of each G-Mag value for the standard template over the plot of the difference in G-B and the difference in G-K for each temperature. 
+
+Friday, November 3: I calculated the average absolute magnitude in each filter for all of the temperature and distance categories and plotted the absolute SED for each temperature range, with distance indicated on the plot. I also plotted the absolute SED by distance with temperature indicated on the plot. I need to find the absolute and relative SEDs for the stars not separated by distance and for each distance to plot the difference between G-Mag for each temperature. 
 
 Thursday, November 2: I created distance categories of 20 pc for stars in the 6000 K temperature category and plotted the average color index for each distance category for each distance category. In order to see why the more distant stars that are cooler are bluer in plot of color index vs. temperature, I found the average temperature for each temperature category at each distance. 
 
