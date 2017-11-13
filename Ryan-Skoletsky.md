@@ -63,6 +63,13 @@ Tuesday, November 7: 8:00-9:00 am (1 hour)
 Wednesday, November 8: 9:45-11:45 am (2 hours)  
 _Total Hours of Work this Week: 5 hours_
 
+**Week of November 13-17:**
+
+Monday, November 13: 3:00-5:00 pm (2 hours)  
+Tuesday, November 14: 8:00-9:00 am (1 hour)  
+Wednesday, November 15: 9:45-11:45 am (2 hours)  
+_Total Hours of Work this Week: 5 hours_
+
 ### Work Log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
@@ -70,6 +77,10 @@ Enter information about what you are working on and what you have completed. Thi
 _Work logs are for my individual work in the computer lab on Mondays and Wednesdays. Tuesday meetings (as well as other meetings with the whole team) are not logged except for when there is important information which I wish to note for future reference because everyone is already present to discuss what we are doing._
 
 **Future:** Think about blackbody radiation function for SEDs; make sure all filter band magnitudes are corrected for their different flux calibration points; make templates based on chi-squared fitting for small temperature ranges; write general program that will take as input a random star and figure out its spectrum
+
+**Wednesday, November 15:** 
+
+**Monday, November 13:** I will do some more work on the improved analysis of outliers in the template. In addition, I am starting to work on my project dealing with extinction. 
 
 **Wednesday, November 8:** Today, my goal is to start working on my improved work looking at outliers in the templates. As I discussed with Isabelle, this will deal with examining each template and finding those stars which are in the most extreme 1% of reduced chi squared values, and also considering that there might be greater uncertainties.
 
