@@ -62,7 +62,7 @@ Thursday, Nov 2: 1:00 pm - 3:20 pm (2 hr 20 min)
 
 Friday, Nov 3: 1:00 pm - 4:00 pm (3 hr)
 
-**Nov 6 - Nov 10 (Total: 7 hr)**
+**Nov 6 - 10 (Total: 7 hr)**
 
 Monday, Nov 6: 3:00 pm - 5:00 pm (2 hr)
 
@@ -70,13 +70,18 @@ Thursday, Nov 9: 1:00 pm - 3:00 pm (2 hr)
 
 Friday, Nov 10: 1:00 pm - 4:00 pm (3 hr)
 
-........
+**Nov 6 - 10 (Total: )**
 
+Monday, Nov 13: 3:00 pm - 5:00 pm (2 hr)
+
+........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
-Friday, November 10: I plotted the expected color excess for each wavelength based on predicted values of the A(v). I also plotted the color excess obtained for each wavelength for 150 pc and 200 pc. In order to find if there are stars that might contribute to dispersion I plotted histograms of G-K of all stars in the same temperature and distance categories. Some of the histograms show a second peak. I need to plot the coordinates of the 5000 K stars at 200 pc that are in the second peak to learn more about them.  
+Monday, November 13: I plotted the RA and Dec coordinates of the 5500 K stars at 200 parsecs that were in the second peak on the histogram (had G-K values between 1.7 and 2.0). I also plotted the coordinates of all stars at 5500 K and 200 parsecs for comparison. The 73 out of the total 640 stars do not appear to be distributed in any particular region. 
+
+Friday, November 10: I plotted the expected color excess for each wavelength based on predicted values of the A(v). I also plotted the color excess obtained for each wavelength for 150 pc and 200 pc. In order to find if there are stars that might contribute to dispersion I plotted histograms of G-K of all stars in the same temperature and distance categories. Some of the histograms show a second peak. I need to plot the coordinates of the 5500 K stars at 200 pc that are in the second peak to learn more about them.  
 
 Thursday, November 9: When plotting the color excess (difference in G-mag) for stars at different temperatures in the same distance range: the color excess should not vary by temperature. The plots do show some variation in color excess by temperature. I plotted the average color excess for all temperatures for 150 pc and 100 pc. I then calculated the weighted average of the color excess (weighted by the number of stars) and plotted that over the graphs of the average color excess. 
 
