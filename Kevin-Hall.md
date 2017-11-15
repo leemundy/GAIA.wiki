@@ -24,6 +24,11 @@ _Friday (10/13):_ 3 hours
 
 November 6 - 10  
 _Tuesday_ 1 hour  
+_Wednesday_ 2 hours  
+Friday_ 3 hours
+
+November 13 - 17  
+_Monday_ 4 hours  
 _Wednesday_ 2 hours
 ........
 
@@ -31,6 +36,9 @@ _Wednesday_ 2 hours
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+November 15th 2017  
+I compared the dispersion between the two sets of SED templates. The two sets were subgroups of Temperature and Color (G-K). The dispersion was calculated by comparing the standard deviation of the standard deviation for each Band in all templates. I determined that there did not appear to be a huge difference in the dispersion for the two template groups. After that, I made a third group of templates by splitting the temperatures up into a unique array of all measured temperatures in our catalog. As a result, I was given 38 different unique temperatures for class V stars. I made sure that the temperatures still fell within 4000-10500K. The jupyter cell requires a long time to run, so I will work on making it more efficient/easier to use. 
 
 November 8th 2017  
 I figured out how to make a normalized histogram in Python. I did not realize that there was a built in parameter for plt.hist. After I fixed that, I continued to look for the systematic problem/error in my X^2 code. I believe I found the issue. The problem was that I was inputting the incorrect theoretical color value for each template. I was inserting the same value, which happened to be B, into the theory. This explains why stars near the bottom right of HR diagram exhibited greater X^2 values than those at the top left. 
