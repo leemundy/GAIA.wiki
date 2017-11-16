@@ -74,10 +74,14 @@ Friday, Nov 10: 1:00 pm - 4:00 pm (3 hr)
 
 Monday, Nov 13: 3:00 pm - 5:00 pm (2 hr)
 
+Tuesday, Nov 16: 1:00 pm - 3:00 pm (2hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Tuesday, November 16: I cross matched the data with the SDSS catalog and downloaded the files. I tried uploading the data into the python notebook as a votable and as a csv but got an error saying that the number of headers does not match the number of columns. I also started working on the introduction to the final report. 
 
 Monday, November 13: I plotted the RA and Dec coordinates of the 5500 K stars at 200 parsecs that were in the second peak on the histogram (had G-K values between 1.7 and 2.0). I also plotted the coordinates of all stars at 5500 K and 200 parsecs for comparison. The 73 out of the total 640 stars do not appear to be distributed in any particular region. 
 
