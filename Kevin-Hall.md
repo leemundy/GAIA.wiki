@@ -30,12 +30,17 @@ Friday_ 3 hours
 November 13 - 17  
 _Monday_ 4 hours  
 _Wednesday_ 2 hours
+_Friday_ 3 hours
 ........
 
 ........
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+November 17th 2017  
+Today, I ran through my code that separates each by their temperature (Teff) value. I realized that there was a bug in my script because I found that the total number of stars between every temperature exceeded 20000. It was near ~49000. This implies that the filter for just class V stars was not working properly. I was unable to figure out the error in my code, but will be investigating it and should fix it by our Tuesday meeting. I also plotted the 2 sets of templates with their error in each band, one for Temp subgroups and one for color subgroups. The templates corresponding to the color subgroups showed noticeably smaller error bars. One apparent detail for the color subgroup templates is that the cooler stars have much bigger error bars. This appears to be the cause due to how the blackbody curve acts for cooler stars compared to hotter stars.  
+I also began to work on comparing templates between class V stars and the giant branch in the HR diagram. My goal is to compare the two templates and determine how much they are different from each other. 
 
 November 15th 2017  
 I compared the dispersion between the two sets of SED templates. The two sets were subgroups of Temperature and Color (G-K). The dispersion was calculated by comparing the standard deviation of the standard deviation for each Band in all templates. I determined that there did not appear to be a huge difference in the dispersion for the two template groups. After that, I made a third group of templates by splitting the temperatures up into a unique array of all measured temperatures in our catalog. As a result, I was given 38 different unique temperatures for class V stars. I made sure that the temperatures still fell within 4000-10500K. The jupyter cell requires a long time to run, so I will work on making it more efficient/easier to use. 
