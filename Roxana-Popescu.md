@@ -70,17 +70,23 @@ Thursday, Nov 9: 1:00 pm - 3:00 pm (2 hr)
 
 Friday, Nov 10: 1:00 pm - 4:00 pm (3 hr)
 
-**Nov 6 - 10 (Total: 2 hr)**
+**Nov 13 - 17 (Total: 7 hr)**
 
 Monday, Nov 13: 3:00 pm - 5:00 pm (2 hr)
 
 Thursday, Nov 16: 1:00 pm - 3:00 pm (2hr)
 
-Friday, Nov 17: 1:00 pm - 4:00 pm (2 hr)
+Friday, Nov 17: 1:00 pm - 4:00 pm (3 hr)
+
+**Nov  20 - 25 (Total: 2 hr)**
+
+Monday, Nov 20: 3:00 pm - 5:00 pm (2 hr)
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Monday, November 20: I plotted an H-R diagram of the stars from the SDSS catalog, and compared it to the H-R diagram of the stars from the previous catalog. I plotted a line at the bottom of the main sequence, and chose stars that are within a distance of 0.7 from the line to be main sequence stars. I need to build a template for these main sequence stars as well as to select stars near the top of the main sequence, and the giant branch and to build templates for those stars as well. 
 
 Friday, November 17: I downloaded the SDSS catalog and loaded it into the jupyter notebook. I removed duplicate values from the data using the cat1 identifiers. I calculated the absolute magnitudes of the different magnitudes by changing data types in the header of the file to float. I need to create an H-R diagram of the data and then draw rectangles on the diagram to pick stars in the main sequence and in the giant branch. 
 
