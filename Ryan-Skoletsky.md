@@ -70,6 +70,12 @@ Tuesday, November 14: 8:00-9:00 am (1 hour)
 Wednesday, November 15: 9:45-11:45 am (2 hours)  
 _Total Hours of Work this Week: 5 hours_
 
+**Week of November 20-24:**
+
+Monday, November 20: 3:00-5:00 pm (2 hours)  
+Tuesday, November 21: 8:00-9:00 am (1 hour)  
+_Total Hours of Work this Week: 3 hours_
+
 ### Work Log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
@@ -77,6 +83,8 @@ Enter information about what you are working on and what you have completed. Thi
 _Work logs are for my individual work in the computer lab on Mondays and Wednesdays. Tuesday meetings (as well as other meetings with the whole team) are not logged except for when there is important information which I wish to note for future reference because everyone is already present to discuss what we are doing._
 
 **Future:** Fix 99th percentile outlier code; fix 3-sigma in temperature range code; look into why the dispersion in the effective and inferred temperature differences is larger using extinction-corrected template (as compared to non-extinction-corrected); run same analysis for G extinction of 0.15 at 200 pc (last one); compute temperature differences in templates for different G extinction experiments
+
+**Monday, November 20:** I am working on 
 
 **Wednesday, November 15:** Today, I figured out what other work I need to do on extinction and comparing the templates with the different experimental values for the reference extinction in G at 200 pc. I am currently in the middle of doing this work; I've completed the same analysis for G extinction (at 200 pc) of 0.1 and 0.2, and the last one to do is 0.15. This should not be too hard to finish in a short amount of time. From what I saw so far, the dispersion in the templates is marginally better for G extinction of 0.1 at 200 pc, but the difference is very small and insignificant. In addition, I plotted intrinsic absolute magnitude SEDs relative to G for 100 pc, 150 pc, and 200 pc for each extinction experiment. I also plotted an intrinsic G absolute magnitude versus intrinsic B-G (H-R diagram analog) for each extinction experiment, with the colors representing the temperature ranges. These graphs don't show much difference at all for different extinction values, but they look very nice. In the future, I will finish my work on these tasks and analyze results.
 
