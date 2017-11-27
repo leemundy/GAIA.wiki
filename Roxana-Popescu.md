@@ -81,10 +81,17 @@ Friday, Nov 17: 1:00 pm - 4:00 pm (3 hr)
 **Nov  20 - 25 (Total: 2 hr)**
 
 Monday, Nov 20: 3:00 pm - 5:00 pm (2 hr)
+
+**Nov  27 - Dec 1 (Total: )**
+
+Monday, Nov 27: 3:00 pm - 5:00 pm (2 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Monday, November 27: I made templates by distance with the stars that are within 0.7 of the line below the main sequence. The templates are based on color (G-K) instead of temperature. I assigned each star a color category (G_K) from 0 to 3 in increments of 5. Using these categories, I plotted the SED curve for each category and distance. 
 
 Monday, November 20: I plotted an H-R diagram of the stars from the SDSS catalog, and compared it to the H-R diagram of the stars from the previous catalog. I plotted a line at the bottom of the main sequence, and chose stars that are within a distance of 0.7 from the line to be main sequence stars. I need to build a template for these main sequence stars as well as to select stars near the top of the main sequence, and the giant branch and to build templates for those stars as well. 
 
