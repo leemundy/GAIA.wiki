@@ -76,6 +76,13 @@ Monday, November 20: 3:00-5:00 pm (2 hours)
 Tuesday, November 21: 8:00-9:00 am (1 hour)  
 _Total Hours of Work this Week: 3 hours_
 
+**Week of November 27-December 1:**
+
+Monday, November 27: 3:00-5:00 pm (2 hours)  
+Tuesday, November 28: 8:00-9:00 am (1 hour)  
+Wednesday, November 29: 9:45-11:45 am (2 hours)  
+_Total Hours of Work this Week: 5 hours_
+
 ### Work Log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
@@ -83,6 +90,10 @@ Enter information about what you are working on and what you have completed. Thi
 _Work logs are for my individual work in the computer lab on Mondays and Wednesdays. Tuesday meetings (as well as other meetings with the whole team) are not logged except for when there is important information which I wish to note for future reference because everyone is already present to discuss what we are doing._
 
 **Future:** Fix 99th percentile outlier code; fix 3-sigma in temperature range code; look into why the dispersion in the effective and inferred temperature differences is larger using extinction-corrected template (as compared to non-extinction-corrected)
+
+**Wednesday, November 29:** 
+
+**Monday, November 27:** 
 
 **Monday, November 20:** I am working on doing the rest of my work for the extinction-corrected templates. I spoke with Isabelle about how the results were coming out. I am correcting for extinction which shows magnitude changes of 0.1, 0.15, and 0.2 at 200 pc. We considered the results to be strange, so I am now going through and also subtracting the 0 to 100 pc stars to try and see if this fixes the issue. In the end, I will have SEDs that are corrected for extinction at three different levels of extinction, adjusted for each distance range, and subtracted for the 0 to 100 pc group. The coding work is getting complicated, but I am quite sure that I have done all of the steps correctly and produced results which we can analyze. I spent some time cleaning up my Jupyter Notebook file for all of this code. I am also adjusting the plots to look nice and remove the random outlier temperature data before looking at the standard deviation in magnitudes for each extinction value. Finally, I need to take some time tonight to put together my short presentation showing plots, SEDs, and H-R diagram analogs for each extinction experiment and distance.
 
