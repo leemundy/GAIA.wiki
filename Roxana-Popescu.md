@@ -54,7 +54,7 @@ Thursday, Oct 26: 1:00 pm - 3:20 pm (2 hr 20 min)
 
 Friday, Oct 27: 1:00 pm - 4:00 pm (3 hr)
 
-**Oct 30 - Nov 3 (Total: 7 hr 30 min)**
+**Oct 30 - Nov 3 (Total: 7 hr 20 min)**
 
 Monday, Oct 30: 3:00 pm - 5:10 pm (2 hr 10 min)
 
@@ -86,10 +86,14 @@ Monday, Nov 20: 3:00 pm - 5:00 pm (2 hr)
 
 Monday, Nov 27: 3:00 pm - 5:00 pm (2 hr)
 
+Thursday, Nov 30: 1:00 pm - 3:20 pm (2 hr 20 min)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Thursday, November 30: I added the SDSS wavelength bands, u,g and v to the templates. The SEDs with the new wavelengths appear to be a bit off. For each category of G-K and I plotted the difference in the SED between 100 pc and 150 pc and 200 pc and 100 pc. 
 
 Monday, November 27: I made templates by distance with the stars that are within 0.7 of the line below the main sequence. The templates are based on color (G-K) instead of temperature. I assigned each star a color category (G_K) from 0 to 3 in increments of 5. Using these categories, I plotted the SED curve for each category and distance. 
 
