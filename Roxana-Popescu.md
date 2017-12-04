@@ -74,7 +74,7 @@ Friday, Nov 10: 1:00 pm - 4:00 pm (3 hr)
 
 Monday, Nov 13: 3:00 pm - 5:00 pm (2 hr)
 
-Thursday, Nov 16: 1:00 pm - 3:00 pm (2hr)
+Thursday, Nov 16: 1:00 pm - 3:00 pm (2 hr)
 
 Friday, Nov 17: 1:00 pm - 4:00 pm (3 hr)
 
@@ -82,16 +82,20 @@ Friday, Nov 17: 1:00 pm - 4:00 pm (3 hr)
 
 Monday, Nov 20: 3:00 pm - 5:00 pm (2 hr)
 
-**Nov  27 - Dec 1 (Total: )**
+**Nov  27 - Dec 1 (Total: 7 hr 20 min)**
 
 Monday, Nov 27: 3:00 pm - 5:00 pm (2 hr)
 
 Thursday, Nov 30: 1:00 pm - 3:20 pm (2 hr 20 min)
 
+Friday, Dec 1: 1:00 pm - 3:00 pm (3 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Friday, December 1: I plotted average value of G-K and G-B for distance bins of 5 pc. over distance for the stars on the main sequence as well as for all stars. The plots of G-K over distance shows a decrease over distance and the plots of G-B over distance show an increase over distance. It is expected that the value of G-K and G-B would remain the same over distance if the same type of stars are being sampled, which is not shown by the plots. I also plotted the absolute magnitude value of G with stanard deviation for all stars over distance in bins of 5 pc. From this plot, I picked a range of absolute magnitide of G to include many stars as 3 to 4 magnitudes. I then used this magnitude restriction to plot the G-B and G-K over distance plots for mains sequence stars and for all stars.  
 
 Thursday, November 30: I added the SDSS wavelength bands, u,g and v to the templates. The SEDs with the new wavelengths appear to be a bit off. For each category of G-K and I plotted the difference in the SED between 100 pc and 150 pc and 200 pc and 100 pc. 
 
