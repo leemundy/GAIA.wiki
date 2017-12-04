@@ -83,6 +83,13 @@ Tuesday, November 28: 8:00-9:00 am (1 hour)
 Wednesday, November 29: 9:45-11:45 am (2 hours)  
 _Total Hours of Work this Week: 5 hours_
 
+**Week of December 4-8:**
+
+Monday, December 4: 3:00-5:00 pm (2 hours)  
+Tuesday, December 5: 8:00-9:00 am (1 hour)  
+Wednesday, December 6: 9:45-11:45 am (2 hours)  
+_Total Hours of Work this Week: 5 hours_
+
 ### Work Log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
@@ -90,6 +97,10 @@ Enter information about what you are working on and what you have completed. Thi
 _Work logs are for my individual work in the computer lab on Mondays and Wednesdays. Tuesday meetings (as well as other meetings with the whole team) are not logged except for when there is important information which I wish to note for future reference because everyone is already present to discuss what we are doing._
 
 **Future:** Fix 99th percentile outlier code; fix 3-sigma in temperature range code; look into why the dispersion in the effective and inferred temperature differences is larger using extinction-corrected template (as compared to non-extinction-corrected)
+
+**Wednesday, December 6:** 
+
+**Monday, December 4:** I am starting to work on my final report (paper) for my work on my most recent investigation of the level of extinction present in the GAIA catalog.
 
 **Wednesday, November 29:** My task is to work on figuring out a way to prove which level of extinction correct is ideal for the templates. A good way to do this is to recompute my chi squared analysis after doing different levels of extinction corrections, perhaps varying the reference V extinction at 200 pc by 0.01 each time. I am using reference V extinction and basing the other extinctions based off this after Isabelle's email. Then, I will plot the chi squared against the reference extinction level to see where a minimum occurs. This should visually show which level is best. In addition, I am using my code to find numerically which reference extinction gives the minimum to confirm this. Right now, I am varying the extinction by 0.01, but the code is taking an absurdly long time to run, so I might change this so it is more reasonable. Eventually, I got the code to finish for 0 to 100 pc and for 150 to 200 pc, made plots, and calculated the reference V extinction where the total chi squared is minimized. Unexpectedly, for both cases, this is achieved for 0 extinction (no extinction present in the model), but I will investigate further.
 
