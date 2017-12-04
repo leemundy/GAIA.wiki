@@ -90,10 +90,16 @@ Thursday, Nov 30: 1:00 pm - 3:20 pm (2 hr 20 min)
 
 Friday, Dec 1: 1:00 pm - 3:00 pm (3 hr)
 
+**Dec 4 - Dec 8 (Total:)**
+
+Monday, Dec 4: 3:00 pm - 5:00 pm (2 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Monday, December 4: I worked on the project report and I added standard deviation to the graphs of G-K and G-B over distance. I need to look up the bandwidth of the filters used to make the SED plot in order to determine why there is more brightness in the u band than in the B band for cooler stars. 
 
 Friday, December 1: I plotted average value of G-K and G-B for distance bins of 5 pc. over distance for the stars on the main sequence as well as for all stars. The plots of G-K over distance shows a decrease over distance and the plots of G-B over distance show an increase over distance. It is expected that the value of G-K and G-B would remain the same over distance if the same type of stars are being sampled, which is not shown by the plots. I also plotted the absolute magnitude value of G with standard deviation for all stars over distance in bins of 5 pc. From this plot, I picked a range of absolute magnitude of G to include many stars as 3 to 4 magnitudes. I then used this magnitude restriction to plot the G-B and G-K over distance plots for mains sequence stars and for all stars.  
 
