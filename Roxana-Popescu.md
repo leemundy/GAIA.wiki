@@ -94,10 +94,14 @@ Friday, Dec 1: 1:00 pm - 3:00 pm (3 hr)
 
 Monday, Dec 4: 3:00 pm - 5:00 pm (2 hr)
 
+Thursday, Dec 7: 1:00 pm - 3:00 pm (2 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Thursday, December 7: I worked on the project report. 
 
 Monday, December 4: I worked on the project report and I added standard deviation to the graphs of G-K and G-B over distance. I need to look up the bandwidth of the filters used to make the SED plot in order to determine why there is more brightness in the u band than in the B band for cooler stars. 
 
