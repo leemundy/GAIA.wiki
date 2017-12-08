@@ -90,16 +90,20 @@ Thursday, Nov 30: 1:00 pm - 3:20 pm (2 hr 20 min)
 
 Friday, Dec 1: 1:00 pm - 3:00 pm (3 hr)
 
-**Dec 4 - Dec 8 (Total:)**
+**Dec 4 - Dec 8 (Total: 7 hr)**
 
 Monday, Dec 4: 3:00 pm - 5:00 pm (2 hr)
 
 Thursday, Dec 7: 1:00 pm - 3:00 pm (2 hr)
 
+Friday, Dec 8: 1:00 pm - 4:00 pm (3 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Friday, December 8: I worked on the project report. 
 
 Thursday, December 7: I worked on the project report. 
 
