@@ -102,9 +102,9 @@ Enter information about what you are working on and what you have completed. Thi
 
 _Work logs are for my individual work in the computer lab on Mondays and Wednesdays. Tuesday meetings (as well as other meetings with the whole team) are not logged except for when there is important information which I wish to note for future reference because everyone is already present to discuss what we are doing._
 
-**Future:** Fix 99th percentile outlier code; fix 3-sigma in temperature range code; look into why the dispersion in the effective and inferred temperature differences is larger using extinction-corrected template (as compared to non-extinction-corrected)
+**Future:** Finalize plots used for report and make sure results and conclusions are as they should be; write remainder of final report and submit for this semester
 
-**Monday, December 11:** 
+**Monday, December 11:** My actual work is basically all done. There are a few very minor changes that have to be made to what I am showing on my plots aesthetically and in terms of the quantities plotted, but the results will not change. Thus, my conclusions are all done for my work this semester. Today, I am fixing some of these small changes. The main effort today is continuing to work on my final report. I have written a good part of it, but the remaining portions are getting figures in, writing my introduction and conclusion, and getting the formatting in LaTeX all correct. I will be finishing my paper within the next few days for sure and will submit it for this semester once I feel it is done.
 
 **Wednesday, December 6:** On Wednesday, I was still quite sick and not feeling well and so was excused from coming into the computer lab to try and finish up my work. Nevertheless, throughout the week, I continued to work on what I needed to get done and made some more progress on writing my final report. I have made good headway on the most crucial portion of my report which concerns my individual study of the effect of extinction on our GAIA data catalog and what the ideal level of extinction is. Over the course of the next week, I will be wrapping up any last changes to my code/work and finalizing my paper for submission. Once this is done, I will have concluded this semester's research project.
 
