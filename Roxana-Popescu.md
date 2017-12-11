@@ -78,7 +78,7 @@ Thursday, Nov 16: 1:00 pm - 3:00 pm (2 hr)
 
 Friday, Nov 17: 1:00 pm - 4:00 pm (3 hr)
 
-**Nov  20 - 25 (Total: 2 hr)**
+**Nov  20 - 25 (Thanksgiving) (Total: 2 hr)**
 
 Monday, Nov 20: 3:00 pm - 5:00 pm (2 hr)
 
@@ -98,10 +98,17 @@ Thursday, Dec 7: 1:00 pm - 3:00 pm (2 hr)
 
 Friday, Dec 8: 1:00 pm - 4:00 pm (3 hr)
 
+**Dec 11 - Dec 15 (Total: )**
+
+Monday, Dec 11: 3:00 pm - 5:00 pm (2 hr)
+
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Monday, December 11: I worked on the project report. 
 
 Friday, December 8: I worked on the project report. 
 
