@@ -86,9 +86,15 @@ _Total Hours of Work this Week: 5 hours_
 **Week of December 4-8:**
 
 Monday, December 4: 3:00-5:00 pm (2 hours)  
-Tuesday, December 5: 8:00-9:00 am (1 hour)  
-Wednesday, December 6: 9:45-11:45 am (2 hours)  
-_Total Hours of Work this Week: 5 hours_
+Tuesday, December 5: Out sick  
+Wednesday, December 6: Out sick  
+_Total Hours of Work this Week: 2 hours_
+
+**Week of December 11-15:**
+
+Monday, December 11: 3:00-5:00 pm (2 hours)  
+Remainder of Week Independently: 4 hours  
+_Total Hours of Work this Week: 6 hours_
 
 ### Work Log
 
@@ -98,7 +104,9 @@ _Work logs are for my individual work in the computer lab on Mondays and Wednesd
 
 **Future:** Fix 99th percentile outlier code; fix 3-sigma in temperature range code; look into why the dispersion in the effective and inferred temperature differences is larger using extinction-corrected template (as compared to non-extinction-corrected)
 
-**Wednesday, December 6:** 
+**Monday, December 11:** 
+
+**Wednesday, December 6:** On Wednesday, I was still quite sick and not feeling well and so was excused from coming into the computer lab to try and finish up my work. Nevertheless, throughout the week, I continued to work on what I needed to get done and made some more progress on writing my final report. I have made good headway on the most crucial portion of my report which concerns my individual study of the effect of extinction on our GAIA data catalog and what the ideal level of extinction is. Over the course of the next week, I will be wrapping up any last changes to my code/work and finalizing my paper for submission. Once this is done, I will have concluded this semester's research project.
 
 **Monday, December 4:** I am starting to work on my final report (paper) for my work on my most recent investigation of the level of extinction present in the GAIA catalog. Going from the email I received with the template example, I have added the final report to my projects in LaTeX (on the Overleaf website). I have been going through the code, learning how it operates better, and getting an in-depth feel for the way LaTeX works. With this done, I spent time editing the code to match the format that I wish my paper to take and setting up the document. My shell for the report is completely finished; now the content must be added. I am going back through my code and changing my results to show average reduced chi squared, to have points instead of a line (for the discrete values of extinction), and to have error bars representing standard deviation. This will give me my final results for my presentation and report. In addition, I have spent time typing my report in LaTeX and will finish up my work for the meeting tonight.
 
@@ -116,13 +124,13 @@ _Work logs are for my individual work in the computer lab on Mondays and Wednesd
 
 **Monday, November 6:** I am continuing my work on examining the outlier stars whose absolute difference between effective and inferred temperatures is greater than or equal to 3 sigmas (three times the standard deviation of the differences). My Python code now checks all the stars in the catalog, and, if they are of good quality, finds the difference between effective and inferred temperatures. It also computes the absolute value of this array and finds the mean absolute difference and prints it. Now, my code checks if each absolute difference is equal or greater than 3 sigmas, and if it is, and if the Hipparcos identifier is a number (rather than N/A), the Hipparcos identifier is added to an array. Then, I can print this array to get the list of all of the Hipparcos identifiers for stars that are 3 sigma outliers. I am going through Simbad on the CDS portal and looking for strange features of these outlier stars to add to my table. This time, I am getting data on more stars and looking for broader trends to report on: 36 stars to represent the population of 361 identified outliers. My time was spent categorizing these objects and summarizing trends in why they are strange.
 
-**Wednesday, November 1:**
+**Wednesday, November 1:** On Wednesday, I began working on my individual assignment that deals with outlier stars within the GAIA data catalog. Essentially, these stars are defined as outliers based on the criterion that the absolute value of the difference between their listed effective temperature and the template-fitted inferred temperature is equal or greater than 3 sigmas (representing the standard deviation of the differences). Because the likelihood of a data occurrence falling outside of 3 sigmas is extremely low (I forget the percentage off the top of my head, but it is close to 0% of the time), these outliers should indicate stars whose behavior does not match what we would expect. It is possible that these stars should be removed from the catalog for better refinement of the data.
 
-**Monday, October 30:**
+**Monday, October 30:** By today, I at last got my code to work properly in order to let me fit each main sequence star with high-quality data to the SED templates. From toying around with changes, looking at the code from our team, and thinking about how the chi-squared value is calculated and measures error, I altered my code again. With these changes made, I am confident that my fitting is good and that it runs smoothly. From examining the results of the fitting (taking a look at the inferred and effective temperatures and the chi-squared values), it seems that the fitting to the templates does, in fact, work. This lets me move onto better work now, such as seeing how well these templates actually represent the data and seeing if outliers exist.
 
-**Wednesday, October 25:** 
+**Wednesday, October 25:** As explained from last time, my code for the chi-squared fitting seems to be close to being up and running, and the methodology is there to analyze the fitting well. In spite of this, I am still getting errors when I try to run this on the main sequence stars with good data in the catalog. This is a problem that I am working on today and will definitely need to finish if I can't address it by the time I leave. I have spent time going through my code for slight typos, errors in the way I am calculating values, etc. that might be causing the problems. I believe that I should be able to get the chi-squared process to be effective pretty soon and will be capable of tackling bigger challenges dealing with the data.
 
-**Monday, October 23:**
+**Monday, October 23:** Today, I went back and read through my code to understand how it was and wasn't working well. Also, I spent some time discussing with Roxana and looking at the Python code uploaded to the Wiki page for help and inspiration for my SED fitting. Many changes were made to my code for running the fitting using chi-squared, and I believe I am getting close to having it function perfectly. A bit more time was devoted to investigating the H-R diagram analog and subtraction of the G band for my graphs. In addition, I considered the next steps to take once my chi-squared fitting is working like it should and I have my templates.
 
 **Wednesday, October 18:** Once I got set up, I first worked on fixing my SED plot. I looked into several Python commands and functions that allowed me to improve my graph, such as making the background black, enlarging the figure, using better colors, and setting appropriate axes. I also changed the y-axis of the graph to be relative to the G band (subtracting G magnitude) in order to help account for the fact that the filters all had different calibration points. The plot turned out like it should and looks quite nice. Next, I made an updated H-R diagram analog, plotting absolute G-J against temperature. The plot looks like a normal H-R diagram, but there are clumps of many stars at the same temperature, showing a bias in the catalogs. The rest of the time was devoted to trying to develop a fit for the templates based on chi-squared fitting in loops. I didn't quite finish this part, but I am making good progress.
 
