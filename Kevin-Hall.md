@@ -31,6 +31,9 @@ November 13 - 17
 _Monday_ 4 hours  
 _Wednesday_ 2 hours
 _Friday_ 3 hours
+
+Jan 29 - Feb 2
+_Monday_ 2 hours
 ........
 
 ........
