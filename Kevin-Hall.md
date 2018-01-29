@@ -41,7 +41,7 @@ _Monday_ 2 hours
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
-Jan 29th 
+Jan 29th  
 For today, I reacquainted myself with the linux system and Jupyter notebook. I also downloaded data from the DR1 catalogue focused on the part of the sky containing NGC 2264. I ran into a little trouble because I initially forgot how to correctly query the data on Vizier. I ended up receiving ~7300 stars. With these stars, I will be able to create a distance map. I spent majority of the day reading on the algorithms that enable you to be able to do this. 
 
 November 17th 2017  
