@@ -41,6 +41,9 @@ _Monday_ 2 hours
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
+Jan 29th 
+For today, I reacquainted myself with the linux system and Jupyter notebook. I also downloaded data from the DR1 catalogue focused on the part of the sky containing NGC 2264. I ran into a little trouble because I initially forgot how to correctly query the data on Vizier. I ended up receiving ~7300 stars. With these stars, I will be able to create a distance map. I spent majority of the day reading on the algorithms that enable you to be able to do this. 
+
 November 17th 2017  
 Today, I ran through my code that separates each by their temperature (Teff) value. I realized that there was a bug in my script because I found that the total number of stars between every temperature exceeded 20000. It was near ~49000. This implies that the filter for just class V stars was not working properly. I was unable to figure out the error in my code, but will be investigating it and should fix it by our Tuesday meeting. I also plotted the 2 sets of templates with their error in each band, one for Temp subgroups and one for color subgroups. The templates corresponding to the color subgroups showed noticeably smaller error bars. One apparent detail for the color subgroup templates is that the cooler stars have much bigger error bars. This appears to be the cause due to how the blackbody curve acts for cooler stars compared to hotter stars.  
 I also began to work on comparing templates between class V stars and the giant branch in the HR diagram. My goal is to compare the two templates and determine how much they are different from each other. 
