@@ -2,16 +2,16 @@
 
 Enter the rough hours each week that you worked. You can record them each time that you work in a week and do the sum at the end of the week or first of the next week.
 
-_**Spring 2018 Semester**_
+_Spring 2018 Semester_
 
-__Week of January 29-February 2:__
+**Week of January 29-February 2:**
 
 Monday, January 29: 11:15 am-12:15 pm (1 hour)  
 Wednesday, January 31: 2:00-4:00 pm (2 hours)  
 Friday, February 2: 1:00-3:00 pm (2 hours)  
 _Total Hours of Work this Week: 5 hours_
 
-_**Fall 2017 Semester**_
+_Fall 2017 Semester_
 
 **Week of September 11-15:**
 
@@ -113,13 +113,13 @@ Enter information about what you are working on and what you have completed. Thi
 
 _Work logs are for my individual work in the computer lab, which occurs Wednesdays and Fridays for the Spring 2018 semester. Monday meetings (as well as other meetings with the whole team) are not logged, except for when there is important information which I wish to note for future reference, because everyone is already present to discuss what we are doing._
 
-_**Spring 2018 Semester**_
+_Spring 2018 Semester_
 
 **Future:** ?
 
 **Wednesday, January 31:** In the beginning of my time in the computer lab, I spent a little while updating my wiki page, checking on the wiki, etc. to reflect the spring semester. I then got reacquainted with starting up in the terminal and launched my Jupyter Notebook application. From the email I received from Isabelle, I am adapting my old code to refine the catalog to those in the NGC 2264 region of the sky.
 
-_**Fall 2017 Semester**_
+_Fall 2017 Semester_
 
 **Monday, December 11:** My actual work is basically all done. There are a few very minor changes that have to be made to what I am showing on my plots aesthetically and in terms of the quantities plotted, but the results will not change. Thus, my conclusions are all done for my work this semester. Today, I am fixing some of these small changes. The main effort today is continuing to work on my final report. I have written a good part of it, but the remaining portions are getting figures in, writing my introduction and conclusion, and getting the formatting in LaTeX all correct. I will be finishing my paper within the next few days for sure and will submit it for this semester once I feel it is done.
 
