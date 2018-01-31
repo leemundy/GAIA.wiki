@@ -4,7 +4,7 @@ Enter the rough hours each week that you worked. You can record them each time t
 
 _**Spring 2018 Semester**_
 
-**Week of January 29-February 2:**
+__Week of January 29-February 2:__
 
 Monday, January 29: 11:15 am-12:15 pm (1 hour)  
 Wednesday, January 31: 2:00-4:00 pm (2 hours)  
