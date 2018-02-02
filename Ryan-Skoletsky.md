@@ -11,6 +11,13 @@ Wednesday, January 31: 2:00-4:00 pm (2 hours)
 Friday, February 2: 1:00-3:00 pm (2 hours)  
 _Total Hours of Work this Week: 5 hours_
 
+**Week of February 5-9:**
+
+Monday, February 5: 11:00 am-12:00 pm (1 hour)  
+Wednesday, February 7: 2:00-4:00 pm (2 hours)  
+Friday, February 9: 1:00-3:00 pm (2 hours)  
+_Total Hours of Work this Week: 5 hours_
+
 _Fall 2017 Semester_
 
 **Week of September 11-15:**
@@ -115,9 +122,11 @@ _Work logs are for my individual work in the computer lab, which occurs Wednesda
 
 _Spring 2018 Semester_
 
-**Future:** ?
+**Future:** Increase number of test pixels; look at way to change algorithm to find tenth-nearest neighbor; consider changing color bar scale for plot to make it look better; possibly think about ways to speed up code running
 
-**Wednesday, January 31:** In the beginning of my time in the computer lab, I spent a little while updating my wiki page, checking on the wiki, etc. to reflect the spring semester. I then got reacquainted with starting up in the terminal and launched my Jupyter Notebook application. From the email I received from Isabelle, I am adapting my old code to refine the catalog to those in the NGC 2264 region of the sky.
+**Friday, February 2:** Today, I am starting up my new Jupyter Notebook file again and making sure that I have my data for NGC 2264 to work with. If I don't, I will try to retrieve again the GAIA data for this region of the sky correctly this time. It turns out that my catalog was still missing almost all of the stars, so I got the correct catalog from Vizier and got the table to read in successfully. With this done, I worked on writing my code algorithm for calculating nearest neighbor distances, which is partially working so far. I also learned a lot about how to make 2D meshes and plot color 2D plots with color bars, which will be helpful once the code is up and running. From my plot of the RA and declination of the stars, it is clear that there are some regions with significantly fewer stars, so I expect to see "clouds" from my eventual 2D nearest neighbor plot. The only issue I run into is that the code takes a very long time to run with increasing numbers of text pixels, so this could mean I must wait a long while before I get results. I will continue my work next time and hopefully get more refined results.
+
+**Wednesday, January 31:** In the beginning of my time in the computer lab, I spent a little while updating my wiki page, checking on the wiki, etc. to reflect the spring semester. I then got reacquainted with starting up in the terminal and launched my Jupyter Notebook application. From the email I received from Isabelle, I am acquiring a new catalog of data using Vizier which I will work with. Although I was able to successfully get the GAIA data, put on the right constraints, and download various file types, none of the files would be read in to Jupyter Notebook. After some help from Isabelle, I was able to get the data to read in for what I think is correct. Next time I will work on making the mapping.
 
 _Fall 2017 Semester_
 
