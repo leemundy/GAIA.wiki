@@ -106,10 +106,14 @@ Jan 29 - Feb 2 (Total: )
 
 Monday, Jan 29: 1:00 pm - 3:00 pm (2 hr)
 
+Wednesday, Jan 31 10:00 am - 12:00 pm (2hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Wednesday, January 30: I downloaded data from GAIA within a larger area of the sky around NGC 2264. I worked on applying the nearest neighbors algorithm to the new data set. 
 
 Monday, January 29: I downloaded data from GAIA that is within 20 arcminutes of the center of NGC 2264 and I read the data into jupyter notebook and plotted the RA and DEC. I read about the nearest neighbours algorithm. 
 
