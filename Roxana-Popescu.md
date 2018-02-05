@@ -102,7 +102,7 @@ Friday, Dec 8: 1:00 pm - 4:00 pm (3 hr)
 
 Monday, Dec 11: 3:00 pm - 5:00 pm (2 hr)
 
-Jan 29 - Feb 2 (Total: )
+**Jan 29 - Feb 2 (Total: 7 hr)**
 
 Monday, Jan 29: 1:00 pm - 3:00 pm (2 hr)
 
@@ -110,10 +110,16 @@ Wednesday, Jan 31 10:00 am - 12:00 pm (2hr)
 
 Friday, Feb 2 1:00 pm - 4:00 pm (3 hr)
 
+Feb 5 - Feb 8 (Total:)
+
+Monday, Feb 5: 1:00 pm - 3:00 pm (2 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Monday, February 5: I looked up KDTree and applied it to a simple example. I need to get it to find the nearest neighbours in the data set.  
 
 Friday, February 2: I looked at the distribution of distances to the nearest neighbor for each point and split the stars into two groups depending on their distance to their nearest neighbor. I created a plot with the color of the two groups. 
 
