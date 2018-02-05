@@ -44,7 +44,10 @@ _Monday_ 3 hours
 ........
 
 ### Work log
-Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation. 
+
+Feb 5th  
+In today's meeting, I worked with both Ryan and Roxana regarding different strategies to create the contours on the distance map. I chose to pursue the method of creating a meshgrid and figuring out a way to connect the np.meshgrid function with the nearest neighbor distance values. I am running into trouble because to create a contour plot over the meshgrid, I require a function Z using the X and Y arrays. 
 
 Jan 30th  
 I continued reading through various documentation regarding the K Nearest Neighbor algorithm. I wrote a code that placed test points on a general x and y plot. Then, I randomly chose a few other points on the plot and had KNN decide which region on the plot the new points belonged to. It was successful, but this required the use of classifying all points on the plot. This would not be the strategy to pursue when dealing with large quantities of stars. It did provide a strong example about what the KNN algorithm is. I am now reading through Sci Kit Learning tools regarding the KNN algorithm. 
