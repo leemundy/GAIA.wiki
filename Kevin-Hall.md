@@ -33,8 +33,12 @@ _Wednesday_ 2 hours
 _Friday_ 3 hours
 
 Jan 29 - Feb 2  
-_Monday_ 2 hours
+_Monday_ 3 hours
 _Wednesday_ 2 hours
+_Friday_ 3 hours
+
+Feb 5th - 9th  
+_Monday_ 3 hours
 ........
 
 ........
