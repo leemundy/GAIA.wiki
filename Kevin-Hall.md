@@ -39,12 +39,16 @@ _Friday_ 3 hours
 
 Feb 5th - 9th  
 _Monday_ 3 hours
+_Wednesday_ 2.5 hours
 ........
 
 ........
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation. 
+
+Feb 7th  
+I made great progress on the construction of the distance map. I finally understand a strategy to construct one. I am initially working with 20 randomly selected points to act as stars, and I created a 100x100 grid (I may make it smaller in the near future for tests). I will iterate over each "pixel" from the grid and compute its nearest neighbor using a KDTree method. This will allow me to assign a specific distance to that pixel. I had trouble figuring out a method to iterate over each pixel on the gird due to the complexities of the matrix created from the 100x100 grid, but I ended up finding a way to do this. Now, I simply have to write the code that assigns each pixel a distance value, from there the distance map will be complete. I hope to have significant progress on this work by Friday
 
 Feb 5th  
 In today's meeting, I worked with both Ryan and Roxana regarding different strategies to create the contours on the distance map. I chose to pursue the method of creating a meshgrid and figuring out a way to connect the np.meshgrid function with the nearest neighbor distance values. I am running into trouble because to create a contour plot over the meshgrid, I require a function Z using the X and Y arrays. 
