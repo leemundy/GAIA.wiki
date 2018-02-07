@@ -114,10 +114,14 @@ Feb 5 - Feb 8 (Total:)
 
 Monday, Feb 5: 1:00 pm - 3:00 pm (2 hr)
 
+Wednesday, Feb 7: 10:00 am - 12:30 pm (2 hr 30 min)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Wednesday, February 7: I randomly generated an array of coordinates to use as an example. I applied KDTree to that array. I am now working on creating a map of nearest neighbours.  
 
 Monday, February 5: I looked up KDTree and applied it to a simple example. I need to get it to find the nearest neighbours in the data set.  
 
