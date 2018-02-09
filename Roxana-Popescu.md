@@ -110,16 +110,20 @@ Wednesday, Jan 31 10:00 am - 12:00 pm (2hr)
 
 Friday, Feb 2 1:00 pm - 4:00 pm (3 hr)
 
-Feb 5 - Feb 8 (Total:)
+Feb 5 - Feb 8 (Total: 7 hr 30 min)
 
 Monday, Feb 5: 1:00 pm - 3:00 pm (2 hr)
 
 Wednesday, Feb 7: 10:00 am - 12:30 pm (2 hr 30 min)
 
+Friday, Feb 9: 1:00 pm - 4:00 pm (3 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Thursday, February 9: I created a distance map for a random set of 20 stars and plotted it with 100 pixels. I also created a contour map for the stars. I also created a distance map for the stars in the NGC 2264 region with 100 pixels. I need to use a larger pixel count (128 or 265) and I need to use a large value of k as input. 
 
 Wednesday, February 7: I randomly generated an array of coordinates to use as an example. I applied KDTree to that array. I am now working on creating a map of nearest neighbours.  
 
