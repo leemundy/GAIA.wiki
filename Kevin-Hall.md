@@ -40,12 +40,20 @@ _Friday_ 3 hours
 Feb 5th - 9th  
 _Monday_ 3 hours
 _Wednesday_ 2.5 hours
+_Thursday_ 2 hours
+_Friday_ 3 hours
 ........
 
 ........
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation. 
+
+Feb 9th  
+I was able to create my first distance map from a random set of data. I spent some time experimenting with the script with different K values. The biggest issue with my script is the run time. If I try to run it was the data from NGC 2264, the script will take roughly 1 hour to run. I realized that I did not need a grid with 100x100 pixels, so I reduced it to 15x15. This reduced the run time by a large factor. It allowed me to run the script using the real data in about ~1.5 minutes. That is still longer than I would like. The image that it displays is also hard to look at and see any noticeable cloud features. I will continue to work on this code over the weekend. 
+
+Feb 8th  
+I continued my work for the distance map. I spent majority of the time figuring out how to manipulate the arrays that contain the (x,y) values for the grid that I created. Once I understand the dimensions of the arrays and how to use them, I incorporated the KDTree nearest neighbor algorithm. I first ran the code only using the first row of pixels on my grid. I appeared to work due to the fact that any random points close to the first row had darker colors representing a smaller distance to its nearest neighbor. 
 
 Feb 7th  
 I made great progress on the construction of the distance map. I finally understand a strategy to construct one. I am initially working with 20 randomly selected points to act as stars, and I created a 100x100 grid (I may make it smaller in the near future for tests). I will iterate over each "pixel" from the grid and compute its nearest neighbor using a KDTree method. This will allow me to assign a specific distance to that pixel. I had trouble figuring out a method to iterate over each pixel on the gird due to the complexities of the matrix created from the 100x100 grid, but I ended up finding a way to do this. Now, I simply have to write the code that assigns each pixel a distance value, from there the distance map will be complete. I hope to have significant progress on this work by Friday
