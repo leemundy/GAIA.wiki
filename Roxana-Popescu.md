@@ -121,12 +121,16 @@ Friday, Feb 9: 1:00 pm - 4:00 pm (3 hr)
 **Feb 12 - Feb 16 (Total: )**
 
 Monday, Feb 12: 1:00 pm - 3:00 pm (2 hr)
+
+Wednesday, Feb 14: 10:00 am - 12:30 pm (2 hr 30 min)
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
-Monday, February 11: I created distance maps of random data and NGC 2264 with k = 2 and k = 3 nearest neighbors and with 256 pixels. I downloaded gaia data for stars in the ophiuchus region. 
+Wednesday, February 14: I created a function to create distance maps, given an array of coordinates. I downloaded the data from Ophiuchus with different sub regions of the area that I originally entered. I used an area of 245 to 251 degrees for RA and -25.5 to -22.5 degrees for DE. This gives around 500,000 stars. I created a scatter plot of the stars, which shows the Ophiuchus region. I created distance maps of the region. There are only 240 stars with parallaxes in the region. 
+
+Monday, February 11: I created distance maps of random data and NGC 2264 with k = 2 and k = 3 nearest neighbors and with 256 pixels. I downloaded gaia data for stars in the Ophiuchus region. The data consisted of 999,999 stars (the upper limit).  I plotted the stars in a scatter plot, and that showed that the data was incomplete. 
 
 Thursday, February 9: I created a distance map for a random set of 20 stars and plotted it with 100 pixels. I also created a contour map for the stars. I also created a distance map for the stars in the NGC 2264 region with 100 pixels. I need to use a larger pixel count (128 or 265) and I need to use a large value of k as input. 
 
