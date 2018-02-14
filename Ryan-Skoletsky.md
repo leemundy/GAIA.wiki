@@ -18,6 +18,13 @@ Wednesday, February 7: 2:00-4:00 pm (2 hours)
 Friday, February 9: 1:00-3:00 pm (2 hours)  
 _Total Hours of Work this Week: 5 hours_
 
+**Week of February 12-16:**
+
+Monday, February 12: 11:00 am-12:00 pm (1 hour)  
+Wednesday, February 14: 2:00-4:00 pm (2 hours)  
+Friday, February 16: 1:00-3:00 pm (2 hours)  
+_Total Hours of Work this Week: 5 hours_  
+
 _Fall 2017 Semester_
 
 **Week of September 11-15:**
@@ -122,7 +129,11 @@ _Work logs are for my individual work in the computer lab, which occurs Wednesda
 
 _Spring 2018 Semester_
 
-**Future:** Nothing for now
+**Future:** Figure out how to increase number of nearest neighbors computed; adapt/change code to do nearest neighbors in three dimensions of space; figure out better standard spectral type (and hence absolute visual magnitude); compute 3-dimensional distance to pixels
+
+**Friday, February 16:** ?
+
+**Wednesday, February 14:** I changed my code back so that it would compute nearest neighbors, plots, etc. for 1,000 (on each side) grid pixels. This was because the improvement in picture fidelity was minimal while the increase in time spent was immense, and it wasn't worth it. Then, I worked a little bit on changing the color mapping for my distance plots and altering the color bar to obtain better views. I tried to change my computation code to find nth-nearest neighbors for higher n (i.e. 6, 10, etc.), but I ran into an error, so I need to figure this out. Next, I worked more on my contour plots and changed the number of levels and spacing to get more interesting plots. The contours by themselves don't seem to be too helpful for 3D, but they are intriguing nonetheless. Following this, I moved onto 3D work. I did some research and found a Harvard paper that stated that the average absolute visual magnitude of F spectral type stars (which I chose to use as a temporary uniform example, given that F is in the middle of O, B, A, F, G, K, M and there is blue selection bias) is +2.6. Using this, I computed the distances to every star based on apparent G magnitude. I don't know how to adapt my nearest neighbors code to 3 dimensions, so I am first working on the brute force approach (manually computing distances in 3D space) and trying to run that, though I suspect it will take a very long time (even with low numbers of pixels, like 6, which I'm trying). By the time I left, my code was not finished, so I need a better approach.
 
 **Friday, February 9:** Today, I completed working on my nearest neighbors distance-finding code and distance mapping plot, figuring out errors and putting finishing touches on them. I successfully found and plotted the distance mapping for the first nearest neighbors in NGC 2264 when the pixel grid is 100 x 100. From comparison with the plot of the stars (based on just their coordinates), the distance map seems to be correct. When I expand the grid to be 1,000 x 1,000, the code takes longer to run (it took about 13 minutes with the real star data). I am trying 1,500 x 1,500 but am not sure if this will run. Also today, I produced the distance mapping plots for both 1st nearest neighbors and 2nd nearest neighbors, and they match what I would expect from the plot of the stars. I am starting my work on producing a contour plot of the distances as well and looked a bit at changing colormaps on color plots to better represent the "clouds" in the image.
 
