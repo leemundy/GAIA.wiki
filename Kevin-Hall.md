@@ -42,12 +42,24 @@ _Monday_ 3 hours
 _Wednesday_ 2.5 hours
 _Thursday_ 2 hours
 _Friday_ 3 hours
+
+Feb 12th - 16th
+_Monday_ 3 hours  
+_Wednesday_ 2 hours
+_Thursday_ 3 hours
+_Friday_ 3.5 hours
+
+Feb 19th - 23rd  
+_Monday_ 3 hours
 ........
 
 ........
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation. 
+
+Feb 19th  
+Today, I attempted to perform KDTree nearest neighbor calculations in three dimensions. I ran into a problem with the coordinate system. The distance (or z axis) measurements skewed my results by a significant margin. Almost every data point had the exact same nearest neighbor value. In order to correct this issue, I will have to convert each data point to the correct axis, and I may normalize each axis to try as an example. I believe on Wednesday I will switch my focus towards selecting stars within contour lines. 
 
 Feb 9th  
 I was able to create my first distance map from a random set of data. I spent some time experimenting with the script with different K values. The biggest issue with my script is the run time. If I try to run it was the data from NGC 2264, the script will take roughly 1 hour to run. I realized that I did not need a grid with 100x100 pixels, so I reduced it to 15x15. This reduced the run time by a large factor. It allowed me to run the script using the real data in about ~1.5 minutes. That is still longer than I would like. The image that it displays is also hard to look at and see any noticeable cloud features. I will continue to work on this code over the weekend. 
