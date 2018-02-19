@@ -118,17 +118,24 @@ Wednesday, Feb 7: 10:00 am - 12:30 pm (2 hr 30 min)
 
 Friday, Feb 9: 1:00 pm - 4:00 pm (3 hr)
 
-**Feb 12 - Feb 16 (Total: )**
+**Feb 12 - Feb 16 (Total: 8 hr 30 min)**
 
 Monday, Feb 12: 1:00 pm - 3:00 pm (2 hr)
 
 Wednesday, Feb 14: 10:00 am - 12:30 pm (2 hr 30 min)
 
 Friday, Feb 16: 1:00 pm - 5:00 pm (4 hr)
+
+**Feb 19 - Feb 23 (Total: 8 hr 30 min)**
+
+Monday, Feb 19: 1:00 pm - 3:00 pm (2 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Monday, February 19: I need to determine the number of stars between contours in the data. I created a sample contour plot and determine the number of points within the contours by counting the points that had values that were between the values of two contour lines. For the contour plots generated from the data I cannot just count the number of points, since there are many regions. I need to find a way to specify the region in the contour plot for the data. I also need to change the scaling of the distance plot, since it is square and the data is not square and I need to make the images of the distance maps bigger. 
 
 Friday, February 16: I calculated the parallaxes for the stars in the data. There are only 240 stars with parallaxes in the region. I plotted the 3D distribution of the stars, as well as histograms of the distances. I plotted the distances with parallaxes over the scatter plot of all the stars. Many of the stars with parallaxes are located around the outer region of the cloud. I also created contour plots over the distance maps. 
 
