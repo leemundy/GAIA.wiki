@@ -25,6 +25,13 @@ Wednesday, February 14: 2:00-4:00 pm (2 hours)
 Friday, February 16: 1:00-3:00 pm (2 hours)  
 _Total Hours of Work this Week: 5 hours_  
 
+**Week of February 19-23:**
+
+Monday, February 19: Missed Meeting due to Illness (0 hours)  
+Wednesday, February 21: 2:00-4:00 pm (2 hours)  
+Friday, February 23: 1:00-3:00 pm (2 hours)  
+_Total Hours of Work this Week: 4 hours_  
+
 _Fall 2017 Semester_
 
 **Week of September 11-15:**
@@ -130,6 +137,10 @@ _Work logs are for my individual work in the computer lab, which occurs Wednesda
 _Spring 2018 Semester_
 
 **Future:** Figure out how to increase number of nearest neighbors computed; adapt/change code to do nearest neighbors in three dimensions of space; figure out better standard spectral type (and hence absolute visual magnitude); increase the dimensions of your grid (to more than 5x5x5) for better distance mapping resolution; learn more about 3D mapping plots; look into kdtree functions for much faster distance calculation approach
+
+**Friday, February 23:** ?
+
+**Wednesday, February 21:** ?
 
 **Friday, February 16:** By doing research, I have figured out more about how to construct three-dimensional color mapping plots in Python. I rewrote my computation code to make it easier to understand and more adaptable to plotting later on. I also added in new features that tell how long the computation took for each pixel, the number pixel completed out of the total number, and the overall elapsed time. After getting my process to work correctly for 3x3x3, I changed my code to have the 3D grid be 5x5x5. This takes a long time, but it has a bit better resolution and shows a proof of concept. Next, I changed my code so that the absolute magnitude approximation method is used (only around 80 stars out of 31,999 had parallaxes, so using a parallax distance method is useless) and the 3D distance is found using the Euclidean distance formula. I figured out the way to get my x, y, and z arrays to match the resulting distance data so they can be plotted easily. By the end of the today, I have the capability to make a 5x5x5 3D 1st nearest neighbor distance mapping, but I need to improve my process.
 
