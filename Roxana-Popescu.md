@@ -130,10 +130,14 @@ Friday, Feb 16: 1:00 pm - 5:00 pm (4 hr)
 
 Monday, Feb 19: 1:00 pm - 3:00 pm (2 hr)
 
+Wednesday, Feb 21: 10:00 am - 12:00 pm (2 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Wednesday, February 21: I changed the scaling of the distance plots so that the x and y axes have the same scale of degrees to pixels. I also changed the axes of the distance maps and contour plots so that they correspond to the coordinates in degrees. I looked on line for methods to find the points in between contour lines. 
 
 Monday, February 19: I need to determine the number of stars between contours in the data. I created a sample contour plot and determine the number of points within the contours by counting the points that had values that were between the values of two contour lines. For the contour plots generated from the data I cannot just count the number of points, since there are many regions. I need to find a way to specify the region in the contour plot for the data. I also need to change the scaling of the distance plot, since it is square and the data is not square and I need to make the images of the distance maps bigger. 
 
