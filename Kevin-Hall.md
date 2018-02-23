@@ -50,9 +50,10 @@ _Thursday_ 3 hours
 _Friday_ 3.5 hours
 
 Feb 19th - 23rd  
-_Monday_ 3 hours
-_Wednesday_ 2 hours
-_Thursday_ 3 hours
+_Monday_ 3 hours  
+_Wednesday_ 2 hours  
+_Thursday_ 3 hours  
+_Friday_ 3 hours
 ........
 
 ........
@@ -60,6 +61,8 @@ _Thursday_ 3 hours
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation. 
 
+Feb 23rd  
+I continued my work regarding the selection of stars within certain contour lines. I believe that I discovered a few of the bugs that were causing me trouble yesterday. I am more confident that the code finds every star within a given contour. Once I reached that point, I converted my code into a function called 'StarSelection'. It takes 4 arguments: the distance Array, RA value, DEC value, and contour level. The RA and DEC values is a single point lying within a contour line. The function works almost perfectly. If a contour line is not closed, then more stars are chosen than it should. 
 Feb 22nd  
 I continued to experiment with the method mentioned in last entry. I managed to understand the different aspects of the function and had solid progress. Using for loops, I am able to select stars within certain contour values by simply specifying a region on the contour plot based on RA and DEC. The code will only select stars within a contour that I choose. It appears to work most of the time, however bugs are still present. There are times where it will select stars outside of the chosen contour, and sometimes it will not select all of the stars lying within the chosen contour. 
 
