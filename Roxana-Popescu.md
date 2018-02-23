@@ -126,16 +126,20 @@ Wednesday, Feb 14: 10:00 am - 12:30 pm (2 hr 30 min)
 
 Friday, Feb 16: 1:00 pm - 5:00 pm (4 hr)
 
-**Feb 19 - Feb 23 (Total: 8 hr 30 min)**
+**Feb 19 - Feb 23 (Total: 7 hr)**
 
 Monday, Feb 19: 1:00 pm - 3:00 pm (2 hr)
 
 Wednesday, Feb 21: 10:00 am - 12:00 pm (2 hr)
 
+Friday, Feb 22: 1:00 pm - 4:00 pm (3 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Friday, February 23: I looked at the distribution of magnitudes in the G filer for the stars, and created a subset of stars that have G magnitudes less than 17. I changed the contour plots so that they are filled in within the contours. I was able to determine the vertices of certain contours. However, since the contours are irregular, it is difficult to use the vertices values to look for points within the contours. One possibility is to plot a limited area of the distance map and to look for stars within the limited area that correspond to pixels that have distane values within the contours that I am looking for. 
 
 Wednesday, February 21: I changed the scaling of the distance plots so that the x and y axes have the same scale of degrees to pixels. I also changed the axes of the distance maps and contour plots so that they correspond to the coordinates in degrees. I looked on line for methods to find the points in between contour lines. 
 
