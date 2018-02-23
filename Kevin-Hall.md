@@ -51,13 +51,17 @@ _Friday_ 3.5 hours
 
 Feb 19th - 23rd  
 _Monday_ 3 hours
-_Wedmesday_ 2 hours
+_Wednesday_ 2 hours
+_Thursday_ 3 hours
 ........
 
 ........
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation. 
+
+Feb 22nd  
+I continued to experiment with the method mentioned in last entry. I managed to understand the different aspects of the function and had solid progress. Using for loops, I am able to select stars within certain contour values by simply specifying a region on the contour plot based on RA and DEC. The code will only select stars within a contour that I choose. It appears to work most of the time, however bugs are still present. There are times where it will select stars outside of the chosen contour, and sometimes it will not select all of the stars lying within the chosen contour. 
 
 Feb 21st  
 Today, I focused on extracting stars within the lines of the contours. I ran into a roadblock early on when I tried to plot the data onto the contour plot. I discovered that the scales between the two plots were much different, so the stars were hidden on the contour plot. I ended up fixing this issue by reading the manuals within matplotlib, so I can know plot the stars on top of the contours. I also made progress towards extracting data within contour lines. I discovered a function within pyplot that allows you to extract the X and Y coordinate values from within every contour line plotted. I am still experimenting with it to understand it better. I believe this may provide an excellent way to extract stars from specific contour lines. 
