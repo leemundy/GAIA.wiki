@@ -53,13 +53,21 @@ Feb 19th - 23rd
 _Monday_ 3 hours  
 _Wednesday_ 2 hours  
 _Thursday_ 3 hours  
-_Friday_ 3 hours
+_Friday_ 3 hours  
+
+Feb 26th - Mar 2nd  
+_Monday_ 3 hours
+
+
 ........
 
 ........
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation. 
+
+Feb 26th  
+Today, I compared my distanceMap function with Roxana, and we determined that her code runs about ~5-6 seconds faster. I do not believe that is a radical difference, and it shows that both of our codes run pretty efficiently. I also was able to convert the distanceMap function and StarSelection function into one jupyter script. I ran into several bugs when redefining the function due to unforeseen errors, but I was able to remove them. The code published to Github uses CHAMII and CHAMIII as an example. You can test out another region by simply changing the data you input at the very beginning. That version also requires the user to input an RA and DEC value to select a contour. In the future, I will make that argument optional. 
 
 Feb 23rd  
 I continued my work regarding the selection of stars within certain contour lines. I believe that I discovered a few of the bugs that were causing me trouble yesterday. I am more confident that the code finds every star within a given contour. Once I reached that point, I converted my code into a function called 'StarSelection'. It takes 4 arguments: the distance Array, RA value, DEC value, and contour level. The RA and DEC values is a single point lying within a contour line. The function works almost perfectly. If a contour line is not closed, then more stars are chosen than it should. 
