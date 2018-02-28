@@ -32,6 +32,13 @@ Wednesday, February 21: 2:00-4:00 pm (2 hours)
 Friday, February 23: 1:00-3:00 pm (2 hours)  
 _Total Hours of Work this Week: 4 hours_  
 
+**Week of February 26-March 2:**
+
+Monday, February 26: 11:00 am-12:00 pm (1 hour)  
+Wednesday, February 28: 1:45-3:45 pm (2 hours)  
+Friday, March 2: 1:00-3:00 pm (2 hours)  
+_Total Hours of Work this Week: 5 hours_
+
 _Fall 2017 Semester_
 
 **Week of September 11-15:**
@@ -136,9 +143,13 @@ _Work logs are for my individual work in the computer lab, which occurs Wednesda
 
 _Spring 2018 Semester_
 
-**Future:** Figure out how to increase number of nearest neighbors computed; figure out better standard spectral type (and hence absolute visual magnitude); increase the dimensions of your grid (to more than 5x5x5) for better distance mapping resolution; learn more about 3D mapping plots; look into kdtree functions for much faster distance calculation approach
+**Future:** Figure out how to increase number of nearest neighbors computed in NearestNeighbor/KDTree functions; figure out better standard spectral type (and hence absolute visual magnitude); make sure that KDTree functions are operating correctly; produce better resolution 3D visualizations; use some threshold of distance to make a 3D surface plot of the clouds
 
-**Friday, February 23:** ?
+**Friday, March 2:** ?
+
+**Wednesday, February 28:** A focus of my work in the computer lab today is to go back and check that my code is working correctly and things are set up the way I want them to be. With this done, I am working on creating a single function in Python which follows my process to get the 3D distance mapping and ideally make 3D cloud surface plots.
+
+**Friday, February 23:** A lot of good progress was made today. I did some more research on the KDTree class of functions and got a good handle on how they work. After I got the brute-force distance calculations to make a 3D plot of a 5x5x5 grid last time, I spent a while getting my KDTree code to work and adjusting the grid and star arrays to function properly. After a time, the script ran correctly, and I was able to plot a 10x10x10 3D plot using the KDTree results. At first glance, I am a little bit confused by the results, but I will look into this more to figure out what is going on/if something is amiss. The work I figured out today was a very important step in speeding up and making more efficient my calculations and should help to produce great 3D visualizations.
 
 **Wednesday, February 21:** First, I began by doing some more research on the Python functions scipy.spatial.KDTree and cKDTree (with the same prefix) and feel that I understand them a bit more. I will likely shift over to using these for much faster calculations once I know how they work and have gotten all my data precisely correct and the way it should be. I set out to tackle the problem of why there were obvious biases and skews in my nearest neighbor distance plots. Each time I had done the computations, I would find that nearest neighbor distance would unfailingly increase with increasing distance or increasing declination; obviously, this is a big problem and something was not correct. After a very long time of sorting through my data and finding better ways to make the distance/distance pixel arrays (there was a lot of confusion here, as there are many stars farther than 1,000 pc, but I wanted to limit my pixels to closer than 1,000 pc, since NGC 2264 lies within that distance). Eventually, I figured it out, and the nearest neighbor distances calculated seemed to be randomly distributed, which is correct. My code works for a 5x5x5 grid, so it is great that I got this method to work in 3 dimensions. Now, I have to take on the task of speeding up calculations so the grid can have far better resolution (ideally, I'd like 1,000x1,000x1,000).
 
