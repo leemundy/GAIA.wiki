@@ -57,7 +57,7 @@ _Friday_ 3 hours
 
 Feb 26th - Mar 2nd  
 _Monday_ 3 hours
-
+_Wednesday_ 2 hours
 
 ........
 
@@ -65,6 +65,9 @@ _Monday_ 3 hours
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation. 
+
+Feb 28th  
+Today, I made improvements to the StarSelection function. In the original script, if there was a contour contained within another contour, the contours would become mixed together. If I wanted to only select stars from the lower level contour, the original function would select all stars contained within the lower and higher contour. This would result with more stars selected than desired. With the update, If I focus on the lower contour, the code will ignore the higher contour completely, so no extra stars will be added. I also added one last update to the function which removed the N parameter. (Defined how big the grid was). I realized that this parameter was redundant, so now there is one less variable and it is easier to use. The next update I plan to work on is making the parameter for an RA and DEC to become optional. This will allow the code to select all stars located in a certain contour level. 
 
 Feb 26th  
 Today, I compared my distanceMap function with Roxana, and we determined that her code runs about ~5-6 seconds faster. I do not believe that is a radical difference, and it shows that both of our codes run pretty efficiently. I also was able to convert the distanceMap function and StarSelection function into one jupyter script. I ran into several bugs when redefining the function due to unforeseen errors, but I was able to remove them. The code published to Github uses CHAMII and CHAMIII as an example. You can test out another region by simply changing the data you input at the very beginning. That version also requires the user to input an RA and DEC value to select a contour. In the future, I will make that argument optional. 
