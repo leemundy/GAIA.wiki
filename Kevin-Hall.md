@@ -59,12 +59,18 @@ Feb 26th - Mar 2nd
 _Monday_ 3 hours
 _Wednesday_ 2 hours
 
+Mar 5th - Mar 10th  
+_Monday_ 2 hours
+
 ........
 
 ........
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation. 
+
+March 5th  
+I spent majority of the time working with Roxana to incorporate her distance_map function with StarSelection. Overall, everything appears to be working as planned. I also spent a good amount of time adding comments to my function, so you can understand what each part does. I still need to add more comments and perform a few tests on starselection. 
 
 Feb 28th  
 Today, I made improvements to the StarSelection function. In the original script, if there was a contour contained within another contour, the contours would become mixed together. If I wanted to only select stars from the lower level contour, the original function would select all stars contained within the lower and higher contour. This would result with more stars selected than desired. With the update, If I focus on the lower contour, the code will ignore the higher contour completely, so no extra stars will be added. I also added one last update to the function which removed the N parameter. (Defined how big the grid was). I realized that this parameter was redundant, so now there is one less variable and it is easier to use. The next update I plan to work on is making the parameter for an RA and DEC to become optional. This will allow the code to select all stars located in a certain contour level. 
