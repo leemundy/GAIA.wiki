@@ -134,14 +134,20 @@ Wednesday, Feb 21: 10:00 am - 12:00 pm (2 hr)
 
 Friday, Feb 22: 1:00 pm - 4:00 pm (3 hr)
 
-**Feb 26 - Mar 2 (Total: )**
+**Feb 26 - Mar 2 (Total: 2 hr)**
 
 Monday, Feb 26: 1:00 pm - 3:00 pm (2 hr)
+
+**Mar 5 - Mar 9(Total:)**
+
+Monday, Mar 5: 1:00 pm - 3:00 pm (2 hr)
 
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Monday, March 5: I created a new jupyter notebook with the distance map function, and added comments to explain the function. I tried running Kevin's StarSelection function with the distance map, but ran into a couple of errors. I also compared the distance map that I create of Ophiuchus to the map of AV in the region and found that the main features correspond well with the map. 
 
 Monday, February 26: I added my function to create a distance map to a separate jupyter notebook, so it can be compared with the other distance map functions. I created a separate function to calculate the stars in between contour lines. So far, it can calculate the vertices of the contours, but the vertices of the contours seem to be confined to specific areas of the graph. I am also working on creating a polygon out of the vertices. 
 
