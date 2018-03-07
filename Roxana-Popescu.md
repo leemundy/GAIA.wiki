@@ -142,10 +142,14 @@ Monday, Feb 26: 1:00 pm - 3:00 pm (2 hr)
 
 Monday, Mar 5: 1:00 pm - 3:00 pm (2 hr)
 
+Wednesday, Mar 7: 11:00 pm - 12:00 pm (1 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Wednesday, March 7: I tested the StarSelection function on my data, and it worked but seemed to give the stars in the contour above the contour that I requested. I will try the code again after it is fixed. I began to create a function to create G-J color templates for GAIA data crossed with 2Mass. 
 
 Monday, March 5: I created a new jupyter notebook with the distance map function, and added comments to explain the function. I tried running Kevin's StarSelection function with the distance map, but ran into a couple of errors. I also compared the distance map that I create of Ophiuchus to the map of AV in the region and found that the main features correspond well with the map. 
 
