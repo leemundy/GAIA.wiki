@@ -36,8 +36,14 @@ _Total Hours of Work this Week: 4 hours_
 
 Monday, February 26: 11:00 am-12:00 pm (1 hour)  
 Wednesday, February 28: 1:45-3:45 pm (2 hours)  
-Friday, March 2: 1:00-3:00 pm (2 hours)  
+Friday, March 2: University Closed due to Weather (0 hours)  
 _Total Hours of Work this Week: 5 hours_
+
+**Week of March 5-9:**  
+
+Wednesday, March 7: 10:00-11:00 am (1 hour)  
+Wednesday, March 7: 2:00-4:00 pm (2 hours)  
+Friday, March 9: 1:00-3:00 pm (2 hours)  
 
 _Fall 2017 Semester_
 
@@ -145,7 +151,11 @@ _Spring 2018 Semester_
 
 **Future:** Figure out how to increase number of nearest neighbors computed in NearestNeighbor/KDTree functions; figure out better standard spectral type (and hence absolute visual magnitude); make sure that KDTree functions are operating correctly; produce better resolution 3D visualizations; use some threshold of distance to make a 3D surface plot of the clouds
 
-**Friday, March 2:** ?
+**Friday, March 9:** ?
+
+**Wednesday, March 7:** ?
+
+**Friday, March 2:** University Closed (elaborate)
 
 **Wednesday, February 28:** A focus of my work in the computer lab today is to go back and check that my code is working correctly and things are set up the way I want them to be. When this is done, I will be working on creating a single function in Python which follows my process to get the 3D distance mapping and ideally make 3D cloud surface plots. As of now, I have discovered a problem with my KDTree distance computations. While the process is extremely fast (even for big grids!-- I have done 50x50x50 easily) the resulting distances are not what I was looking for. The error was that I was setting up the tree on the pixels and querying on the star data, when it must be the other way around. However, when switching them, I ran into an error that the recursion maximum was exceeded, so I had to spend time looking this up and figuring it out. I found that there are two solutions: increasing the leaf size in KDTree, which didn't work, and increasing the system recursion limit. I have tried increasing the limit to 25,000, which makes the computer very slow (or crash sometimes), but I haven't had success, so I need to sort this problem out.
 
