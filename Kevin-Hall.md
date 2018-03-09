@@ -62,7 +62,8 @@ _Wednesday_ 2 hours
 Mar 5th - Mar 10th  
 _Monday_ 2 hours  
 _Wednesday_ 2 hours  
-_Thursday_ 4 hours
+_Thursday_ 4 hours  
+_Friday_ 3 hours  
 
 ........
 
@@ -70,6 +71,9 @@ _Thursday_ 4 hours
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation. 
+
+March 9th  
+Today, I continued to work out any kinks from StarSelection. I found a problem with the function where if you tried to find stars in the highest level contour, it would fail. I was able to fix this issue completely, so you can now search through any contours without the fear of it breaking. Overall, I am confident that the function is complete; I did not find any other bugs during today's session. The last thing I did today was verify the distance map created by the distance_map function matched with the extinction plot on DS9. At first, the two maps did not agree, but I soon realized that I was using an out of data version of the distance_map function. I also realized that the region I selected cut off the bottom of CHAMII, so I collected a new region of data. I am confident that the distance_map matches with the extinction map. 
 
 March 8th  
 Today, I spent a lot of time testing StarSelection. I figured it would be easier to see whether it is finding the correct amount of stars in each contour if the image was zoomed in on the contour in question. With this in mind, I edited the function to display an adjacent contour plot that zooms in on the chosen contour. The function will only add on this adjacent image if you specify an RA and DEC. With the zoomed in plot, I was able to easily count how many red stars were inside of the contour. After testing out a couple different contours, I counted the same number of stars that the function reported in the output. I also added a feature that allows the user to specify what the max G mag value of all the stars can be. It is also an optional parameter, so the stars/data do not have to be reduced by their G mag valus.
