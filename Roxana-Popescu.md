@@ -138,16 +138,20 @@ Friday, Feb 22: 1:00 pm - 4:00 pm (3 hr)
 
 Monday, Feb 26: 1:00 pm - 3:00 pm (2 hr)
 
-**Mar 5 - Mar 9(Total:)**
+**Mar 5 - Mar 9(Total: 6 hr 45 min)**
 
 Monday, Mar 5: 1:00 pm - 3:00 pm (2 hr)
 
 Wednesday, Mar 7: 11:00 pm - 12:00 pm (1 hr)
 
+Friday, Mar 9: 1:00 pm - 4:45 pm (3 hr 45 min)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Friday, March 8: I tested the StarSelection function for two contour levels, and it was able to find stars within the contours and list out those star's IDs. The function still returns the contour above the contour requested. I re-wrote the code to find templates of data according to color index by creating definitions for each step of code. I calculated templates for G-J using increments of 0.1 and 0.5. 
 
 Wednesday, March 7: I tested the StarSelection function on my data, and it worked but seemed to give the stars in the contour above the contour that I requested. I will try the code again after it is fixed. I began to create a function to create G-J color templates for GAIA data crossed with 2Mass. 
 
