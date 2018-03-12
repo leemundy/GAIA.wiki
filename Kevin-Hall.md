@@ -65,12 +65,18 @@ _Wednesday_ 2 hours
 _Thursday_ 4 hours  
 _Friday_ 3 hours  
 
+Mar 12th - Mar Mar 17th  
+_Monday_  3 hours
+
 ........
 
 ........
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation. 
+
+March 12th  
+I began to work on creating SEDs from stars located within contours in the CHAMII and CHAMIII clouds. I began by crossmatching the region with 2MASS. At first, I used 5 arcseconds in the cross match. After removing any duplicate sources, I ran the data through the distance map function. There was an obvious line of stars that were removed. I believe this ma have been caused by the original 5 arcsecond radius. I switched the radius to 2 arcseconds, and the final distance map appears to not have this horizontal line of missing stars. The last thing I did was edit the StarSelection function to append all magnitude values from GAIA and 2MASS into the final selected star matrix. Now, the function finds all stars located in certain contours, and it provides the magnitudes for all of the stars. The next step is to create SEDs from those magnitudes.   
 
 March 9th  
 Today, I continued to work out any kinks from StarSelection. I found a problem with the function where if you tried to find stars in the highest level contour, it would fail. I was able to fix this issue completely, so you can now search through any contours without the fear of it breaking. Overall, I am confident that the function is complete; I did not find any other bugs during today's session. The last thing I did today was verify the distance map created by the distance_map function matched with the extinction plot on DS9. At first, the two maps did not agree, but I soon realized that I was using an out of data version of the distance_map function. I also realized that the region I selected cut off the bottom of CHAMII, so I collected a new region of data. I am confident that the distance_map matches with the extinction map. 
