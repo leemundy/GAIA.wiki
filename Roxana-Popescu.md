@@ -146,10 +146,16 @@ Wednesday, Mar 7: 11:00 pm - 12:00 pm (1 hr)
 
 Friday, Mar 9: 1:00 pm - 4:45 pm (3 hr 45 min)
 
+**Mar 12 - Mar 17(Total: )**
+
+Monday, Mar 5: 1:00 pm - 3:00 pm (2 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Monday, March 12: I downloaded GAIA dr1 data from vizier for stars that have parsecs greater than or equal to 5 mas. I cross matched this data with 2Mass data within a radius of 3 arc seconds. I edited the templates script so that I remove the luminosity class classification, since we assume that the templates do not change with luminosity class. I have also modified the code so that Gmag is read into Bmag and Vmag, so that these values can be used with the first data release. I ran the template code and it worked. I need to get the code to read out the templates into a file.  
 
 Friday, March 8: I tested the StarSelection function for two contour levels, and it was able to find stars within the contours and list out those star's IDs. The function still returns the contour above the contour requested. I re-wrote the code to find templates of data according to color index by creating definitions for each step of code. I calculated templates for G-J using increments of 0.1 and 0.5. 
 
