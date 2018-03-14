@@ -150,10 +150,14 @@ Friday, Mar 9: 1:00 pm - 4:45 pm (3 hr 45 min)
 
 Monday, Mar 5: 1:00 pm - 3:00 pm (2 hr)
 
+Wednesday, Mar 14 10:30 pm - 12:30 pm (2 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Wednesday, March 14: I changed the code to base the templates off of values of G_K instead of G-J. I wrote a function for writing the templates to a csv file, which I will finish on Friday. I plotted J-K vs. G-K and fitted plotted a curve over the data. I also need to compare templates with different bin sizes to see what the best bin size is by comparing the bin size to the standard deviation of each bin.  
 
 Monday, March 12: I downloaded GAIA dr1 data from vizier for stars that have parsecs greater than or equal to 5 mas. I cross matched this data with 2Mass data within a radius of 3 arc seconds. I edited the templates script so that I remove the luminosity class classification, since we assume that the templates do not change with luminosity class. I have also modified the code so that Gmag is read into Bmag and Vmag, so that these values can be used with the first data release. I ran the template code and it worked. I need to get the code to read out the templates into a file.  
 
