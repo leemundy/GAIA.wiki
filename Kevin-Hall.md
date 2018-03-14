@@ -66,7 +66,8 @@ _Thursday_ 4 hours
 _Friday_ 3 hours  
 
 Mar 12th - Mar Mar 17th  
-_Monday_  3 hours
+_Monday_  3 hours  
+_Wednesday_ 2 hours  
 
 ........
 
@@ -74,6 +75,9 @@ _Monday_  3 hours
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation. 
+
+March 14th  
+Today, I worked on creating Relative SEDs for stars within the contours of CHAMII and CHAMIII. I ran into a lot of errors when I adapted the code from last semester to work with the output of the StarSelection function. There also appears to not be too many stars with a Gmag < 17.0 within higher contours of the cloud. The final SEDs I received do not seem to be completely correct, I will have to continue to work on the script to ensure accurate SEDs. 
 
 March 12th  
 I began to work on creating SEDs from stars located within contours in the CHAMII and CHAMIII clouds. I began by crossmatching the region with 2MASS. At first, I used 5 arcseconds in the cross match. After removing any duplicate sources, I ran the data through the distance map function. There was an obvious line of stars that were removed. I believe this ma have been caused by the original 5 arcsecond radius. I switched the radius to 2 arcseconds, and the final distance map appears to not have this horizontal line of missing stars. The last thing I did was edit the StarSelection function to append all magnitude values from GAIA and 2MASS into the final selected star matrix. Now, the function finds all stars located in certain contours, and it provides the magnitudes for all of the stars. The next step is to create SEDs from those magnitudes.   
