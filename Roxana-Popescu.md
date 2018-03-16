@@ -146,16 +146,20 @@ Wednesday, Mar 7: 11:00 pm - 12:00 pm (1 hr)
 
 Friday, Mar 9: 1:00 pm - 4:45 pm (3 hr 45 min)
 
-**Mar 12 - Mar 17(Total: )**
+**Mar 12 - Mar 17(Total: 7 hr)**
 
 Monday, Mar 5: 1:00 pm - 3:00 pm (2 hr)
 
 Wednesday, Mar 14 10:30 pm - 12:30 pm (2 hr)
 
+Friday, Mar 16 1:00 pm - 4:00 pm (3 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Friday, March 16: I wrote a function to read the templates to a csv file. The function gathers the values of G-K, the average values in each of the G-K bins, the standard deviation of the average in each of the G-K bins, the average values in each bin for G-V,G-B,G-K,G-H,G-J and the standard deviation of that error. I ran the code for different intervals of G-K and saved those templates to files. In order to determine the best interval for templates, I looked at the standard deviation in the G-K values to determine for how many bins the standard deviation is greater than the bin size. Each template has either 0 or 1 G-K bin with a standard deviation greater than the interval. I also tried using polyfit to fit a polynomial to the plot of J-K vs. G-K to find a relationship that agrees with the data. 
 
 Wednesday, March 14: I changed the code to base the templates off of values of G_K instead of G-J. I wrote a function for writing the templates to a csv file, which I will finish on Friday. I plotted J-K vs. G-K and fitted plotted a curve over the data. I also need to compare templates with different bin sizes to see what the best bin size is by comparing the bin size to the standard deviation of each bin.  
 
