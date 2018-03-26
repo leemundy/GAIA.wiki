@@ -138,6 +138,10 @@ Friday, Feb 22: 1:00 pm - 4:00 pm (3 hr)
 
 Monday, Feb 26: 1:00 pm - 3:00 pm (2 hr)
 
+Wednesday, Feb 28: Out due to Illness
+
+Friday, Mar 2: University Closed
+
 **Mar 5 - Mar 9(Total: 6 hr 45 min)**
 
 Monday, Mar 5: 1:00 pm - 3:00 pm (2 hr)
@@ -154,10 +158,16 @@ Wednesday, Mar 14 10:30 pm - 12:30 pm (2 hr)
 
 Friday, Mar 16 1:00 pm - 4:00 pm (3 hr)
 
+**Mar 26 - Mar 30(Total: )**
+
+Monday, Mar 26: 1:00 pm - 3:00 pm (2 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Monday, March 26: I ran the code for different intervals of G-K and saved the data. I changed the output of the file to include the standard deviation error for each of the color indices, as well as the number of stars in each interval. I need to run the code again for the previous templates and I need to check the plot of J-G vs G-K with the unfiltered data to see if there is a giant branch. Also, I need to find out why values of G-K that are greater than 4 do not show up on the plot. 
 
 Friday, March 16: I wrote a function to read the templates to a csv file. The function gathers the values of G-K, the average values in each of the G-K bins, the standard deviation of the average in each of the G-K bins, the average values in each bin for G-V,G-B,G-K,G-H,G-J and the standard deviation of that error. I ran the code for different intervals of G-K and saved those templates to files. In order to determine the best interval for templates, I looked at the standard deviation in the G-K values to determine for how many bins the standard deviation is greater than the bin size. Each template has either 0 or 1 G-K bin with a standard deviation greater than the interval. I also tried using polyfit to fit a polynomial to the plot of J-K vs. G-K to find a relationship that agrees with the data. 
 
