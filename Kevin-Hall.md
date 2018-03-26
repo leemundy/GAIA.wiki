@@ -69,12 +69,18 @@ Mar 12th - Mar Mar 17th
 _Monday_  3 hours  
 _Wednesday_ 2 hours  
 
+Mar 26th - Mar 30th  
+_Monday_ 3 hours
+
 ........
 
 ........
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation. 
+
+March 26th  
+I corrected my notebook to create individual SEDs. Last time, I was averaging up magnitudes across all stars within a contour region. I was confused with what I needed to do. After correcting my code, I began outputting SED plots of stars within the contours of CHAM II and III. There already appears to be some extinction present in these stars. I also began to work on a plot that has all stars with a known parallax. The X axis will contain the parallax, and the y axis will contain the distance to the 1st, 5th, and 30th nearest neighbor. Both axes will be in a log10 scale.
 
 March 14th  
 Today, I worked on creating Relative SEDs for stars within the contours of CHAMII and CHAMIII. I ran into a lot of errors when I adapted the code from last semester to work with the output of the StarSelection function. There also appears to not be too many stars with a Gmag < 17.0 within higher contours of the cloud. The final SEDs I received do not seem to be completely correct, I will have to continue to work on the script to ensure accurate SEDs. 
