@@ -169,7 +169,7 @@ Tuesday, Mar 28: 10:00 am - 12:00 pm (2 hr)
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
-Wednesday, March 28: I need to check the plot of J-K vs G-K with the unfiltered data to see if there is a giant branch. The plot did not show up as expected, since there was a blob above most of the data that did not make sense. I re-created a couple of templates so that the resulting files can have information on the standard error. 
+Wednesday, March 28: I need to check the plot of J-K vs G-K with the unfiltered data to see if there is a giant branch. The plot did not show up as expected, since there was a blob above most of the data that did not make sense. I re-created a couple of templates so that the resulting files can have information on the standard deviation error. 
 
 Monday, March 26: I ran the code for different intervals of G-K and saved the data. I changed the output of the file to include the standard deviation error for each of the color indices, as well as the number of stars in each interval. I need to run the code again for the previous templates and I need to check the plot of J-K vs G-K with the unfiltered data to see if there is a giant branch. Also, I need to find out why values of G-K that are greater than 4 do not show up on the plot. 
 
