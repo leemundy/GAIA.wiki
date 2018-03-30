@@ -142,7 +142,7 @@ Wednesday, Feb 28: Out due to Illness
 
 Friday, Mar 2: University Closed
 
-**Mar 5 - Mar 9(Total: 6 hr 45 min)**
+**Mar 5 - Mar 9 (Total: 6 hr 45 min)**
 
 Monday, Mar 5: 1:00 pm - 3:00 pm (2 hr)
 
@@ -150,7 +150,7 @@ Wednesday, Mar 7: 11:00 pm - 12:00 pm (1 hr)
 
 Friday, Mar 9: 1:00 pm - 4:45 pm (3 hr 45 min)
 
-**Mar 12 - Mar 17(Total: 7 hr)**
+**Mar 12 - Mar 17 (Total: 7 hr)**
 
 Monday, Mar 5: 1:00 pm - 3:00 pm (2 hr)
 
@@ -158,16 +158,20 @@ Wednesday, Mar 14 10:30 pm - 12:30 pm (2 hr)
 
 Friday, Mar 16 1:00 pm - 4:00 pm (3 hr)
 
-**Mar 26 - Mar 30(Total: )**
+**Mar 26 - Mar 30 (Total: 7 hr)**
 
 Monday, Mar 26: 1:00 pm - 3:00 pm (2 hr)
 
 Tuesday, Mar 28: 10:00 am - 12:00 pm (2 hr)
 
+Friday, Mar 30: 1:00 pm - 4:00 pm (3 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Friday, March 30: I calculated the templates and saved them to csv files. After cleaning the data, the histogram of values of G-K shows another peak at 8 that should not be there. I excluded different parts of the clean data function to see which parts of the function contribute to the peak. Each part contributes differently to the peak. 
 
 Wednesday, March 28: I need to check the plot of J-K vs G-K with the unfiltered data to see if there is a giant branch. The plot did not show up as expected, since there was a blob above most of the data that did not make sense. I re-created a couple of templates so that the resulting files can have information on the standard deviation error. 
 
