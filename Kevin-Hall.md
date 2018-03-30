@@ -71,7 +71,8 @@ _Wednesday_ 2 hours
 
 Mar 26th - Mar 30th  
 _Monday_ 3 hours  
-_Wednesday_ 2 hours
+_Wednesday_ 2 hours  
+_Friday_ 3 hours
 
 ........
 
@@ -79,6 +80,9 @@ _Wednesday_ 2 hours
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation. 
+
+March 30th  
+I continued to make SED plots of various stars within CHAMII and CHAMIII. I made a few plots with stars located in a single cloud. Each SED was colored to match which contour it belonged to. These plots did not show any indication of extinction increasing as you went to higher contour levels. However, it was not really possible to tell because the number of stars was quite low. I also compared more SED plots of stars within the clouds and stars outside the clouds. Upon testing variuos regions of stars outside the cloud, I noticed a solid trend where the SEDs from stars outside the cloud matched the templates from last semester better. Longer wavelengths reached ~3 mag. The SEDs from stars within the clouds were almost always shifted to >5 mag or higher. There were a few cases where the SED for a star within a cloud matched the SEDs of stars outside the clouds; I believed that it was possible for these stars to be in front of CHAMII/III. Unfortunately, without the parallax measurement, it is impossible to determine. 
 
 March 28th  
 Today, I created a loglog scatter plot of the distance in parsecs vs the nearest neighbor distance for all stars that had a parallax value. Unfortunately, only 28 stars in my field have parallax, so the plot did not reveal too much. There was a slight increase in nearest neighbor distance around the the distance CHAMII/III is from Earth. However, it was only one star that provided this bump. I also created SEDs for all stars located in the same contour level at different parts of the cloud and stars located outside of both clouds. I plotted these SEDs onto the same figure and noticed a nice trend. All stars located within the clouds were noticeably shifted compared to stars outside of the clouds. This immediately indicates extinction is effecting these stars. 
