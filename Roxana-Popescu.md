@@ -166,10 +166,15 @@ Tuesday, Mar 28: 10:00 am - 12:00 pm (2 hr)
 
 Friday, Mar 30: 1:00 pm - 4:00 pm (3 hr)
 
+**Apr 2 - Apr 6 (Total: )**
+
+Monday, Apr 2: 1:00 pm - 3:00 pm (2 hr)
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Monday, April 2: In order to find out what is causing the secondary peak in the histogram, I created histogram plots for each component of the clean data function to see which component contributes to the secondary peak. Each part contributes to the peak, but the masking dup section contributes the most. I also tried plotting the histogram with weights of zero for masked values and obtained a histogram without a secondary peak. This indicates that the masked values contribute to the secondary peak, so something happens with the masked values in the calculation with G-K that causes the secondary peak to show up. 
 
 Friday, March 30: I calculated the templates and saved them to csv files. After cleaning the data, the histogram of values of G-K shows another peak at 8 that should not be there. I excluded different parts of the clean data function to see which parts of the function contribute to the peak. Each part contributes differently to the peak. 
 
