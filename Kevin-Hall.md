@@ -76,6 +76,7 @@ _Friday_ 3 hours
 
 April 2nd - April 6th  
 _Monday_ 3 hours 
+_Wednesday_ 2 hours
 
 ........
 
@@ -83,6 +84,9 @@ _Monday_ 3 hours
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation. 
+
+April 4th  
+Today, I continued to work on creating the 3d data cube. I am attempting to work on a practice example with a small number of test points in 3d space. I will then calculate the nearest neighbor values for those test points. I ran into some conceptual trouble on how to attain this. I was running into issues with the 3d arrays being used to calculate nearest neighbor values. 
 
 April 2nd  
 I investigated the strip of data that appears to be missing from my region of CHAM II. I determined that the line only appears in my data when I remove all GAIA duplicate sources. None of the other data filtering causes the line to appear. To check this further, I returned to my catalogue of just data from GAIA and found the same results. There might just be a problem with the region I am working in. I also began work on creating a 3D cube of data, similar to what Ryan is doing. I will continue this work on Wednesday.
