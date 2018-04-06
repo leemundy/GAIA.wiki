@@ -171,12 +171,16 @@ Friday, Mar 30: 1:00 pm - 4:00 pm (3 hr)
 Monday, Apr 2: 1:00 pm - 3:00 pm (2 hr)
 
 Wednesday, Apr 4: 10:00 am - 12:00 pm (2 hr)
+
+Friday, Apr 6: 1:00 pm - 4:00 pm (3 hr)
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
-Friday, April 4: I plotted histograms of Gmags and Jmags and observed a secondary peak in those plots as well. When, excluding masked values, the peak disappeared from the plot. I printed out values that were greater than the values in the first peak, and fewer values were printed than appeared in the plot. This means that the histogram seems to plot the masked values even though they are not there. I am working on removing the masked arrays from the table, so I can plot histograms of the table without the masked values.  
+Friday, April 6: I removed all masked values from the table and plotted histograms of the values of G and G-K and found that removing the masked rows removes the secondary peak from the histograms. I looked up the pyplot.hist documentation and found that the function does not support masked arrays. The secondary peaks in the data were the result of the inability of the histogram function to plot masked arrays correctly. I read in data from template 1 and template 2 as well as coefficients for modeling the extinction in G-K and G-J for different values of Av. I created a plot of the distance_map plot of the extinction for different values of G-K and Av  and G-K and Av using the formula given in the paper. I used the values of G-K and G-J obtained from the templates created of the data. 
+
+Wednesday, April 4: I plotted histograms of Gmags and Jmags and observed a secondary peak in those plots as well. When, excluding masked values, the peak disappeared from the plot. I printed out values that were greater than the values in the first peak, and fewer values were printed than appeared in the plot. This means that the histogram seems to plot the masked values even though they are not there. I am working on removing the masked arrays from the table, so I can plot histograms of the table without the masked values.  
 
 Monday, April 2: In order to find out what is causing the secondary peak in the histogram, I created histogram plots for each component of the clean data function to see which component contributes to the secondary peak. Each part contributes to the peak, but the masking dup section contributes the most. I also tried plotting the histogram with weights of zero for masked values and obtained a histogram without a secondary peak. This indicates that the masked values contribute to the secondary peak, so something happens with the masked values in the calculation with G-K that causes the secondary peak to show up. 
 
