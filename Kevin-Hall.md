@@ -76,7 +76,9 @@ _Friday_ 3 hours
 
 April 2nd - April 6th  
 _Monday_ 3 hours 
-_Wednesday_ 2 hours
+_Wednesday_ 2 hours  
+_Friday_ 4 hours  
+_Saturday_ 3 hours
 
 ........
 
@@ -84,6 +86,12 @@ _Wednesday_ 2 hours
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation. 
+
+April 6th  
+I began to create imaginary clouds over a random distribution of stars between (0,10) on the x and y axis. I used a X-matched catalog of GAIA and 2MASS, and assigned a random star from the star to one of the (X,Y) coordinates. With these stars plotted, I created three different circles that will act as hypothetical clouds. I wrote a similar code to StarSelection where the function would find all stars located inside of each circle. This allowed me to add a unique magnitude of extinction to all stars in each cloud. I finished the day working on writing a function that calculates the extinction coefficients for the G, K, and J bands. I ran into a little trouble getting accurate results.  
+
+April 7th  
+I continued to work on the extinction function, and I eventually got it to output correctly. I tested the function by making relative SEDs for the stars in each hypothetical cloud and all stars outside the clouds. As I adding different magnitudes of extinction to each cloud, I received SEDs similar to the ones I made for CHAMII. I also calculated nearest neighbors and a distant map using different extinction values, and I noticed the clouds being formed as the extinction was increased. 
 
 April 4th  
 Today, I continued to work on creating the 3d data cube. I am attempting to work on a practice example with a small number of test points in 3d space. I will then calculate the nearest neighbor values for those test points. I ran into some conceptual trouble on how to attain this. I was running into issues with the 3d arrays being used to calculate nearest neighbor values. 
