@@ -78,7 +78,10 @@ April 2nd - April 6th
 _Monday_ 3 hours 
 _Wednesday_ 2 hours  
 _Friday_ 4 hours  
-_Saturday_ 3 hours
+_Saturday_ 3 hours  
+
+April 8th - April 13th  
+_Monday_ 3 hours
 
 ........
 
@@ -86,6 +89,9 @@ _Saturday_ 3 hours
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation. 
+
+April 9th  
+I determined that my method of creating theoretical clouds using a 4D nearest neighbor was not producing the results I actually wanted. There does not seem to be a significant difference between different levels of extinction. I am currently rewriting the code to remove any extincted stars with an observed G mag greater than 20. I am still working on the code at the moment.
 
 April 6th  
 I began to create imaginary clouds over a random distribution of stars between (0,10) on the x and y axis. I used a X-matched catalog of GAIA and 2MASS, and assigned a random star from the star to one of the (X,Y) coordinates. With these stars plotted, I created three different circles that will act as hypothetical clouds. I wrote a similar code to StarSelection where the function would find all stars located inside of each circle. This allowed me to add a unique magnitude of extinction to all stars in each cloud. I finished the day working on writing a function that calculates the extinction coefficients for the G, K, and J bands. I ran into a little trouble getting accurate results.  
