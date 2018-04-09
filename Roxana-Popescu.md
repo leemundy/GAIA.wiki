@@ -166,19 +166,25 @@ Wednesday, Mar 28: 10:00 am - 12:00 pm (2 hr)
 
 Friday, Mar 30: 1:00 pm - 4:00 pm (3 hr)
 
-**Apr 2 - Apr 6 (Total: )**
+**Apr 2 - Apr 6 (Total: 7 hr)**
 
 Monday, Apr 2: 1:00 pm - 3:00 pm (2 hr)
 
 Wednesday, Apr 4: 10:00 am - 12:00 pm (2 hr)
 
 Friday, Apr 6: 1:00 pm - 4:00 pm (3 hr)
+
+**Apr 9 - Apr 13 (Total: 7 hr)**
+
+Monday, Apr 9: 1:00 pm - 3:00 pm (2 hr)
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
-Friday, April 6: I removed all masked values from the table and plotted histograms of the values of G and G-K and found that removing the masked rows removes the secondary peak from the histograms. I looked up the pyplot.hist documentation and found that the function does not support masked arrays. The secondary peaks in the data were the result of the inability of the histogram function to plot masked arrays correctly. I read in data from template 1 and template 2 as well as coefficients for modeling the extinction in G-K and G-J for different values of Av. I created a plot of the distance_map plot of the extinction for different values of G-K and Av  and G-K and Av using the formula given in the paper. I used the values of G-K and G-J obtained from the templates created of the data. 
+Monday, April 9: I caluclulated the observed values of G-K and G-J for inputted values of G-K and G-K for different Av. I calculated the kg, kj, and kk extinction coefficients and used a formula to calculate the observed G-K and G-J from the initial data and the coefficients. I have created map plots for G-K and G-J using both templates. Three of the plots show solid horizontal lines, which should be squares that have a color gradient. Also, the colorbar gives different values for G-K and G-J for the different templates
+
+Friday, April 6: I removed all masked values from the table and plotted histograms of the values of G and G-K and found that removing the masked rows removes the secondary peak from the histograms. I looked up the pyplot.hist documentation and found that the function does not support masked arrays. The secondary peaks in the data were the result of the inability of the histogram function to plot masked arrays correctly. I read in data from template 1 and template 2 as well as coefficients for modeling the extinction in G-K and G-J for different values of Av. I created a plot of the map plot of the extinction for different values of G-K and Av  and G-K and Av using the formula given in the paper. I used the values of G-K and G-J obtained from the templates created of the data. 
 
 Wednesday, April 4: I plotted histograms of Gmags and Jmags and observed a secondary peak in those plots as well. When, excluding masked values, the peak disappeared from the plot. I printed out values that were greater than the values in the first peak, and fewer values were printed than appeared in the plot. This means that the histogram seems to plot the masked values even though they are not there. I am working on removing the masked arrays from the table, so I can plot histograms of the table without the masked values.  
 
