@@ -179,10 +179,14 @@ Friday, Apr 6: 1:00 pm - 4:00 pm (3 hr)
 Monday, Apr 9: 1:00 pm - 3:00 pm (2 hr)
 
 Wednesday, Apr 11: 10:00 am - 12:00 pm (2 hr)
+
+Friday, Apr 13: 1:00 pm - 4:00 pm (3 hr)
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Friday, April 13: I have created SEDs for each Av. For each intrinisic value of G-K, I calculate the values of G-k and G-J for each value of Av. I calculated SEDs using both templates. I saved the two SEDs to an array and used Chi^2 to determine for all the stars in the data which values of G-K and Av fit it best. I used the standard deviation of G-K and G-J for the error and I calculated the Chi^2 results for both templates. The results are a bit strange. The histogram of Av values from the first template shows that only 0 and 0.5 while the histogram of G-K values shows a distribution peaking at 1.5. The histogram of Av values from the second template shows a distribution peaking at 4 while the histogram of G-K values shows mostly 0.5 and some stars at 3. I need to try the chi^2 test again with the standard deviation error as the error. 
 
 Wednesday, April 11: I was missing a value in the formula I was using, so I created new map plots for G-K and G-J. The plots show up as expected. The values at Av = 0 correspond to the intrinsic G-K and G-J value. There are degeneracies along the diagonal of the map from the top left corner to the bottom right corner. I am now working on creating SED templates for each Av, so that the Av can be determined from the degeneracies. 
 
