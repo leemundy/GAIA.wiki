@@ -181,10 +181,18 @@ Monday, Apr 9: 1:00 pm - 3:00 pm (2 hr)
 Wednesday, Apr 11: 10:00 am - 12:00 pm (2 hr)
 
 Friday, Apr 13: 1:00 pm - 4:00 pm (3 hr)
+
+
+**Apr 16 - Apr 20 (Total: )**
+
+Monday, Apr 16: 1:00 pm - 3:00 pm (2 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Monday, April 16: I added a new SDSS,GAIA catalog and uploaded it into a pandas dataframe in jupyter notebook. I created a function in the jupyter notebook to clean the data of duplicate values using the pandas dataframe. I need to add add the SDSS magnitudes to the function that creates templates based on G-K, as well as modify the other fucntions to work with pandas. 
 
 Friday, April 13: I have created SEDs for each Av. For each intrinisic value of G-K, I calculate the values of G-k and G-J for each value of Av. I calculated SEDs using both templates. I saved the two SEDs to an array and used Chi^2 to determine for all the stars in the data which values of G-K and Av fit it best. I used the standard deviation of G-K and G-J for the error and I calculated the Chi^2 results for both templates. The results are a bit strange. The histogram of Av values from the first template shows that only 0 and 0.5 while the histogram of G-K values shows a distribution peaking at 1.5. The histogram of Av values from the second template shows a distribution peaking at 4 while the histogram of G-K values shows mostly 0.5 and some stars at 3. I need to try the chi^2 test again with the standard deviation error as the error. 
 
