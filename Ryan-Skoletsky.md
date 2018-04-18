@@ -68,11 +68,11 @@ Wednesday, April 4: 2:00-4:00 pm (2 hours)
 Friday, April 6: 1:00-3:00 pm (2 hours)  
 _Total Hours of Work this Week: 5 hours_  
 
-**Week of April 13-17:**  
+**Week of April 9-13:**  
 
-Monday, April 13: 11:00 am-12:00 pm (1 hour)  
-Wednesday, April 15: 2:00-4:00 pm (2 hours)  
-Friday, April 17: 1:00-3:00 pm (2 hours)  
+Monday, April 9: 11:00 am-12:00 pm (1 hour)  
+Wednesday, April 11: 2:00-4:00 pm (2 hours)  
+Friday, April 13: 1:00-3:00 pm (2 hours)  
 _Total Hours of Work this Week: 5 hours_  
 
 **Week of April 16-20:**  
