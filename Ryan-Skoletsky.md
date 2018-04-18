@@ -68,6 +68,20 @@ Wednesday, April 4: 2:00-4:00 pm (2 hours)
 Friday, April 6: 1:00-3:00 pm (2 hours)  
 _Total Hours of Work this Week: 5 hours_  
 
+**Week of April 13-17:**  
+
+Monday, April 13: 11:00 am-12:00 pm (1 hour)  
+Wednesday, April 15: 2:00-4:00 pm (2 hours)  
+Friday, April 17: 1:00-3:00 pm (2 hours)  
+_Total Hours of Work this Week: 5 hours_  
+
+**Week of April 16-20:**  
+
+Monday, April 16: Missed Meeting Due to Illness/Family Situation (0 hours)  
+Wednesday, April 18: 2:00-4:00 pm (2 hours)  
+Friday, April 20: 1:00-3:00 pm (2 hours)  
+_Total Hours of Work this Week: 4 hours_  
+
 _Fall 2017 Semester_
 
 **Week of September 11-15:**
