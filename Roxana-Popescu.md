@@ -187,10 +187,14 @@ Friday, Apr 13: 1:00 pm - 4:00 pm (3 hr)
 
 Monday, Apr 16: 1:00 pm - 3:00 pm (2 hr)
 
+Wednesday, Apr 18: 10:00 am - 12:00 pm (2 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Wednesday, April 18: I added functions from the notebook, to find the absolute magnitudes in each filter, as well as to create the G-K templates. I modified the functions I was using in the other notebook, so that the templates include values from SDSS. I need to modify the function that creates templates to only take main sequence stars, since the new data contains information about the luminosity classes of the stars. I need to test out the functions on the data and plot the SEDs, to see if it works. 
 
 Monday, April 16: I added a new SDSS,GAIA catalog and uploaded it into a pandas dataframe in jupyter notebook. I created a function in the jupyter notebook to clean the data of duplicate values using the pandas dataframe. I need to add add the SDSS magnitudes to the function that creates templates based on G-K, as well as modify the other fucntions to work with pandas. 
 
