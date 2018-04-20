@@ -194,6 +194,8 @@ Wednesday, Apr 18: 10:00 am - 12:00 pm (2 hr)
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
+Friday, April 20: I plotted an SED for values of G-K separated by 0.5 and saw that it is missing values in the Sloan magnitude bands. I also tried filtering the data by type, and noticed saw that the SED for the filtered data contains even fewer points. I need to look through the code to see what might be causing this problem. I also tried filtering the data for main sequence stars, but need to learn how to use the function to do this. 
+
 Wednesday, April 18: I added functions from the notebook, to find the absolute magnitudes in each filter, as well as to create the G-K templates. I modified the functions I was using in the other notebook, so that the templates include values from SDSS. I need to modify the function that creates templates to only take main sequence stars, since the new data contains information about the luminosity classes of the stars. I need to test out the functions on the data and plot the SEDs, to see if it works. 
 
 Monday, April 16: I added a new SDSS,GAIA catalog and uploaded it into a pandas dataframe in jupyter notebook. I created a function in the jupyter notebook to clean the data of duplicate values using the pandas dataframe. I need to add add the SDSS magnitudes to the function that creates templates based on G-K, as well as modify the other fucntions to work with pandas. 
