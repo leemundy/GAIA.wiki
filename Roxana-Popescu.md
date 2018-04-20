@@ -183,11 +183,13 @@ Wednesday, Apr 11: 10:00 am - 12:00 pm (2 hr)
 Friday, Apr 13: 1:00 pm - 4:00 pm (3 hr)
 
 
-**Apr 16 - Apr 20 (Total: )**
+**Apr 16 - Apr 20 (Total: 7 hr)**
 
 Monday, Apr 16: 1:00 pm - 3:00 pm (2 hr)
 
 Wednesday, Apr 18: 10:00 am - 12:00 pm (2 hr)
+
+Friday, Apr 20: 1:00 pm - 4:00 pm (3 hr)
 
 ........
 ### Work log
