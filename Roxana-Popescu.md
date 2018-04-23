@@ -191,10 +191,16 @@ Wednesday, Apr 18: 10:00 am - 12:00 pm (2 hr)
 
 Friday, Apr 20: 1:00 pm - 4:00 pm (3 hr)
 
+**Apr 23 - Apr 27 (Total: )**
+
+Monday, Apr 16: 1:00 pm - 3:20 pm (2 hr 20 min)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Monday, April 23: I figured out that the SEDs did not contain data from any of the sloan filters because the function np.mean() does not ignore nan values. I rewrote the function to create the SED templates to use the function np.nanmean() to calculate the mean by ignoring nan values. The resulting SED does not appear uniform at the wavelengths in the sloan filters because of the wide dispersion between G-K and each sloan filter. I read in the SDSS data that I used last semester to look for the relation  between G and G-i I plotted color-magnitude diagrams to see if the main sequence and the giant branches were indicated in that plot.  
 
 Friday, April 20: I plotted an SED for values of G-K separated by 0.5 and saw that it is missing values in the Sloan magnitude bands. I also tried filtering the data by type, and noticed saw that the SED for the filtered data contains even fewer points. I need to look through the code to see what might be causing this problem. I also tried filtering the data for main sequence stars, but need to learn how to use the function to do this. 
 
