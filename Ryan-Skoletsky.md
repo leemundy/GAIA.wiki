@@ -82,6 +82,13 @@ Wednesday, April 18: 2:00-4:00 pm (2 hours)
 Friday, April 20: 1:00-3:00 pm (2 hours)  
 _Total Hours of Work this Week: 4 hours_  
 
+**Week of April 23-27:**
+
+Monday, April 23: 11:00 am-12:00 pm (1 hour)  
+Wednesday, April 25: 2:00-4:00 pm (2 hours)  
+Friday, April 27: 1:00-3:00 pm (2 hours)  
+_Total Hours of Work this Week: 5 hours_  
+
 _Fall 2017 Semester_
 
 **Week of September 11-15:**
@@ -186,7 +193,11 @@ _Work logs are for my individual work in the computer lab, which occurs Wednesda
 
 _Spring 2018 Semester_
 
-**Future:** Find better evidence of the correspondence between 2D and 3D mapping pictures; produce easy-to-understand plots and reflect images to see what is going on; improve transformation to realistic coordinate functions; do more work on realistic coordinate mapping to get true picture of cloud structure
+**Future:** Do more work on realistic coordinate mapping to get true picture of cloud structure; use plots for dummy situation and parallax approach to check if 3D methods are working correctly; make map of structure of clouds in true space coordinates
+
+**Friday, April 27:** ?
+
+**Wednesday, April 25:** I worked a good amount on creating ways to check the effectiveness of my code and functions. Namely, I set out to do what we had discussed in Monday's meeting, which was two approaches to see if the three-dimensional distance mapping is correct: using a fake, dummy situation with a few "holes" in the stars, and utilizing the parallax when it is available to check the results using actual distances instead of made-up ones from assumptions. To do this, I thought about the best approach and started writing code that would use the equation of a "sphere." The scales of the RA, declination, and distance are very different, so the region is not truly a sphere but a weird, spheroidal shape in space. In my code, I say that, if the spherical equation, square rooted, is equal or less than the "radius" (which I set as 100 pc), then the distance to the stars should be moved very far out to 10,000 pc, thus not influencing the calculations. In this way, I created three "holes" in the stars of NGC 2264 for a dummy situation. Following this, I checked a bit on the parallax and saw that a few hundred stars have parallax angles listed in the data. My other approach says that, if there is a parallax listed for the star in the data, then I shall use the star, and if not, the star should be discarded. Then, I will use my functions and create 3D distance maps where I am confident in the distances to each star rather than feeling completely insecure of their distances. By the end of today, I am still finishing up adapting my code so that the map plots are shown for these two new situations, and this will provide a definitive answer as to whether my methods in three dimensions work.
 
 **Friday, April 20:** A lot of great progress was made today. When I look at my contour plots for k=10 as if looking out at the sky (looking into increasing distance, the results resemble the two-dimensional picture quite well, and the same patterns are there. This is a great sign that my code actually works. I will attempt to reflect my images and get clearer evidence that the match between 2D and 3D is present. Moreover, I had success with my coordinate transformation work. I wrote about 5 functions that bring the situation into the realistic space realm, and was able to transform the coordinates, set up pixels correctly, plot the situation nicely, calculate the kth nearest neighbor distance, and create a realistic distance mapping, where the density clearly decreases with greater distance from Earth. These are all positive signs, and the results/plots produced are very pleasing and interesting to look at. I will show these results at our meeting on Monday and continue to work on this process going forward.
 
