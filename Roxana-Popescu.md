@@ -193,12 +193,15 @@ Friday, Apr 20: 1:00 pm - 4:00 pm (3 hr)
 
 **Apr 23 - Apr 27 (Total: )**
 
-Monday, Apr 16: 1:00 pm - 3:20 pm (2 hr 20 min)
+Monday, Apr 23: 1:00 pm - 3:20 pm (2 hr 20 min)
 
+Wednesday, Apr 25: 10:00 am - 12:00 pm (2 hr)
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Wednesday, April 25: I plotted G-J and G-K against the values of G-K. I fitted polynomials to these lines with different degrees and compared the residuals. I also plotted the differences between the different polynomial fits and the actual data for each polynomial fit on a graph to compare. I also plotted the standard error in each of the values on the graph. Compared to the standard error, the variation is large. However, In calculating the standard error, I did not include the error in the bands, which is not present in the data set. 
 
 Monday, April 23: I figured out that the SEDs did not contain data from any of the sloan filters because the function np.mean() does not ignore nan values. I rewrote the function to create the SED templates to use the function np.nanmean() to calculate the mean by ignoring nan values. The resulting SED does not appear uniform at the wavelengths in the sloan filters because of the wide dispersion between G-K and each sloan filter. I read in the SDSS data that I used last semester to look for the relation  between G and G-i I plotted color-magnitude diagrams to see if the main sequence and the giant branches were indicated in that plot.  
 
