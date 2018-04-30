@@ -198,12 +198,19 @@ Monday, Apr 23: 1:00 pm - 3:20 pm (2 hr 20 min)
 Wednesday, Apr 25: 10:00 am - 12:00 pm (2 hr)
 
 Friday, Apr 27: 1:00 pm - 4:00 pm (3 hr)
+
+**Apr 30 - May 4 (Total:)**
+
+Monday, Apr 30: 1:00 pm - 3:20 pm (2 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
-Friday, Apr 27: I uploaded the GAIA DR2 catalog to the computer, and I read the data into Jupyter notebook. I plotted histograms of the data, as well as an H-R diagram, many color-color diagrams and a plot of Av over distance. 
+Monday, April 30: I masked data values from the DR2 that had magnitudes in the G band greater than 17, 12 and then 8 in order to see if the width of the correlation between G-K and H-J decreases. The width did decrease, and I made templates based on G-K with values with magnitudes greater than 8 masked. This was done to leave out all of the cool and faint stars. 
+
+Friday, April 27: I uploaded the GAIA DR2 catalog to the computer, and I read the data into Jupyter notebook. I plotted histograms of the data, as well as an H-R diagram, many color-color diagrams and a plot of Av over distance. 
 
 Wednesday, April 25: I plotted G-J and G-K against the values of G-K. I fitted polynomials to these lines with different degrees and compared the residuals. I also plotted the differences between the different polynomial fits and the actual data for each polynomial fit on a graph to compare. I also plotted the standard error in each of the values on the graph. Compared to the standard error, the variation is large. However, In calculating the standard error, I did not include the error in the bands, which is not present in the data set. 
 
