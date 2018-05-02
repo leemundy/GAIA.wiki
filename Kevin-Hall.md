@@ -87,12 +87,20 @@ April 23rd - April 27th
 _Monday_ 3 hours  
 _Wednesday_  2 hours  
 _Friday_ 3 hours
+
+April 30th - May 3rd  
+_Monday_ 3 hours  
+_Wednesday_ 2 hours  
+
 ........
 
 ........
 
 ### Work log
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation. 
+
+May 2nd  
+I began to rework on the cloud model. Initially, I spaced out the distance of each star linearly. This was always a rough model and not correct. Today, I used a function provided by Isabelle to create a better distance model. I was a little confused initially towards how to use it, but I ended up conceptually understanding. I am still working on finalizing the model.  
 
 April 27th  
 I continued to work with Asynchronous queries with DR2. I spent time deciding how I would split up the region containing Rho Ophiucius because the entire region would contain too many stars. The query can only fill up 3 million rows, and Oph will go beyond that. I decided to split up the region into 9 squares, where each square is 3 x 4.33 degrees. I also ran into a problem during the last hour of work because the University Wi-Fi kept crashing. This stopped me from running further scripts. 
