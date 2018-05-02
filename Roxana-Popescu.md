@@ -203,10 +203,14 @@ Friday, Apr 27: 1:00 pm - 4:00 pm (3 hr)
 
 Monday, Apr 30: 1:00 pm - 3:20 pm (2 hr)
 
+Wednesday, May 2: 10:00 am - 12:00 pm (2 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Wednesday, May 2: I ran into some issues with the code, when asking it to make templates with some of the magnitudes masked, so I changed the masked values to NaN values and created SEDs for the templates. I also replaced the Bmag and Vmag placeholders in the templates with the values at GR, and GB and made corresponding wavelength changes in the SED. I've plotted SEDs for all of the magnitudes as well as for magnitudes less than 8. Next, I need to make a cutoff based on G-K and create SEDs. 
 
 Monday, April 30: I masked data values from the DR2 that had magnitudes in the G band greater than 17, 12 and then 8 in order to see if the width of the correlation between G-K and H-J decreases. The width did decrease, and I made templates based on G-K with values with magnitudes greater than 8 masked. This was done to leave out all of the cool and faint stars. 
 
