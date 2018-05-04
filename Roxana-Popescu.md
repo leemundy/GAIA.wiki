@@ -199,16 +199,20 @@ Wednesday, Apr 25: 10:00 am - 12:00 pm (2 hr)
 
 Friday, Apr 27: 1:00 pm - 4:00 pm (3 hr)
 
-**Apr 30 - May 4 (Total:)**
+**Apr 30 - May 4 (Total: 7 hr)**
 
 Monday, Apr 30: 1:00 pm - 3:20 pm (2 hr)
 
 Wednesday, May 2: 10:00 am - 12:00 pm (2 hr)
 
+Friday, May 4: 1:00 pm - 4:00 pm (3 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Friday, May 4: I checked the wavelengths of the filters and changed the order of some of the filters on the plot. I created an SED of giant stars by only using stars with G-K greater than 1.6 and G absolute magnitude greater than 4. I need to compare this SED to main sequence stars, so I took a square of randomly selected stars that have values of G-K between 1.6 and 2.5 and G absolute magnitudes between 4 and 8. 
 
 Wednesday, May 2: I ran into some issues with the code, when asking it to make templates with some of the magnitudes masked, so I changed the masked values to NaN values and created SEDs for the templates. I also replaced the Bmag and Vmag placeholders in the templates with the values at GR, and GB and made corresponding wavelength changes in the SED. I've plotted SEDs for all of the magnitudes as well as for magnitudes less than 8. Next, I need to make a cutoff based on G-K and create SEDs. 
 
