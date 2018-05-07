@@ -207,10 +207,16 @@ Wednesday, May 2: 10:00 am - 12:00 pm (2 hr)
 
 Friday, May 4: 1:00 pm - 4:00 pm (3 hr)
 
+**May 7 - May 11 (Total: )**
+
+Monday, May 7: 1:00 pm - 3:20 pm (2 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Monday, May 7: I plotted the SEDs without the SDSS values and observed that the SEDs are more ordered with only the GAIA and 2Mass data. I plotted GB-GR and G-K over temperature to see the correlation. I also plotted GB-GR vs. G-K for all stars to see a correlation. I plotted GB-GR vs G-K of the templates for all stars to see if the templates correlate with teh scatter plot. I need to extend the templates to 6 for G-K. I also need to verify the groups I am using for the plots.  
 
 Friday, May 4: I checked the wavelengths of the filters and changed the order of some of the filters on the plot. I created an SED of giant stars by only using stars with G-K greater than 1.6 and G absolute magnitude greater than 4. I need to compare this SED to main sequence stars, so I took a square of randomly selected stars that have values of G-K between 1.6 and 2.5 and G absolute magnitudes between 4 and 8. 
 
