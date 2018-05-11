@@ -211,10 +211,14 @@ Friday, May 4: 1:00 pm - 4:00 pm (3 hr)
 
 Monday, May 7: 1:00 pm - 3:20 pm (2 hr)
 
+Wednesday, May 9: 10:00 am - 12:00 pm (2 hr)
+
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
+
+Wedneday, May 9: I extended the templates to 6 for G-K and ran all of the templates and saved them to csv files. I raised the minimum magnitude for the giant branch template to 2.5 so that no main sequence stars would be included. I also plotted the temperature as a function of G-K and GB-GR to see if the relations are similar. 
 
 Monday, May 7: I plotted the SEDs without the SDSS values and observed that the SEDs are more ordered with only the GAIA and 2Mass data. I plotted GB-GR and G-K over temperature to see the correlation. I also plotted GB-GR vs. G-K for all stars to see a correlation. I plotted GB-GR vs G-K of the templates for all stars to see if the templates correlate with teh scatter plot. I need to extend the templates to 6 for G-K. I also need to verify the groups I am using for the plots.  
 
