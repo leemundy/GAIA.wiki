@@ -207,18 +207,22 @@ Wednesday, May 2: 10:00 am - 12:00 pm (2 hr)
 
 Friday, May 4: 1:00 pm - 4:00 pm (3 hr)
 
-**May 7 - May 11 (Total: )**
+**May 7 - May 11 (Total: 7 hr 30 min)**
 
 Monday, May 7: 1:00 pm - 3:20 pm (2 hr)
 
 Wednesday, May 9: 10:00 am - 12:00 pm (2 hr)
+
+Friday, May 11: 1:00 pm - 4:30 pm (3 hr 30 min)
 
 ........
 ### Work log
 
 Enter information about what you are working on and what you have completed. This can be sentences to remind you and us where you are. If you have questions that you need answered, you can use this as a reminder board. Be brief. Use paragraphs to separate ideas or accomplishments. Please make entries from the "top down" so that the latest entry is closest to this explanation.
 
-Wedneday, May 9: I extended the templates to 6 for G-K and ran all of the templates and saved them to csv files. I raised the minimum magnitude for the giant branch template to 2.5 so that no main sequence stars would be included. I also plotted the temperature as a function of G-K and GB-GR to see if the relations are similar. 
+Friday, May 10: I need to determine whether or not the SDSS bands are good to use in the data since they have a lot of variability. To do this, I calculated the error from the flux for the G,GB, and GR bands. I also read in the errors in the sdss bands. I created another template that finds the mean error in each G-GB,G-GR, and G-SDSS bands for each category of G-K. I have plotted the standard deviation error against the error in the magnitude, and observed a slight correlation. 
+
+Wednesday, May 9: I extended the templates to 6 for G-K and ran all of the templates and saved them to csv files. I raised the minimum magnitude for the giant branch template to 2.5 so that no main sequence stars would be included. I also plotted the temperature as a function of G-K and GB-GR to see if the relations are similar. At small values, there is a lot of degeneracies, but at larger values there appears to be a relation. 
 
 Monday, May 7: I plotted the SEDs without the SDSS values and observed that the SEDs are more ordered with only the GAIA and 2Mass data. I plotted GB-GR and G-K over temperature to see the correlation. I also plotted GB-GR vs. G-K for all stars to see a correlation. I plotted GB-GR vs G-K of the templates for all stars to see if the templates correlate with teh scatter plot. I need to extend the templates to 6 for G-K. I also need to verify the groups I am using for the plots.  
 
