@@ -300,6 +300,8 @@ Wednesday, January 30: I downloaded data from GAIA within a larger area of the s
 
 Monday, January 29: I downloaded data from GAIA that is within 20 arcminutes of the center of NGC 2264 and I read the data into jupyter notebook and plotted the RA and DEC. I read about the nearest neighbours algorithm. 
 
+**Fall 2017 Semester**
+
 Monday, December 11: I worked on the project report. 
 
 Friday, December 8: I worked on the project report. 
