@@ -6,6 +6,7 @@ Kevin came yesterday (May, 30 Wednesday) afternoon to make the paperwork with Su
 Set up the environment and material conditions for Kevin:
 - Went to MaryAnn  to have a key for Kevin for the computer Lab
 - Ask Mark Wolfire for having more computer memory for Kevin (we could not copy the Gaia dr2 file with the amount of memory he had). Mark gave all the memory available locally on the blackstone computer in LMA computer lab, meaning that Kevin has to *git clone locally all the Gaia Github site on the Blackstone computer*.
+
 Set up the environment for the follow-up of the project on the Gaia Github site
 - "Summer Work" Wiki page
 - "Summer" project page with 3 columns of tasks (todo, in progress, done)
