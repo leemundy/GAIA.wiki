@@ -1,5 +1,5 @@
-`hello`# Follow up the summer project
+# Follow up the summer project
 ### May 30 
-*** test
-
+<span style="color:blue">some *This is Blue italic.* text</span>
+`hello`
 test
