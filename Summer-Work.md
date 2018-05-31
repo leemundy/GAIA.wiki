@@ -9,4 +9,8 @@ Set up the environment and material conditions for Kevin:
 Set up the environment for the follow-up of the project on the Gaia Github site
 - "Summer Work" Wiki page
 - "Summer" project page with 3 columns of tasks (todo, in progress, done)
+Extinction work
+- clean the python notebook that produce the extinction dictionary
+- produce an extinction dictionary for the Gaia Bands (G2 used to produce values in the DR2 GAIA catalog)
+- write the dictionary in a file
 ##### Kevin
