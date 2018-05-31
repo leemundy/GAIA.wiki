@@ -1,7 +1,8 @@
-# Follow up the summer project
-### May 30 
-<span style="color:blue">some *This is Blue italic.* text</span>
-`hello`
-***test***
+# Follow up the 2018 summer project
+### May 30 (Isabelle)
+Kevin came yesterday (May, 30 Tuesday ) afternoon to make the paperwork with Susan Lehr and ro make  start the  contract  Today (May 31 Wednesday)
 
-<span style="color:red">some **This is Red Bold.** text</span>
+Today, set up the environment and material conditions for Kevin:
+- Went to MaryAnn  to have a key for Kevin for the computer Lab
+- ask Mark Wolfire for having more computer memory for Kevin (we could not copy the Gaia dr2 file with the amount of memory he had).
+Mark gave all the memory available locally on the blackstone computer in LMA computer lab, meaning that Kevin has to git clone locally all the Gaia Github site 
