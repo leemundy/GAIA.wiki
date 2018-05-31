@@ -1,4 +1,4 @@
-###  Follow up the 2018 summer project
+###  Follow up of the 2018 GAIA extinction summer project
 
 #### May 31m Thursday 
 ##### Isabelle
