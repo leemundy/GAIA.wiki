@@ -19,4 +19,8 @@ Extinction work
 ##### Kevin  
 - Successfully cloned a new GitHub Repo on to local Blackstone machine. I now have much more disk space.  
 - I was able to use Roxana's Template Functions after realizing that I was inputting the wrong variable in initially. 
-- Began to work on adding a feature to the template function that provides the user to manually select what bands are used in the creation of the template. 
+- Began to work on adding a feature to the template function that provides the user to manually select what bands are used in the creation of the template.   
+
+#### June 1st Friday 
+##### Kevin  
+- Successfully added a new feature to Roxana's Template function. You can now manually select which bands you want to see plotted on the SEDs. I ran through multiple tests, and it appears to work for any group of bands.
