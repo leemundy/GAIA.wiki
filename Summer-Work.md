@@ -23,4 +23,11 @@ Extinction work
 
 #### June 1st Friday 
 ##### Kevin  
-- Successfully added a new feature to Roxana's Template function. You can now manually select which bands you want to see plotted on the SEDs. I ran through multiple tests, and it appears to work for any group of bands.
+- Successfully added a new feature to Roxana's Template function. You can now manually select which bands you want to see plotted on the SEDs. I ran through multiple tests, and it appears to work for any group of bands.  
+- Created a star fitting function using a reduced Chi Squared procedure. When I attempted to fit all of the stars in the catalog, I ran into the following issues:  
+   - There is a large quantity of stars that have 'nan' values in certain bands. 
+   - I plotted the G-K bin color of the star (Where I defined a certain number of color bin values) and the best fit
+     template G-K color. These values should be equivalent if they are fitted correctly. There appeared to be a linear 
+     relationship, however, there was a dispersion of roughly 1.0 in the difference between the two fitted G-K colors. 
+   - In the same plot described above, there is a group of outliers that do not follow the same linear relationship.
+     These stars fall along the bottom of the X-axis. (See Notebook called 'StarFitting' in my WorkArea to see the plot.
