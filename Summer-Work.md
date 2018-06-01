@@ -1,6 +1,19 @@
 ###  Follow up of the 2018 GAIA extinction summer project
 
-#### May 31m Thursday 
+#### June 1st Friday 
+##### Kevin  
+- Successfully added a new feature to Roxana's Template function. You can now manually select which bands you want to see plotted on the SEDs. I ran through multiple tests, and it appears to work for any group of bands.  
+- Created a star fitting function using a reduced Chi Squared procedure. When I attempted to fit all of the stars in the catalog, I ran into the following issues:  
+   - There is a large quantity of stars that have 'nan' values in certain bands. 
+   - I plotted the G-K bin color of the star (Where I defined a certain number of color bin values) and the best fit
+     template G-K color. These values should be equivalent if they are fitted correctly. There appeared to be a linear 
+     relationship, however, there was a dispersion of roughly 1.0 in the difference between the two fitted G-K colors. 
+   - In the same plot described above, there is a group of outliers that do not follow the same linear relationship.
+     These stars fall along the bottom of the X-axis. (See Notebook called 'StarFitting' in my WorkArea to see the plot.
+- One possible reason for the dispersion could be the result of a few outliers in the data. I created a histogram of the difference between the two G-K color values. When the difference is 0, the star matches to the correct template. In the histogram, the dominating bins correspond to 0 and 0.2. (0.2 represents one template away from correct template). Every other bin in the histogram is much smaller and almost impossible to see. Next step will be to build a density or heat map of points to see if the correct linear relationship dominates.  
+
+
+### May 31m Thursday 
 ##### Isabelle
 Kevin came yesterday (May, 30 Wednesday) afternoon to make the paperwork with Susan Lehr and to make  start the  contract  Today (May 31 Thursday).
 
@@ -21,14 +34,3 @@ Extinction work
 - I was able to use Roxana's Template Functions after realizing that I was inputting the wrong variable in initially. 
 - Began to work on adding a feature to the template function that provides the user to manually select what bands are used in the creation of the template.   
 
-#### June 1st Friday 
-##### Kevin  
-- Successfully added a new feature to Roxana's Template function. You can now manually select which bands you want to see plotted on the SEDs. I ran through multiple tests, and it appears to work for any group of bands.  
-- Created a star fitting function using a reduced Chi Squared procedure. When I attempted to fit all of the stars in the catalog, I ran into the following issues:  
-   - There is a large quantity of stars that have 'nan' values in certain bands. 
-   - I plotted the G-K bin color of the star (Where I defined a certain number of color bin values) and the best fit
-     template G-K color. These values should be equivalent if they are fitted correctly. There appeared to be a linear 
-     relationship, however, there was a dispersion of roughly 1.0 in the difference between the two fitted G-K colors. 
-   - In the same plot described above, there is a group of outliers that do not follow the same linear relationship.
-     These stars fall along the bottom of the X-axis. (See Notebook called 'StarFitting' in my WorkArea to see the plot.
-- One possible reason for the dispersion could be the result of a few outliers in the data. I created a histogram of the difference between the two G-K color values. When the difference is 0, the star matches to the correct template. In the histogram, the dominating bins correspond to 0 and 0.2. (0.2 represents one template away from correct template). Every other bin in the histogram is much smaller and almost impossible to see. Next step will be to build a density or heat map of points to see if the correct linear relationship dominates.  
