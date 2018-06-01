@@ -16,4 +16,7 @@ Extinction work
 - clean the python notebook that produce the extinction dictionary
 - produce an extinction dictionary for the Gaia Bands (G2 used to produce values in the DR2 GAIA catalog)
 - write the dictionary in a file
-##### Kevin
+##### Kevin  
+- Successfully cloned a new GitHub Repo on to local Blackstone machine. I now have much more disk space.  
+- I was able to use Roxana's Template Functions after realizing that I was inputting the wrong variable in initially. 
+- Began to work on adding a feature to the template function that provides the user to manually select what bands are used in the creation of the template. 
