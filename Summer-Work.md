@@ -4,7 +4,7 @@
 ##### Kevin  
 - I was able to decrease the variability in the star color versus template color plot by decreasing the bin size. (See notebook 'StarFitting' for plot.)  
 - After creating a heatmap of the plot described before, the flat region of stars that do not behave linearly are not visible. This indicates that there is a small amount of stars behaving this way; I am investigating these stars by checking their Chi2 values.
-- I am currently working to determine the best bin size to use for our templates. 
+- When I investigated the stars that do not appear to fit the templates well and fall flat on the curve I have described before, I determined that their reduced Chi Squared values are larger than those that fall along the linear curve. The Mean reduced Chi Squared along the linear curve is ~1.01, and the Mean Chi Squared along the flat line is ~13.0. 
 
 #### June 1st Friday 
 ##### Kevin  
