@@ -1,5 +1,10 @@
 ###  Follow up of the 2018 GAIA extinction summer project
 
+#### June 4th Monday 
+##### Kevin  
+- I was able to decrease the variability in the star color versus template color plot by decreasing the bin size. (See notebook 'StarFitting' for plot.) 
+- I am currently working to determine the best bin size to use for our templates. 
+
 #### June 1st Friday 
 ##### Kevin  
 - Successfully added a new feature to Roxana's Template function. You can now manually select which bands you want to see plotted on the SEDs. I ran through multiple tests, and it appears to work for any group of bands.  
