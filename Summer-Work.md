@@ -2,7 +2,8 @@
 
 #### June 4th Monday 
 ##### Kevin  
-- I was able to decrease the variability in the star color versus template color plot by decreasing the bin size. (See notebook 'StarFitting' for plot.) 
+- I was able to decrease the variability in the star color versus template color plot by decreasing the bin size. (See notebook 'StarFitting' for plot.)  
+- After creating a heatmap of the plot described before, the flat region of stars that do not behave linearly are not visible. This indicates that there is a small amount of stars behaving this way; I am investigating these stars by checking their Chi2 values.
 - I am currently working to determine the best bin size to use for our templates. 
 
 #### June 1st Friday 
