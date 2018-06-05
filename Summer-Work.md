@@ -4,6 +4,8 @@
 ##### Kevin  
 - I came to a conclusion that the G-K interval 0.03 is a strong choice to use for the bin sizes of our templates. 
 - For bins with less than ~500 stars, certain color bins for each template have larger standard deviation in the mean than the 0.03 bin separation. As long as there are enough stars in each bin, the templates behave fine, and the STD in the mean remains smaller than the color spacing of each template.  
+- I began to compare Templates that were built by bright stars (G abs < 10.0) and Templates built by using all of the stars in the catalog. Once all templates were built, I attempted to fit all stars to both templates and compared their reduced Chi Squared distributions. It appears that the templates built with the bright stars had a distribution closer to 1.  
+- I also began a comparison test by subtracting the two groups templates by subtracting each bin individually. If there is no difference between the templates, this difference should be 0. To see how well these difference values agreed with 0, I performed Chi squared tests, however I did not finish this procedure. 
 
 #### June 4th Monday 
 ##### Kevin  
