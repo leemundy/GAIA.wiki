@@ -1,5 +1,10 @@
 ###  Follow up of the 2018 GAIA extinction summer project
 
+#### June 5th Tuesday 
+##### Kevin  
+- I came to a conclusion that the G-K interval 0.03 is a strong choice to use for the bin sizes of our templates. 
+- For bins with less than ~500 stars, certain color bins for each template have larger standard deviation in the mean than the 0.03 bin separation. As long as there are enough stars in each bin, the templates behave fine, and the STD in the mean remains smaller than the color spacing of each template.  
+
 #### June 4th Monday 
 ##### Kevin  
 - I was able to decrease the variability in the star color versus template color plot by decreasing the bin size. (See notebook 'StarFitting' for plot.)  
