@@ -1,5 +1,9 @@
 ###  Follow up of the 2018 GAIA extinction summer project
 
+#### June 6th Wednesday 
+##### Kevin  
+- After a discussion with Isabelle, I am adding an extra detail to my comparison between the Bright Stars (G_abs < 10.0) and Dim Stars (G_abs > 10.0). There will be a limiting G-K value for each pool of stars. Since I determined yesterday that there are enough stars to fit the 0.03 bins > 1 G-K, I am selecting the bright and dim stars from a region of 1-4 G-K. When I created the two subsets of stars, there were 296527 Bright Stars and 279660 Dim Stars, so neither region dominates the other. 
+
 #### June 5th Tuesday 
 ##### Kevin  
 - I came to a conclusion that the G-K interval 0.03 is a strong choice to use for the bin sizes of our templates. 
