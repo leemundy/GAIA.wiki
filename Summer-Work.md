@@ -3,6 +3,8 @@
 #### June 6th Wednesday 
 ##### Kevin  
 - After a discussion with Isabelle, I am adding an extra detail to my comparison between the Bright Stars (G_abs < 10.0) and Dim Stars (G_abs > 10.0). There will be a limiting G-K value for each pool of stars. Since I determined yesterday that there are enough stars to fit the 0.03 bins > 1 G-K, I am selecting the bright and dim stars from a region of 1-4 G-K. When I created the two subsets of stars, there were 296527 Bright Stars and 279660 Dim Stars, so neither region dominates the other. 
+- After a first round of Chi Squared tests, when I attempted to fit the two groups of stars onto the two sets of templates, I had opposite results. When I tried to fit both group of stars onto the Bright Star templates, The Reduced Chi Squared distributions were equal. When I tried to fit onto the Dim Star templates, the reduced Chi Squared Distributions were noticeably different. I will double check to make sure there was no unforeseen bug in my script.
+- I also did a comparison by subtracting the two sets of templates from each other and comparing the difference value to the standard errors of the templates. I computed the percentage of individual template bins being significantly different, and I received results showing that the templates were different roughly ~90%, but the K band template bins were only different ~50% of the time. This result agrees with the first Chi Squared result were the templates appeared to be different, but I want to also double check this script as well
 
 #### June 5th Tuesday 
 ##### Kevin  
