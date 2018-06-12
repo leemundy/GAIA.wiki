@@ -1,5 +1,12 @@
 ###  Follow up of the 2018 GAIA extinction summer project
 
+#### June 9th Monday 
+##### Kevin  
+- I performed new round of tests to compare the differences between the Bright Star and Faint Star Templates. 
+- Last time, I simply compared the Reduced X^2 distributions between the fits for each template; today, I wanted to compare how well each group of stars found the correct G-K template color. 
+- For Bright Stars fitted to bright templates, the relationship between star color and assigned template color was quite linear, which illustrates a strong fit. When I plotted the same relationship for faint stars, there was still a linear relation, but it possessed much more variability.  
+-I also created histograms of the difference between star color and template color. If the value is zero, then it means that the star found the correct template. For Bright Stars, there was a sharp peak between 0.0 and 0.03 meaning that a majority of the stars found the correct template. There were also two smaller bumps at -0.03 and 0.00 and 0.03-0.06. These bumps simply mean that a few stars found templates that were off by one. The histograms for faint stars had many more bumps at greater values, which suggests that they did not fit as well. 
+
 #### June 8th Friday 
 ##### Kevin  
 - Finalized the comparison tests between Bright and Faint Star Templates. For my updated reduced X^2 tests, I broke the tests into two G-K regions: 1-2 & 2-4. I plotted initial distributions containing spurious stars for both regions, and I removed stars that had a Reduced X^2 value greater than 5.0 from both the Bright stars and Faint Stars. Once the new distributions were created, I built new templates and fitted the new groups of bright and faint stars to them. 
