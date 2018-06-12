@@ -1,6 +1,6 @@
 ###  Follow up of the 2018 GAIA extinction summer project
 
-#### June 9th Monday 
+#### June 11th Monday 
 ##### Kevin  
 - I performed new round of tests to compare the differences between the Bright Star and Faint Star Templates. 
 - Last time, I simply compared the Reduced X^2 distributions between the fits for each template; today, I wanted to compare how well each group of stars found the correct G-K template color. 
