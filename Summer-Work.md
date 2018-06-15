@@ -1,5 +1,12 @@
 ###  Follow up of the 2018 GAIA extinction summer project
 
+#### June 14th Thursday 
+##### Kevin  
+- Today, I talked with Lee and the uncertainties I was calculating for the GAIA bands were too small. I corrected this issue by using a different formula to find the errors, and setting a limiting error value for G, GR, and GB. These corrections did not improve the reduced Chi Squared values that I was calculating. They were still ranging from 3-6 for strong fits in the overall distribution. 
+- I spent time trying to figure out why the reduced Chi Squared values were larger than 1. The functions that I am using appear to be behaving exactly as I want them to.
+- To reduce the reduced Chi Squared values, I decreased the template bin size to 0.01, and noticed an initial decrease in the reduced Chi Squared values. 
+- I went a step further by removing spurious stars and re-creating the templates. I ended up getting a mean reduced Chi Squared value of ~1.6 and a median reduced Chi squared value of 1.03. (These tests were for Bright Stars fitted to bright templates.)
+
 #### June 11th Monday 
 ##### Kevin  
 - I performed new round of tests to compare the differences between the Bright Star and Faint Star Templates. 
