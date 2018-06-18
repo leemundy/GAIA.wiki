@@ -1,5 +1,12 @@
 ###  Follow up of the 2018 GAIA extinction summer project
 
+#### June 18th Monday 
+##### Kevin  
+- I performed similar Reduced Chi Squared Tests on Faint and bright templates, but instead using a combined error between the templates and error in the star's magnitude. 
+- I believe that using this new combined error may have solved the issue regarding the Asymmetric behavior in the fits. As usual, bright stars fit the bright templates well, while the faint stars did not fit very well (median Reduced Chi Squared was greater than 20). For the faint templates, bright stars had a median reduced Chi squared greater than 100, which suggests that they do not fit very well. When I was fitting the faint stars to the faint templates, their median reduced Chi Squared values was 40. It is not excellent, but it is much better than the bright star values. 
+- Also, for both sets of tests, the distribution shapes were much different. 
+
+
 #### June 14th Thursday 
 ##### Kevin  
 - Today, I talked with Lee and the uncertainties I was calculating for the GAIA bands were too small. I corrected this issue by using a different formula to find the errors, and setting a limiting error value for G, GR, and GB. These corrections did not improve the reduced Chi Squared values that I was calculating. They were still ranging from 3-6 for strong fits in the overall distribution. 
