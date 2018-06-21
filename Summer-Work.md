@@ -3,7 +3,7 @@
 #### June 21st Thursday 
 ##### Kevin   
 - So far, it appears that the star that I randomly select greatly affects how well my fit function works. As I have been testing, I will get one star where the function computes the correct extinction and color, but the next star is completely wrong. I am now going to figure out a way to see if the stars that do not fit correctly are outliers. 
-
+- I decided to filter out the outliers when I created new templates. When I did this, my fit function appeared to be working much better. One unusual behavior I have noticed with it is that the function is much more accurate at lower extinction values. If I test it at higher extinctions, the function can be off by roughly +- 2 Mag, while lower extinctions are around +-0.3 mag. I will continue to investigate.
 #### June 20st Wednesday 
 ##### Kevin  
 - I began to figure out ways to develop the software to compute the G-K color and extinction value for stars. I began by building three tables. Each table was a set of Templates with G-K colors in the range provided in the G_K_int values inside Isabelle's theoretical extinction. Each table represent bright, faint, and giant templates. It is organized as a python dictionary, so if you call up an extinction value of 0.0 for the bright template table, all templates corresponding to zero extinction will be called, and if you choose an extinction of 5.0, all templates with 5 extinction will be called ect. 
