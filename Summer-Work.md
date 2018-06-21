@@ -1,6 +1,6 @@
 ###  Follow up of the 2018 GAIA extinction summer project
 
-#### June 21st Wednesday 
+#### June 20st Wednesday 
 ##### Kevin  
 - I began to figure out ways to develop the software to compute the G-K color and extinction value for stars. I began by building three tables. Each table was a set of Templates with G-K colors in the range provided in the G_K_int values inside Isabelle's theoretical extinction. Each table represent bright, faint, and giant templates. It is organized as a python dictionary, so if you call up an extinction value of 0.0 for the bright template table, all templates corresponding to zero extinction will be called, and if you choose an extinction of 5.0, all templates with 5 extinction will be called ect. 
 - I tested out my fit function by randomly selecting a star from the catalog of stars that were less than 144 pc away, so no extinction. 
